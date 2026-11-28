@@ -179,12 +179,12 @@ public class MainActivity extends Activity {
     }
 
     private void updateSystemBars(boolean dark) {
-        getWindow().setStatusBarColor(Color.parseColor(dark ? "#102422" : "#faf9f5"));
+        getWindow().setStatusBarColor(Color.parseColor(dark ? "#0D1630" : "#F6F8FD"));
         int flags = getWindow().getDecorView().getSystemUiVisibility();
         if (dark) flags &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
         else flags |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
         if (android.os.Build.VERSION.SDK_INT >= 26) {
-            getWindow().setNavigationBarColor(Color.parseColor(dark ? "#102422" : "#faf9f5"));
+            getWindow().setNavigationBarColor(Color.parseColor(dark ? "#0D1630" : "#F6F8FD"));
             if (dark) flags &= ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
             else flags |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
         }

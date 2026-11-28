@@ -137,3 +137,11 @@ uses only checked-in dictionary/corpus readings with the repository's own helper
 Keep this file, the referenced license texts, original SVG notices and the grammar
 source notice when redistributing the corresponding data. Store descriptions and
 credit links do not replace the original authors' licenses or imply endorsement.
+
+## Interface fonts — SIL Open Font License 1.1
+
+Inter and Noto Sans JP are bundled locally as WOFF2 for offline use.
+Variable font sources are from the
+[Google Fonts repository](https://github.com/google/fonts), under `ofl/inter`
+and `ofl/notosansjp`. Unmodified license notices accompany each font in
+`assets/fonts/Inter-OFL.txt` and `assets/fonts/NotoSansJP-OFL.txt`.

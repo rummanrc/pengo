@@ -3,6 +3,10 @@ var homeDate = null;
 /* Pengo's visual identity: original illustrations, real progress, and gentle motion. */
 function pengoIcon(name) {
   var paths = {
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
+    moon: '<path d="M20.5 13.3A8.5 8.5 0 0 1 10.7 3.5a8.5 8.5 0 1 0 9.8 9.8Z"/>',
+    pencil: '<path d="m4 16 12-12 4 4L8 20l-5 1Zm10-10 4 4"/>',
+    chart: '<path d="M4 3v18h17M8 16v-4m5 4V8m5 8V5"/>',
     spark: '<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/>',
     fire: '<path d="M13 3c1 5-5 5-3 9 1-2 3-2 4-4 5 4 6 7 3 10-3 4-10 3-11-2-1-4 3-8 7-13Z"/>',
     book: '<path d="M12 6v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 3-2-3-5-4-9-3Z"/>',

@@ -2146,10 +2146,12 @@ function renderCourseQuiz(view) { renderPractice(view, { mode: "plan", lv: store
 function applyTheme() {
   const dark = store.settings.theme === "dark";
   document.documentElement.dataset.theme = dark ? "dark" : "light";
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) themeColor.content = dark ? "#0D1630" : "#F6F8FD";
   if (window.Platform && window.Platform.setDarkTheme) window.Platform.setDarkTheme(dark);
-  const icon = store.settings.theme === "dark" ? "☀" : "🌙";
-  if ($("#themeBtn")) $("#themeBtn").textContent = icon;
-  if ($("#themeBtn2")) $("#themeBtn2").textContent = icon;
+  const icon = pengoIcon(dark ? "sun" : "moon");
+  if ($("#themeBtn")) $("#themeBtn").innerHTML = icon;
+  if ($("#themeBtn2")) $("#themeBtn2").innerHTML = icon;
 }
 function initChrome() {
   applyTheme();

@@ -149,3 +149,23 @@ Today’s word sits below the Home hero. A complete Pengo illustration gives thr
 Native first launch keeps the two welcome screens, then offers **Try the guided tour**. `tutorial.js` highlights real controls and advances from the learner’s taps: Home’s learning button → flip and rate a preview card → Home → a daily challenge → Learn → a quiz choice and preview answer → Progress. The final progress explanation uses a Finish button. Completed challenges get an explanation instead of a missing link.
 
 The guide blocks unrelated taps and keeps keyboard focus among the highlighted control and guide buttons. Skip tour, Escape, and native Back exit safely. The guide sits beside content on short landscape screens, follows viewport changes, and uses no decorative motion. Practice previews live only in `OnboardingTour.previewSession`; ratings and answers do not change learned state, SRS, activity, results, or saved sessions. Intro/tour time is excluded from study time. Tour navigation replaces history entries, and stale `introTour=1` routes return Home after reload. Finishing a new intro without a study plan opens plan setup. **Replay intro** in Settings runs the same welcome and tour, then returns to Settings on finish/skip. The existing `pengo:onboarded:v1` flag remains compatible and is set when the intro is skipped or the tour exits.
+
+## Midnight Blue visual styling
+
+`styles.css` owns the light/dark semantic colors, typefaces, radii and surface
+shadows. Inter and Noto Sans JP are bundled as WOFF2 under `assets/fonts/`
+with their OFL notices; no remote font service or runtime dependency is needed.
+The existing asset inventory includes this directory in both native bundles.
+
+Main surfaces use 18px corners and 16px padding; smaller cards and buttons use
+14px corners, inputs 12px, icon containers 10px, and progress tracks 8px height
+with 6px corners. Solid surfaces replace decorative gradients and intro scenery;
+the mascot placements, grid/flex arrangements and responsive breakpoints remain.
+The goal ring keeps its conic fill because it represents completion.
+
+The palette includes stronger action, success, warning and muted text variants
+for accessible small text on tinted surfaces. Muted text uses the supplied color
+on primary card surfaces. Selected controls retain visible borders, keyboard
+focus has a 3px outline, and disabled/quiz-answer states remain distinct. Existing
+theme settings and native bridge calls are unchanged; native system bars and the
+browser theme-color use the matching Midnight Blue background.
