@@ -40,8 +40,8 @@ function check(ok,label){assert.ok(ok,label);checks++;}
    await page.reload();await page.locator('.page-back').waitFor();
    check((await state()).practice.session.id===deck.id,kind+' details survive reload');
    // Related details keep the deck context; Back first restores their origin.
-   const href=await page.locator('#view a[href]').evaluateAll(a=>a.find(x=>/^#\/(k|v|g)\//.test(x.getAttribute('href')))?.getAttribute('href'));
    const originHash=await page.evaluate(()=>location.hash);
+   const href=await page.locator('#view a[href]').evaluateAll((a,origin)=>a.find(x=>/^#\/(k|v|g)\//.test(x.getAttribute('href'))&&x.getAttribute('href')!==origin)?.getAttribute('href'),originHash);
    if(href){
     await page.locator('#view a[href]').evaluateAll((a,h)=>a.find(x=>x.getAttribute('href')===h).click(),href);
     await page.locator('.page-back').waitFor();

@@ -44,7 +44,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        view.backgroundColor = UIColor(red: 246/255, green: 248/255, blue: 253/255, alpha: 1)
+        view.backgroundColor = UIColor(red: 247/255, green: 246/255, blue: 252/255, alpha: 1)
         guard let root = Bundle.main.url(forResource: "www", withExtension: nil),
               let bridgeURL = Bundle.main.url(forResource: "bridge", withExtension: "js"),
               let bridge = try? String(contentsOf: bridgeURL, encoding: .utf8) else {
@@ -128,7 +128,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
         case "setDarkTheme":
             if let value = args.first as? Bool {
                 dark = value
-                view.backgroundColor = dark ? UIColor(red: 13/255, green: 22/255, blue: 48/255, alpha: 1) : UIColor(red: 246/255, green: 248/255, blue: 253/255, alpha: 1)
+                view.backgroundColor = dark ? UIColor(red: 21/255, green: 29/255, blue: 53/255, alpha: 1) : UIColor(red: 247/255, green: 246/255, blue: 252/255, alpha: 1)
                 web.backgroundColor = view.backgroundColor
                 setNeedsStatusBarAppearanceUpdate()
             }

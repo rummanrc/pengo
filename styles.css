@@ -1,4 +1,4 @@
-/* Midnight Blue: shared semantic tokens for every route and native web bundle. */
+/* Navy and violet: shared semantic tokens for every route and native web bundle. */
 @font-face {
   font-family: "Inter";
   src: url("assets/fonts/Inter.woff2") format("woff2");
@@ -15,22 +15,22 @@
 }
 :root {
   color-scheme: light;
-  --bg: #F6F8FD;
+  --bg: #F7F6FC;
   --card: #FFFFFF;
-  --bg-soft: #EDF2FC;
-  --accent: #5278DC;
-  --ink: #182744;
-  --muted: #687792;
-  --ink-soft: #5F6D87;
-  --muted-on-tint: #5F6D87;
-  --control-border: #8594B0;
-  --line: #E0E7F3;
+  --bg-soft: #EEEBF8;
+  --accent: #8C79D9;
+  --ink: #22263F;
+  --muted: #6D6A86;
+  --ink-soft: #625F7B;
+  --muted-on-tint: #625F7B;
+  --control-border: #918AA8;
+  --line: #E1DEED;
   --green: #2F9D81;
   --gold: #D99A38;
   /* Stronger variants keep small text and filled controls at AA contrast. */
-  --blue: #365DB8;
-  --accent-ink: #365DB8;
-  --action: #4568C4;
+  --blue: #6550AD;
+  --accent-ink: #6550AD;
+  --action: #6C53BE;
   --on-action: #FFFFFF;
   --success-ink: #20745F;
   --warning-ink: #875B16;
@@ -45,35 +45,56 @@
   --mint-soft: var(--bg-soft);
   --lavender-soft: var(--bg-soft);
   --sun-soft: var(--warning-soft);
-  --chart-secondary: #7785B5;
-  --shadow: 0 2px 8px rgb(24 39 68 / 4%), 0 1px 2px rgb(24 39 68 / 3%);
-  --radius: 18px;
-  --radius-small: 14px;
-  --radius-button: 14px;
-  --radius-input: 12px;
-  --radius-icon: 10px;
+  --chart-secondary: #AD6699;
+  --shadow: 0 6px 20px rgb(39 32 76 / 5%), 0 1px 3px rgb(39 32 76 / 4%);
+  --radius: 22px;
+  --radius-small: 18px;
+  --radius-button: 16px;
+  --radius-input: 14px;
+  --radius-icon: 12px;
   --card-padding: 16px;
+  --hero-from: #EEEAF8;
+  --hero-to: #E6EAF8;
+  --action-from: #7960CC;
+  --action-to: #654CB8;
+  --kanji-from: #EFEAFA;
+  --kanji-to: #E5DDF5;
+  --kanji-accent: #66509B;
+  --kanji-ink: #352A4D;
+  --kanji-muted: #605474;
+  --vocab-from: #F9E9F2;
+  --vocab-to: #F0DDEB;
+  --vocab-accent: #895073;
+  --vocab-ink: #4A2C40;
+  --vocab-muted: #76536C;
+  --grammar-from: #E5F1F7;
+  --grammar-to: #D9EAF3;
+  --grammar-accent: #386D86;
+  --grammar-ink: #233F50;
+  --grammar-muted: #4C6879;
+  --nav-from: #FFFFFF;
+  --nav-to: #F4F1FB;
   --font: "Inter", "Noto Sans JP", system-ui, sans-serif;
   --jp-font: "Noto Sans JP", sans-serif;
 }
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0D1630;
-  --card: #172341;
-  --bg-soft: #223153;
-  --accent: #92ACFF;
-  --ink: #F4F7FF;
-  --muted: #AAB8D4;
+  --bg: #151D35;
+  --card: #202A46;
+  --bg-soft: #2C3555;
+  --accent: #B8A4F4;
+  --ink: #F7F5FF;
+  --muted: #BFC3DE;
   --ink-soft: var(--muted);
   --muted-on-tint: var(--muted);
-  --control-border: #7386A9;
-  --line: #344461;
+  --control-border: #8D94B5;
+  --line: #444C6A;
   --green: #65D3B2;
   --gold: #F3C576;
   --blue: var(--accent);
   --accent-ink: var(--accent);
   --action: var(--accent);
-  --on-action: #0D1630;
+  --on-action: #151D35;
   --success-ink: var(--green);
   --warning-ink: var(--gold);
   --danger: #F18DA2;
@@ -81,8 +102,29 @@
   --danger-soft: #39253D;
   --green-soft: #1B393E;
   --warning-soft: #363247;
-  --chart-secondary: #BBC7EF;
-  --shadow: 0 1px 3px rgb(0 0 0 / 10%);
+  --chart-secondary: #F1B9DB;
+  --shadow: 0 8px 24px rgb(5 10 25 / 16%), inset 0 1px 0 rgb(234 224 255 / 3%);
+  --hero-from: #282E4F;
+  --hero-to: #303454;
+  --action-from: #C6AFEF;
+  --action-to: #A591EB;
+  --kanji-from: #343555;
+  --kanji-to: #49416C;
+  --kanji-accent: #D4C4FF;
+  --kanji-ink: #FBF8FF;
+  --kanji-muted: #E0D8F5;
+  --vocab-from: #433349;
+  --vocab-to: #594159;
+  --vocab-accent: #F5BAD9;
+  --vocab-ink: #FFF5FB;
+  --vocab-muted: #F3D7E9;
+  --grammar-from: #263F54;
+  --grammar-to: #35516B;
+  --grammar-accent: #ABDCEC;
+  --grammar-ink: #EFFAFF;
+  --grammar-muted: #D4E8F2;
+  --nav-from: #272F4F;
+  --nav-to: #1A243D;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -1170,7 +1212,7 @@ h2 { font-weight: 600; }
 @media (max-width: 480px) { .daily-word-invite { gap: .65rem; padding: 0; } .daily-word-pengo { width: 86px; height: 100px; } .daily-word-prompt > span:not(.eyebrow) { font-size: .75rem; } .hero-pengo { width: 112px; height: 140px; max-width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .daily-word-pengo, .daily-word-content { animation: none; } }
 
-/* Midnight Blue component finish. Layout, ordering and breakpoints stay above. */
+/* Shared component finish. Layout, ordering and breakpoints stay above. */
 body { font-family: var(--font); font-size: 14px; }
 :lang(ja), .jp { font-family: var(--jp-font); }
 .view h1 { font-size: 24px; font-weight: 700; line-height: 1.3; letter-spacing: -.025em; }
@@ -1310,7 +1352,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--action); }
 .settings-toggle:checked::after { background: var(--on-action); }
 .settings-toggle:checked { background: var(--action); border-color: var(--action); }
 
-/* Keep the supplied muted color on white surfaces; strengthen it on tints. */
+/* Use the surface-specific muted text colors for accessible contrast. */
 .card, .pg-card, .level-card, .kcard, .vcard, .gcard, .toolbar, .sidebar,
 .topbar, .bottom-nav, .recall-face, .tour-panel, .ob-feat { --ink-soft: var(--muted); }
 .adventure-hero, .plan-welcome, .settings-welcome, .reminder-nudge,
@@ -1328,3 +1370,94 @@ input:not([type="checkbox"]):not([type="radio"]), select, textarea,
 .top-search input { padding-inline: 8px; }
 .view small { font-size: 12px; }
 .view .btn { font-size: 14px; font-weight: 600; }
+
+
+/* Reference-inspired surfaces: tonal depth without changing screen structure. */
+.view h1 { font-size: 28px; letter-spacing: -.035em; }
+.view :is(.today-overview, .daily-challenges, .plan-section, .quiz-picker, .quiz-history) h2 { font-size: 20px; }
+.adventure-hero, .plan-welcome, .settings-welcome {
+  background: linear-gradient(125deg, var(--hero-from), var(--hero-to));
+}
+.adventure-hero { border-color: var(--line); }
+.daily-word, .flashcard-entry, .pg-hero {
+  background: linear-gradient(125deg, var(--card), var(--bg-soft));
+  --ink-soft: var(--muted-on-tint);
+}
+.hero-orbit { background: var(--card); border-color: var(--line); }
+.btn.primary, [data-theme="dark"] .btn.primary, .ob-cta {
+  background: linear-gradient(115deg, var(--action-from), var(--action-to));
+  border-color: var(--action);
+  border-radius: 999px;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 20%), 0 4px 12px rgb(65 42 116 / 12%);
+}
+.btn.primary:disabled { box-shadow: none; }
+.chip, .pg-chip, .journey-pill { border-radius: 999px; }
+.chip[aria-pressed="true"], .pg-chip.active, .btn[aria-pressed="true"] {
+  background: var(--accent-soft); border-color: var(--accent-ink);
+}
+.bottom-nav {
+  background: linear-gradient(180deg, var(--nav-from), var(--nav-to));
+  border-radius: 24px 24px 0 0;
+  border-top-color: var(--line);
+  box-shadow: 0 -5px 24px rgb(15 15 39 / 9%);
+  --ink-soft: var(--muted-on-tint);
+}
+.bottom-nav a[aria-current="page"] .ico {
+  background: linear-gradient(130deg, var(--action-from), var(--action-to));
+  color: var(--on-action);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 20%), 0 2px 8px rgb(65 42 116 / 12%);
+  border-radius: 12px;
+}
+.side-nav a[aria-current="page"], [data-theme="dark"] .side-nav a[aria-current="page"] {
+  background: var(--bg-soft); border-color: var(--line);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+/* Each existing subject keeps its label and location, with a distinct palette. */
+.learn-subjects .level-card:nth-child(1), .today-subject.coral,
+.quiz-choice.coral, .settings-icon.coral, .study-summary-icon.books {
+  --subject-from: var(--kanji-from); --subject-to: var(--kanji-to);
+  --subject-accent: var(--kanji-accent); --subject-ink: var(--kanji-ink);
+  --subject-muted: var(--kanji-muted);
+}
+.learn-subjects .level-card:nth-child(2), .today-subject.mint,
+.quiz-choice[data-quiz-kind="vocab"], .settings-icon.mint, .study-summary-icon.time {
+  --subject-from: var(--vocab-from); --subject-to: var(--vocab-to);
+  --subject-accent: var(--vocab-accent); --subject-ink: var(--vocab-ink);
+  --subject-muted: var(--vocab-muted);
+}
+.learn-subjects .level-card:nth-child(3), .today-subject.lavender,
+.quiz-choice.lavender, .settings-icon.lavender, .study-summary-icon.calendar {
+  --subject-from: var(--grammar-from); --subject-to: var(--grammar-to);
+  --subject-accent: var(--grammar-accent); --subject-ink: var(--grammar-ink);
+  --subject-muted: var(--grammar-muted);
+}
+.learn-subjects .level-card {
+  background: linear-gradient(130deg, var(--subject-from), var(--subject-to));
+  color: var(--subject-ink); border-color: var(--subject-accent);
+  --ink-soft: var(--subject-muted);
+}
+.learn-subjects .level-card .dash-tile-ico {
+  width: 42px; height: 42px; flex-basis: auto; font-size: 30px;
+  background: transparent; color: var(--subject-ink); line-height: 1.2;
+}
+.learn-subjects .level-card .progress-track { background: var(--card); }
+.learn-subjects .level-card .progress-fill { background: var(--subject-accent); }
+.today-subject:is(.coral, .mint, .lavender) .subject-mark, .quiz-choice:is(.coral, .mint, .lavender) .quiz-choice-icon,
+.settings-icon.coral, .settings-icon.mint, .settings-icon.lavender,
+.study-summary-icon.books, .study-summary-icon.time, .study-summary-icon.calendar {
+  background: var(--subject-from, var(--bg-soft)); color: var(--subject-accent, var(--accent-ink));
+}
+.today-subject .subject-mark { border-color: var(--card); }
+.pg-ring-block:nth-child(1) .pg-ring circle:not(.pg-ring-track) { stroke: var(--kanji-accent); }
+.pg-ring-block:nth-child(2) .pg-ring circle:not(.pg-ring-track) { stroke: var(--vocab-accent); }
+.pg-ring-block:nth-child(3) .pg-ring circle:not(.pg-ring-track) { stroke: var(--grammar-accent); }
+.progress-fill, .study-bar { background: linear-gradient(90deg, var(--accent), var(--chart-secondary)); }
+.challenge-score { background: var(--accent-soft); color: var(--accent-ink); border-radius: 14px; }
+.challenge-icon { background: var(--accent-soft); }
+.quiz-history-item, .study-summary, .study-focus { background: var(--bg-soft); }
+.quiz-history-item, .study-summary, .study-focus { --ink-soft: var(--muted-on-tint); }
+.recall-face { background: var(--card); border-color: var(--line); }
+@media (hover: hover) {
+  .learn-subjects .level-card:hover { box-shadow: var(--shadow), inset 0 0 0 1px var(--subject-accent); }
+}

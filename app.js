@@ -2147,7 +2147,7 @@ function applyTheme() {
   const dark = store.settings.theme === "dark";
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  if (themeColor) themeColor.content = dark ? "#0D1630" : "#F6F8FD";
+  if (themeColor) themeColor.content = dark ? "#151D35" : "#F7F6FC";
   if (window.Platform && window.Platform.setDarkTheme) window.Platform.setDarkTheme(dark);
   const icon = pengoIcon(dark ? "sun" : "moon");
   if ($("#themeBtn")) $("#themeBtn").innerHTML = icon;
