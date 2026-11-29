@@ -41,6 +41,13 @@ except OSError:
     payload["grammar"] = {}
     payload["grammar_meta"] = None
 
+try:
+    for lv in ["N5", "N4", "N3", "N2", "N1"]:
+        with open(OUT / ("modeltests_%s.json" % lv.lower()), encoding="utf-8") as f:
+            payload.setdefault("modelTests", {})[lv] = json.load(f)[0]
+except OSError:
+    payload["modelTests"] = {}
+
 js = "window.KK_DATA = " + json.dumps(payload, ensure_ascii=False) + ";"
 with open(OUT / "bundle.js", "w", encoding="utf-8", newline="") as f:
     f.write(js)

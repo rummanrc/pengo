@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "model-n2-1",
+  "level": "N2",
+  "title": "Pengo Model Test N2-1",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n2-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼は曖昧な返事をして、はっきり答えなかった。「曖昧」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "こうまい",
+       "あいばい",
+       "あいまい",
+       "あんまい"
+      ],
+      "answer": 2,
+      "explanation": "曖昧 is read あいまい (aimai), meaning 'vague/ambiguous'."
+     },
+     {
+      "id": "n2-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼は、自分を裏切った友人を今でも恨んでいる。「恨んでいる」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "にくんでいる",
+       "うらんでいる",
+       "うらみでいる",
+       "きらんでいる"
+      ],
+      "answer": 1,
+      "explanation": "恨む is read うらむ (uramu), meaning 'to hold a grudge against / resent'."
+     },
+     {
+      "id": "n2-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "喫煙は健康に悪い影響を及ぼす。「及ぼす」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "きゅうぼす",
+       "およぼす",
+       "おいぼす",
+       "きゅうぼし"
+      ],
+      "answer": 1,
+      "explanation": "及ぼす is read およぼす (oyobosu), meaning 'to exert/extend (an effect)'."
+     },
+     {
+      "id": "n2-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼の技術は先輩に劣らない。「劣らない」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "れつらない",
+       "おとらない",
+       "わるらない",
+       "おとろない"
+      ],
+      "answer": 1,
+      "explanation": "劣る is read おとる (otoru), meaning 'to be inferior to'."
+     },
+     {
+      "id": "n2-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼女は子どものころの楽しかった日々を思い浮かべた。「浮かべた」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ふかべた",
+       "うかべた",
+       "うきべた",
+       "ふかえた"
+      ],
+      "answer": 1,
+      "explanation": "浮かべる is read うかべる (ukaberu), 'to bring to mind / to float'."
+     },
+     {
+      "id": "n2-v06",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "アンケートの（　かいとう　）を集めて、結果を報告した。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "解答",
+       "解凍",
+       "回答",
+       "会頭"
+      ],
+      "answer": 2,
+      "explanation": "回答 (kaitou) means 'reply/response' to a questionnaire; 解答 is an answer to a problem/question, 解凍 is 'thawing', 会頭 is a chairman."
+     },
+     {
+      "id": "n2-v07",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "春の人事（　いどう　）で、彼は大阪支社へ行くことになった。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "移動",
+       "異同",
+       "移転",
+       "異動"
+      ],
+      "answer": 3,
+      "explanation": "人事異動 (jinji idou) is a personnel transfer; 移動 is general movement, 移転 is relocation of an office/home."
+     },
+     {
+      "id": "n2-v08",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "チームで仕事をするときは、メンバーとの（　いしそつう　）が大切だ。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "意志疎通",
+       "意思疎通",
+       "異思疎通",
+       "意思疏通"
+      ],
+      "answer": 1,
+      "explanation": "意思疎通 (いしそつう) is the fixed compound meaning \"mutual understanding / communication\". 意志 means volition, and 疎通 is written with 疎, not 疏."
+     },
+     {
+      "id": "n2-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この機械の使い方は（　　）で、初めての人でもすぐに覚えられる。",
+      "passage": null,
+      "options": [
+       "複雑",
+       "詳細",
+       "単純",
+       "正確"
+      ],
+      "answer": 2,
+      "explanation": "単純 (simple) fits: because it is simple, even beginners learn it quickly. 複雑 (complicated) would contradict the second clause."
+     },
+     {
+      "id": "n2-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "部長は、重要な取引のまとめ役を、経験豊富な彼女に（　　）。",
+      "passage": null,
+      "options": [
+       "任せた",
+       "任された",
+       "任せさせた",
+       "任せたい"
+      ],
+      "answer": 0,
+      "explanation": "任せる means 'to entrust (a task) to someone'; the manager (subject) entrusted the role to her, so the active past form 任せた is correct."
+     },
+     {
+      "id": "n2-v11",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "少子化が進み、地方では労働力不足がますます（　　）になっている。",
+      "passage": null,
+      "options": [
+       "有名",
+       "深刻",
+       "豊富",
+       "活発"
+      ],
+      "answer": 1,
+      "explanation": "深刻 (serious/grave) is the natural collocation for a worsening labour shortage."
+     },
+     {
+      "id": "n2-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "彼は相変わらず忙しく働いている。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "いつもと変わらず",
+       "相変わらず",
+       "時々",
+       "急に忙しく"
+      ],
+      "answer": 0,
+      "explanation": "相変わらず means 'as usual / as always', i.e. いつもと変わらず."
+     },
+     {
+      "id": "n2-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "昨日のコンサートには、おおよそ500人の客が集まった。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "正確に",
+       "ちょうど",
+       "だいたい",
+       "少なくとも"
+      ],
+      "answer": 2,
+      "explanation": "おおよそ means 'approximately / roughly', i.e. だいたい."
+     },
+     {
+      "id": "n2-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "彼は会議に遅れることはまずない。意味が最も近い文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼は会議によく遅れる。",
+       "彼は会議に遅れたことがある。",
+       "彼は会議に一度も来ない。",
+       "彼はめったに会議に遅れない。"
+      ],
+      "answer": 3,
+      "explanation": "まずない means 'almost never happens', matching めったに〜ない ('rarely')."
+     },
+     {
+      "id": "n2-v15",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「扱う」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "この店では輸入食品を扱っている。",
+       "彼は試験を扱って合格した。",
+       "電車が人を扱って運ぶ。",
+       "彼女は歌を扱うのが上手だ。"
+      ],
+      "answer": 0,
+      "explanation": "扱う means 'to deal in / handle (goods, topics)'; only the shop sentence uses it correctly."
+     },
+     {
+      "id": "n2-v16",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「応じる」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼は雨に応じて傘をさした。",
+       "客の要望に応じて、仕様を変更した。",
+       "試験に応じて合格した。",
+       "彼はドアに応じて強く押した。"
+      ],
+      "answer": 1,
+      "explanation": "応じる means \"to respond to (a request/demand)\"; 客の要望に応じて is the correct usage. The other sentences misuse に応じて (a door cannot be \"responded to\")."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "新しい事業を始める（　　）、社長が全社員に向けて挨拶をした。",
+      "passage": null,
+      "options": [
+       "にあたって",
+       "にあたれば",
+       "にあたっても",
+       "にあたるほど"
+      ],
+      "answer": 0,
+      "explanation": "〜にあたって marks a formal, important occasion: 'on the occasion of starting the new business'."
+     },
+     {
+      "id": "n2-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この仕事は今日中に終わらせなければならないので、今夜は残業せ（　　）。",
+      "passage": null,
+      "options": [
+       "ざるを得ない",
+       "ずにはいられない",
+       "ないではいられない",
+       "ざるをいられない"
+      ],
+      "answer": 0,
+      "explanation": "〜ざるを得ない means 'have no choice but to'; the deadline forces overtime. (せざるを得ない from する.)"
+     },
+     {
+      "id": "n2-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "出発前に確認を怠った（　　）、旅行先で大きなトラブルに巻き込まれてしまった。",
+      "passage": null,
+      "options": [
+       "ばかりか",
+       "ばかりで",
+       "ばかりだ",
+       "ばかりに"
+      ],
+      "answer": 3,
+      "explanation": "〜ばかりに expresses regret that a small cause led to a bad result: 'just because I neglected to check...'."
+     },
+     {
+      "id": "n2-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "激しい雨が降っている（　　）、屋外のイベントは予定通り行われた。",
+      "passage": null,
+      "options": [
+       "にもかかわらず",
+       "にもよって",
+       "にもまして",
+       "にもとづいて"
+      ],
+      "answer": 0,
+      "explanation": "〜にもかかわらず means 'despite / in spite of' — the event went ahead despite the heavy rain."
+     },
+     {
+      "id": "n2-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この古い建物は、このまま放置すると倒壊し（　　）。早急な対策が必要だ。",
+      "passage": null,
+      "options": [
+       "かねる",
+       "がたい",
+       "かねない",
+       "にくい"
+      ],
+      "answer": 2,
+      "explanation": "〜かねない means 'might well (do something undesirable)': the building might collapse."
+     },
+     {
+      "id": "n2-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "忙しい毎日だが、工夫次第では趣味の時間を十分に作り（　　）。",
+      "passage": null,
+      "options": [
+       "得る",
+       "かねる",
+       "がたい",
+       "っこない"
+      ],
+      "answer": 0,
+      "explanation": "〜得る (うる/える) means 'can / is possible': 作り得る = it is possible to make time."
+     },
+     {
+      "id": "n2-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この施設は、会員登録の手続きが終わって（　　）利用できません。",
+      "passage": null,
+      "options": [
+       "からには",
+       "からこそ",
+       "からでないと",
+       "からでも"
+      ],
+      "answer": 2,
+      "explanation": "〜てからでないと〜ない means 'cannot do X until Y is done first'."
+     },
+     {
+      "id": "n2-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "新しい資料が届き（　　）、すぐに関係者全員へ送付いたします。",
+      "passage": null,
+      "options": [
+       "次第に",
+       "次第",
+       "次第では",
+       "次第にも"
+      ],
+      "answer": 1,
+      "explanation": "Vます-stem + 次第 means 'as soon as' in formal/business Japanese."
+     },
+     {
+      "id": "n2-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "年を取る（　　）、若いころより疲れやすくなった。",
+      "passage": null,
+      "options": [
+       "つれて",
+       "つれ",
+       "つれる",
+       "つれた"
+      ],
+      "answer": 0,
+      "explanation": "V dictionary form + につれて means 'as (something changes), (something else changes too)': as I get older, I tire more easily."
+     },
+     {
+      "id": "n2-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "海外留学を（　　）、彼は外国語教育に強い興味を持つようになった。",
+      "passage": null,
+      "options": [
+       "きっかけで",
+       "きっかけを",
+       "きっかけは",
+       "きっかけに"
+      ],
+      "answer": 3,
+      "explanation": "〜をきっかけに means 'taking X as the trigger/opportunity': studying abroad triggered his interest in language education."
+     },
+     {
+      "id": "n2-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼女は忙しい中、空港まで見送りに来てくれた」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "彼女は、忙しい中を、わざわざ空港まで見送りに来てくれた。",
+       "彼女は、わざわざ忙しい中を、空港まで見送りに来てくれた。",
+       "彼女は、空港まで忙しい中を、わざわざ見送りに来てくれた。",
+       "彼女は、見送りに忙しい中を、わざわざ空港まで来てくれた。"
+      ],
+      "answer": 0,
+      "explanation": "The natural order is 忙しい中を (despite being busy) → わざわざ (going out of one's way) → 空港まで見送りに来てくれた."
+     },
+     {
+      "id": "n2-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼は電車が遅れたせいで、大切な会議に遅れてしまった」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "電車が遅れたせいで、大切な会議に彼は遅れてしまった。",
+       "彼は電車が遅れたせいで、大切な会議に遅れてしまった。",
+       "彼は大切な会議に電車が遅れたせいで、遅れてしまった。",
+       "電車が彼は遅れたせいで、大切な会議に遅れてしまった。"
+      ],
+      "answer": 1,
+      "explanation": "彼は is the subject of the whole sentence; 電車が遅れたせいで gives the reason before the result 大切な会議に遅れてしまった."
+     },
+     {
+      "id": "n2-g13",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「この本は、初心者にも分かるように図を多く使って説明されている」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "この本は、初心者にも使って分かるように、図を多く説明されている。",
+       "この本は、図を多く初心者にも分かるように使って、説明されている。",
+       "この本は、説明されている、初心者にも分かるように図を多く使って。",
+       "この本は、初心者にも分かるように、図を多く使って説明されている。"
+      ],
+      "answer": 3,
+      "explanation": "Purpose clause 初心者にも分かるように comes before the means 図を多く使って, and the main predicate is 説明されている."
+     },
+     {
+      "id": "n2-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　１　）に入る最もよいものはどれですか。",
+      "passage": "お客様各位\n平素より当店をご利用いただき、誠にありがとうございます。\n当店は来月、新店舗を開店いたします。開店に（　１　）、スタッフの研修を行い、準備を整えてまいりました。\nなお、現在の店舗は3月末をもちまして閉店いたします。閉店まで日数が少ないため、在庫品は値引きして販売いたしますので、お早めにお買い求めください。\n新しい店舗では、食料品を（　２　）、日用品から衣料品まで幅広く取り揃えます。また、皆様にこれまで以上に満足していただけるよう、品揃えを充実させる（　３　）。今後とも変わらぬご愛顧のほど、よろしくお願い申し上げます。",
+      "options": [
+       "関して",
+       "つれて",
+       "先立って",
+       "比べて"
+      ],
+      "answer": 2,
+      "explanation": "〜に先立って means 'prior to / in advance of': staff training was done in advance of the opening, as preparation."
+     },
+     {
+      "id": "n2-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　２　）に入る最もよいものはどれですか。",
+      "passage": "お客様各位\n平素より当店をご利用いただき、誠にありがとうございます。\n当店は来月、新店舗を開店いたします。開店に（　１　）、スタッフの研修を行い、準備を整えてまいりました。\nなお、現在の店舗は3月末をもちまして閉店いたします。閉店まで日数が少ないため、在庫品は値引きして販売いたしますので、お早めにお買い求めください。\n新しい店舗では、食料品を（　２　）、日用品から衣料品まで幅広く取り揃えます。また、皆様にこれまで以上に満足していただけるよう、品揃えを充実させる（　３　）。今後とも変わらぬご愛顧のほど、よろしくお願い申し上げます。",
+      "options": [
+       "はじめ",
+       "をはじめ",
+       "をはじめて",
+       "をはじめに"
+      ],
+      "answer": 1,
+      "explanation": "Noun + をはじめ means 'starting with X, (and including many others)': groceries first, then everything from daily goods to clothing."
+     },
+     {
+      "id": "n2-g16",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　３　）に入る最もよいものはどれですか。",
+      "passage": "お客様各位\n平素より当店をご利用いただき、誠にありがとうございます。\n当店は来月、新店舗を開店いたします。開店に（　１　）、スタッフの研修を行い、準備を整えてまいりました。\nなお、現在の店舗は3月末をもちまして閉店いたします。閉店まで日数が少ないため、在庫品は値引きして販売いたしますので、お早めにお買い求めください。\n新しい店舗では、食料品を（　２　）、日用品から衣料品まで幅広く取り揃えます。また、皆様にこれまで以上に満足していただけるよう、品揃えを充実させる（　３　）。今後とも変わらぬご愛顧のほど、よろしくお願い申し上げます。",
+      "options": [
+       "わけです",
+       "はずでした",
+       "ことでしょう",
+       "つもりです"
+      ],
+      "answer": 3,
+      "explanation": "〜つもりです expresses the shop's intention/plan: 'we intend to expand our product range'."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 45,
+    "questions": [
+     {
+      "id": "n2-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者は、リモートワークのどのような点を良かったと感じているか。",
+      "passage": "数年前の感染症の流行をきっかけに広がったリモートワークは、今では多くの会社で当たり前の働き方の一つになっている。通勤時間がなくなるため、その分を家族との時間や趣味に使えるという声は多い。筆者自身も、朝の満員電車から解放され、仕事への集中力が高まったと感じている。\nしかし、良いことばかりではない。家で一人で仕事をしていると、同僚との何気ない会話が減り、新しいアイデアが生まれにくくなったという人もいる。また、仕事と私生活の区別がつきにくくなり、かえって働きすぎてしまうという問題も指摘されている。\n大切なのは、リモートワークか出社か、どちらか一方を選ぶことではない。それぞれの長所を理解し、仕事の内容や自分の生活に合わせて使い分けることだ。細かい作業は静かな家で進め、相談や話し合いが必要なときは会社で顔を合わせて話す。そんな柔軟な働き方こそ、これからの時代に求められるのではないだろうか。",
+      "options": [
+       "同僚との会話が増えたこと",
+       "通勤費が会社から支給されること",
+       "給料が上がったこと",
+       "満員電車に乗らずに済み、集中力が高まったこと"
+      ],
+      "answer": 3,
+      "explanation": "The author says he was freed from the crowded morning train and his concentration improved."
+     },
+     {
+      "id": "n2-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "リモートワークの問題点として、本文で述べられていないものはどれか。",
+      "passage": "数年前の感染症の流行をきっかけに広がったリモートワークは、今では多くの会社で当たり前の働き方の一つになっている。通勤時間がなくなるため、その分を家族との時間や趣味に使えるという声は多い。筆者自身も、朝の満員電車から解放され、仕事への集中力が高まったと感じている。\nしかし、良いことばかりではない。家で一人で仕事をしていると、同僚との何気ない会話が減り、新しいアイデアが生まれにくくなったという人もいる。また、仕事と私生活の区別がつきにくくなり、かえって働きすぎてしまうという問題も指摘されている。\n大切なのは、リモートワークか出社か、どちらか一方を選ぶことではない。それぞれの長所を理解し、仕事の内容や自分の生活に合わせて使い分けることだ。細かい作業は静かな家で進め、相談や話し合いが必要なときは会社で顔を合わせて話す。そんな柔軟な働き方こそ、これからの時代に求められるのではないだろうか。",
+      "options": [
+       "通勤に時間がかかるようになること",
+       "仕事と私生活の区別がつきにくくなること",
+       "同僚との何気ない会話が減ること",
+       "働きすぎてしまうことがあること"
+      ],
+      "answer": 0,
+      "explanation": "Commuting time is presented as a benefit that disappears, not a problem; the other three are stated problems."
+     },
+     {
+      "id": "n2-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "「使い分ける」とは、ここではどういうことか。",
+      "passage": "数年前の感染症の流行をきっかけに広がったリモートワークは、今では多くの会社で当たり前の働き方の一つになっている。通勤時間がなくなるため、その分を家族との時間や趣味に使えるという声は多い。筆者自身も、朝の満員電車から解放され、仕事への集中力が高まったと感じている。\nしかし、良いことばかりではない。家で一人で仕事をしていると、同僚との何気ない会話が減り、新しいアイデアが生まれにくくなったという人もいる。また、仕事と私生活の区別がつきにくくなり、かえって働きすぎてしまうという問題も指摘されている。\n大切なのは、リモートワークか出社か、どちらか一方を選ぶことではない。それぞれの長所を理解し、仕事の内容や自分の生活に合わせて使い分けることだ。細かい作業は静かな家で進め、相談や話し合いが必要なときは会社で顔を合わせて話す。そんな柔軟な働き方こそ、これからの時代に求められるのではないだろうか。",
+      "options": [
+       "リモートワークだけを選ぶこと",
+       "仕事の内容や生活に合わせて、リモートワークと出社を選ぶこと",
+       "会社が決めた通りに働くこと",
+       "趣味と仕事を区別すること"
+      ],
+      "answer": 1,
+      "explanation": "使い分ける means choosing between remote work and going to the office according to the task and one's life."
+     },
+     {
+      "id": "n2-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "数年前の感染症の流行をきっかけに広がったリモートワークは、今では多くの会社で当たり前の働き方の一つになっている。通勤時間がなくなるため、その分を家族との時間や趣味に使えるという声は多い。筆者自身も、朝の満員電車から解放され、仕事への集中力が高まったと感じている。\nしかし、良いことばかりではない。家で一人で仕事をしていると、同僚との何気ない会話が減り、新しいアイデアが生まれにくくなったという人もいる。また、仕事と私生活の区別がつきにくくなり、かえって働きすぎてしまうという問題も指摘されている。\n大切なのは、リモートワークか出社か、どちらか一方を選ぶことではない。それぞれの長所を理解し、仕事の内容や自分の生活に合わせて使い分けることだ。細かい作業は静かな家で進め、相談や話し合いが必要なときは会社で顔を合わせて話す。そんな柔軟な働き方こそ、これからの時代に求められるのではないだろうか。",
+      "options": [
+       "リモートワークはすぐにやめるべきだ",
+       "出社する働き方だけが正しい",
+       "どちらか一方ではなく、柔軟に使い分ける働き方が求められる",
+       "通勤時間は完全に無駄である"
+      ],
+      "answer": 2,
+      "explanation": "Author's intent: neither option alone; a flexible combination is what the times require."
+     },
+     {
+      "id": "n2-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "電話とメールが使用できないのは、いつからいつまでか。",
+      "passage": "社員各位\n総務部からのお知らせ\n本社オフィスの移転について\n現在の本社オフィスは、来年3月末をもって閉鎖し、4月1日より下記の新オフィスへ移転することになりました。\n新住所：東京都港区海岸2丁目4番8号　海岸ビル6階（田町駅から徒歩8分）\n移転に伴い、3月28日から30日まで、電話およびメールは使用できません。また、引っ越し作業のため、3月27日は午後3時に業務を終了します。\n各自の荷物は、3月25日までに、配布された段ボール箱（1人2箱まで）にまとめてください。箱に入らない私物は、各自で持ち帰るようお願いします。\nなお、新オフィスの座席は固定席ではなく、自由に選べるフリーアドレス制となります。会議室の予約方法については、追ってご案内します。移転に関するお問い合わせは、総務部（内線234）までお願いいたします。",
+      "options": [
+       "3月25日から27日まで",
+       "3月27日から30日まで",
+       "4月1日から3日間",
+       "3月28日から30日まで"
+      ],
+      "answer": 3,
+      "explanation": "The notice states phones and email are unavailable from March 28 to 30 due to the move."
+     },
+     {
+      "id": "n2-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "社員は3月25日までに何をしなければならないか。",
+      "passage": "社員各位\n総務部からのお知らせ\n本社オフィスの移転について\n現在の本社オフィスは、来年3月末をもって閉鎖し、4月1日より下記の新オフィスへ移転することになりました。\n新住所：東京都港区海岸2丁目4番8号　海岸ビル6階（田町駅から徒歩8分）\n移転に伴い、3月28日から30日まで、電話およびメールは使用できません。また、引っ越し作業のため、3月27日は午後3時に業務を終了します。\n各自の荷物は、3月25日までに、配布された段ボール箱（1人2箱まで）にまとめてください。箱に入らない私物は、各自で持ち帰るようお願いします。\nなお、新オフィスの座席は固定席ではなく、自由に選べるフリーアドレス制となります。会議室の予約方法については、追ってご案内します。移転に関するお問い合わせは、総務部（内線234）までお願いいたします。",
+      "options": [
+       "会議室を予約すること",
+       "各自の荷物を段ボール箱にまとめること",
+       "新オフィスの座席を決めること",
+       "私物をすべて捨てること"
+      ],
+      "answer": 1,
+      "explanation": "By March 25 each employee must pack their belongings into the distributed cardboard boxes (max 2 per person)."
+     },
+     {
+      "id": "n2-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "段ボール箱に入らない私物は、どうすることになっているか。",
+      "passage": "社員各位\n総務部からのお知らせ\n本社オフィスの移転について\n現在の本社オフィスは、来年3月末をもって閉鎖し、4月1日より下記の新オフィスへ移転することになりました。\n新住所：東京都港区海岸2丁目4番8号　海岸ビル6階（田町駅から徒歩8分）\n移転に伴い、3月28日から30日まで、電話およびメールは使用できません。また、引っ越し作業のため、3月27日は午後3時に業務を終了します。\n各自の荷物は、3月25日までに、配布された段ボール箱（1人2箱まで）にまとめてください。箱に入らない私物は、各自で持ち帰るようお願いします。\nなお、新オフィスの座席は固定席ではなく、自由に選べるフリーアドレス制となります。会議室の予約方法については、追ってご案内します。移転に関するお問い合わせは、総務部（内線234）までお願いいたします。",
+      "options": [
+       "各自で持ち帰る",
+       "総務部に預ける",
+       "会社が新オフィスへ運ぶ",
+       "箱を買い足して入れる"
+      ],
+      "answer": 0,
+      "explanation": "Items that do not fit in the boxes must be taken home by each employee."
+     },
+     {
+      "id": "n2-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "新オフィスについて正しいものはどれか。",
+      "passage": "社員各位\n総務部からのお知らせ\n本社オフィスの移転について\n現在の本社オフィスは、来年3月末をもって閉鎖し、4月1日より下記の新オフィスへ移転することになりました。\n新住所：東京都港区海岸2丁目4番8号　海岸ビル6階（田町駅から徒歩8分）\n移転に伴い、3月28日から30日まで、電話およびメールは使用できません。また、引っ越し作業のため、3月27日は午後3時に業務を終了します。\n各自の荷物は、3月25日までに、配布された段ボール箱（1人2箱まで）にまとめてください。箱に入らない私物は、各自で持ち帰るようお願いします。\nなお、新オフィスの座席は固定席ではなく、自由に選べるフリーアドレス制となります。会議室の予約方法については、追ってご案内します。移転に関するお問い合わせは、総務部（内線234）までお願いいたします。",
+      "options": [
+       "座席は総務部が決める",
+       "座席は固定されている",
+       "会議室の予約方法は決まっている",
+       "座席は自由に選べる"
+      ],
+      "answer": 3,
+      "explanation": "The new office uses a free-address system: seats are not fixed and can be chosen freely."
+     },
+     {
+      "id": "n2-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "若いころの筆者が新しいことに挑戦できなかったのはなぜか。",
+      "passage": "人は誰でも失敗する。大切なのは、失敗したかどうかではなく、失敗したあとにどうするかである。\n若いころの私は、失敗をひどく恐れていた。失敗すると、周りの人に笑われるのではないか、能力がないと思われるのではないかと心配で、新しいことに挑戦できなかった。しかし、あるとき先輩に言われた言葉が私を変えた。「失敗しない人は、何もしない人だ」という言葉である。\n考えてみれば、私たちが今、当たり前のように使っているものの多くは、数え切れない失敗の積み重ねの上に生まれたものだ。発明家は実験に何度も失敗し、そのたびに原因を考え、改良を重ねてきた。失敗は、成功への近道を示す貴重な情報なのである。\nもちろん、同じ失敗を繰り返すだけでは意味がない。失敗した原因を振り返り、次に生かしてこそ、失敗は経験となる。失敗を恐れて何もしないより、失敗から学びながら前に進むほうが、ずっと豊かな人生が送れるはずだ。",
+      "options": [
+       "先輩に止められたから",
+       "失敗した経験が一度もなかったから",
+       "時間とお金がなかったから",
+       "失敗して、周りの人に笑われたり能力がないと思われたりするのが心配だったから"
+      ],
+      "answer": 3,
+      "explanation": "He feared being laughed at and thought incapable if he failed."
+     },
+     {
+      "id": "n2-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "先輩の言葉「失敗しない人は、何もしない人だ」は、どういう意味か。",
+      "passage": "人は誰でも失敗する。大切なのは、失敗したかどうかではなく、失敗したあとにどうするかである。\n若いころの私は、失敗をひどく恐れていた。失敗すると、周りの人に笑われるのではないか、能力がないと思われるのではないかと心配で、新しいことに挑戦できなかった。しかし、あるとき先輩に言われた言葉が私を変えた。「失敗しない人は、何もしない人だ」という言葉である。\n考えてみれば、私たちが今、当たり前のように使っているものの多くは、数え切れない失敗の積み重ねの上に生まれたものだ。発明家は実験に何度も失敗し、そのたびに原因を考え、改良を重ねてきた。失敗は、成功への近道を示す貴重な情報なのである。\nもちろん、同じ失敗を繰り返すだけでは意味がない。失敗した原因を振り返り、次に生かしてこそ、失敗は経験となる。失敗を恐れて何もしないより、失敗から学びながら前に進むほうが、ずっと豊かな人生が送れるはずだ。",
+      "options": [
+       "何もしない人は立派だ",
+       "失敗は恥ずかしいことだ",
+       "挑戦する人は失敗するもので、失敗しないのは何もしていないからだ",
+       "失敗しないように努力すべきだ"
+      ],
+      "answer": 2,
+      "explanation": "The senior's point: only people who do nothing never fail; those who try will fail sometimes."
+     },
+     {
+      "id": "n2-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が失敗を「貴重な情報」と言っているのはなぜか。",
+      "passage": "人は誰でも失敗する。大切なのは、失敗したかどうかではなく、失敗したあとにどうするかである。\n若いころの私は、失敗をひどく恐れていた。失敗すると、周りの人に笑われるのではないか、能力がないと思われるのではないかと心配で、新しいことに挑戦できなかった。しかし、あるとき先輩に言われた言葉が私を変えた。「失敗しない人は、何もしない人だ」という言葉である。\n考えてみれば、私たちが今、当たり前のように使っているものの多くは、数え切れない失敗の積み重ねの上に生まれたものだ。発明家は実験に何度も失敗し、そのたびに原因を考え、改良を重ねてきた。失敗は、成功への近道を示す貴重な情報なのである。\nもちろん、同じ失敗を繰り返すだけでは意味がない。失敗した原因を振り返り、次に生かしてこそ、失敗は経験となる。失敗を恐れて何もしないより、失敗から学びながら前に進むほうが、ずっと豊かな人生が送れるはずだ。",
+      "options": [
+       "失敗すると有名になれるから",
+       "失敗は成功への近道を示してくれるから",
+       "失敗の話は本が売れるから",
+       "失敗すれば原因を考えなくて済むから"
+      ],
+      "answer": 1,
+      "explanation": "Failure shows the shortcut to success: inventors examined causes and improved each time."
+     },
+     {
+      "id": "n2-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者の考えとして最も適切なものはどれか。",
+      "passage": "人は誰でも失敗する。大切なのは、失敗したかどうかではなく、失敗したあとにどうするかである。\n若いころの私は、失敗をひどく恐れていた。失敗すると、周りの人に笑われるのではないか、能力がないと思われるのではないかと心配で、新しいことに挑戦できなかった。しかし、あるとき先輩に言われた言葉が私を変えた。「失敗しない人は、何もしない人だ」という言葉である。\n考えてみれば、私たちが今、当たり前のように使っているものの多くは、数え切れない失敗の積み重ねの上に生まれたものだ。発明家は実験に何度も失敗し、そのたびに原因を考え、改良を重ねてきた。失敗は、成功への近道を示す貴重な情報なのである。\nもちろん、同じ失敗を繰り返すだけでは意味がない。失敗した原因を振り返り、次に生かしてこそ、失敗は経験となる。失敗を恐れて何もしないより、失敗から学びながら前に進むほうが、ずっと豊かな人生が送れるはずだ。",
+      "options": [
+       "失敗は繰り返したほうがいい",
+       "失敗を恐れて何もしないのが一番だ",
+       "失敗したらすぐにあきらめるべきだ",
+       "失敗の原因を振り返り、次に生かすことが大切だ"
+      ],
+      "answer": 3,
+      "explanation": "Author's intent: failure becomes experience only when you reflect on its cause and apply it next time."
+     },
+     {
+      "id": "n2-r13",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "会社員のアンさんは、仕事で日本語を使います。平日の夜に通えて、敬語を学べる講座はどれか。",
+      "passage": "春の講座のご案内\nさくら文化センターでは、4月から始まる春の講座の受講生を募集しています。\n毎週月曜日　10:00〜11:30　受講料：3か月18,000円　定員20名　初心者向け。旅行で使える会話を中心に学びます。\n毎週水曜日　19:00〜20:30　受講料：3か月24,000円　定員15名　仕事で日本語を使う外国人の方向け。敬語やメールの書き方を学びます。\n毎週土曜日　13:00〜15:00　受講料：3か月21,000円（材料費は別）　定員12名　初心者歓迎。道具は各自でご用意ください。\n毎週火曜日・金曜日　7:30〜8:30　受講料：3か月15,000円　定員25名　朝の時間を有効に使いたい方に。動きやすい服装でお越しください。\n申し込みは3月20日までに、センター受付またはホームページでお願いします。定員になり次第、締め切ります。受講料は申し込み時に全額お支払いください。一度お支払いいただいた受講料は、原則として返金できません。",
+      "options": [
+       "ビジネス日本語",
+       "英会話入門",
+       "水彩画教室",
+       "ヨガ教室"
+      ],
+      "answer": 0,
+      "explanation": "ビジネス日本語 is Wednesday 19:00–20:30, for foreigners who use Japanese at work, and covers keigo."
+     },
+     {
+      "id": "n2-r14",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "仕事が始まる前の朝の時間に運動をしたい人に合う講座はどれか。",
+      "passage": "春の講座のご案内\nさくら文化センターでは、4月から始まる春の講座の受講生を募集しています。\n毎週月曜日　10:00〜11:30　受講料：3か月18,000円　定員20名　初心者向け。旅行で使える会話を中心に学びます。\n毎週水曜日　19:00〜20:30　受講料：3か月24,000円　定員15名　仕事で日本語を使う外国人の方向け。敬語やメールの書き方を学びます。\n毎週土曜日　13:00〜15:00　受講料：3か月21,000円（材料費は別）　定員12名　初心者歓迎。道具は各自でご用意ください。\n毎週火曜日・金曜日　7:30〜8:30　受講料：3か月15,000円　定員25名　朝の時間を有効に使いたい方に。動きやすい服装でお越しください。\n申し込みは3月20日までに、センター受付またはホームページでお願いします。定員になり次第、締め切ります。受講料は申し込み時に全額お支払いください。一度お支払いいただいた受講料は、原則として返金できません。",
+      "options": [
+       "英会話入門",
+       "水彩画教室",
+       "ヨガ教室",
+       "ビジネス日本語"
+      ],
+      "answer": 2,
+      "explanation": "ヨガ教室 runs Tue/Fri 7:30–8:30, in the morning before work."
+     },
+     {
+      "id": "n2-r15",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "水彩画教室について正しいものはどれか。",
+      "passage": "春の講座のご案内\nさくら文化センターでは、4月から始まる春の講座の受講生を募集しています。\n毎週月曜日　10:00〜11:30　受講料：3か月18,000円　定員20名　初心者向け。旅行で使える会話を中心に学びます。\n毎週水曜日　19:00〜20:30　受講料：3か月24,000円　定員15名　仕事で日本語を使う外国人の方向け。敬語やメールの書き方を学びます。\n毎週土曜日　13:00〜15:00　受講料：3か月21,000円（材料費は別）　定員12名　初心者歓迎。道具は各自でご用意ください。\n毎週火曜日・金曜日　7:30〜8:30　受講料：3か月15,000円　定員25名　朝の時間を有効に使いたい方に。動きやすい服装でお越しください。\n申し込みは3月20日までに、センター受付またはホームページでお願いします。定員になり次第、締め切ります。受講料は申し込み時に全額お支払いください。一度お支払いいただいた受講料は、原則として返金できません。",
+      "options": [
+       "材料費は受講料に含まれている",
+       "受講料は3か月で21,000円で、材料費は別にかかる",
+       "道具はセンターが貸してくれる",
+       "平日の夜に開かれる"
+      ],
+      "answer": 1,
+      "explanation": "The fee is 21,000 yen for 3 months, materials cost extra, and students bring their own tools; it is on Saturday afternoons."
+     },
+     {
+      "id": "n2-r16",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "受講料の支払いについて正しいものはどれか。",
+      "passage": "春の講座のご案内\nさくら文化センターでは、4月から始まる春の講座の受講生を募集しています。\n毎週月曜日　10:00〜11:30　受講料：3か月18,000円　定員20名　初心者向け。旅行で使える会話を中心に学びます。\n毎週水曜日　19:00〜20:30　受講料：3か月24,000円　定員15名　仕事で日本語を使う外国人の方向け。敬語やメールの書き方を学びます。\n毎週土曜日　13:00〜15:00　受講料：3か月21,000円（材料費は別）　定員12名　初心者歓迎。道具は各自でご用意ください。\n毎週火曜日・金曜日　7:30〜8:30　受講料：3か月15,000円　定員25名　朝の時間を有効に使いたい方に。動きやすい服装でお越しください。\n申し込みは3月20日までに、センター受付またはホームページでお願いします。定員になり次第、締め切ります。受講料は申し込み時に全額お支払いください。一度お支払いいただいた受講料は、原則として返金できません。",
+      "options": [
+       "毎月分けて払うことができる",
+       "申し込み時に全額払い、原則として返金できない",
+       "初回は無料で試すことができる",
+       "講座が終わってから払う"
+      ],
+      "answer": 1,
+      "explanation": "Fees are paid in full at application and are, in principle, non-refundable."
+     },
+     {
+      "id": "n2-r17",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "英会話入門について正しいものはどれか。",
+      "passage": "春の講座のご案内\nさくら文化センターでは、4月から始まる春の講座の受講生を募集しています。\n毎週月曜日　10:00〜11:30　受講料：3か月18,000円　定員20名　初心者向け。旅行で使える会話を中心に学びます。\n毎週水曜日　19:00〜20:30　受講料：3か月24,000円　定員15名　仕事で日本語を使う外国人の方向け。敬語やメールの書き方を学びます。\n毎週土曜日　13:00〜15:00　受講料：3か月21,000円（材料費は別）　定員12名　初心者歓迎。道具は各自でご用意ください。\n毎週火曜日・金曜日　7:30〜8:30　受講料：3か月15,000円　定員25名　朝の時間を有効に使いたい方に。動きやすい服装でお越しください。\n申し込みは3月20日までに、センター受付またはホームページでお願いします。定員になり次第、締め切ります。受講料は申し込み時に全額お支払いください。一度お支払いいただいた受講料は、原則として返金できません。",
+      "options": [
+       "上級者向けの講座である",
+       "旅行で使える会話を中心に学ぶ初心者向けの講座である",
+       "毎週水曜日の夜に開かれる",
+       "定員は15名である"
+      ],
+      "answer": 1,
+      "explanation": "英会話入門 is a beginner course on Monday mornings focusing on conversation useful for travel."
+     },
+     {
+      "id": "n2-r18",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "商店街は最近どのように変わったか。",
+      "passage": "最近、私の住む町の商店街に、若い人が経営する店が増えてきた。昔ながらの豆腐屋や八百屋の間に、小さなカフェや、手作りの雑貨を売る店ができ、休日には町外からも多くの人が訪れるようになった。週末には子ども向けの工作教室が開かれることもあり、家族連れの姿も目立つ。\n変化を喜ぶ声がある一方で、不安を感じる人もいる。長年商店街を支えてきた店主の一人は、「店が増えるのはうれしいが、家賃が上がって、古い店が続けられなくなるのではないか」と話す。\n実際、新しいカフェが老舗の豆腐屋の豆腐を使ったメニューを出すなど、協力の動きも少しずつ広がっている。商店街の良さは、店の人と客が顔見知りで、会話を楽しみながら買い物ができることだと思う。新しさだけを追い求めれば、その良さは失われてしまうだろう。新しい店と古い店が互いに協力し合うことで、商店街はこれからも町の中心であり続けられるのではないか。",
+      "options": [
+       "古い店がすべて閉店した",
+       "商店街への客が減った",
+       "若い人が経営する店が増え、町外からも人が訪れるようになった",
+       "大きなスーパーができた"
+      ],
+      "answer": 2,
+      "explanation": "New shops run by young people have opened, and visitors now come from outside the town on holidays."
+     },
+     {
+      "id": "n2-r19",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "長年商店街を支えてきた店主が不安に思っていることは何か。",
+      "passage": "最近、私の住む町の商店街に、若い人が経営する店が増えてきた。昔ながらの豆腐屋や八百屋の間に、小さなカフェや、手作りの雑貨を売る店ができ、休日には町外からも多くの人が訪れるようになった。週末には子ども向けの工作教室が開かれることもあり、家族連れの姿も目立つ。\n変化を喜ぶ声がある一方で、不安を感じる人もいる。長年商店街を支えてきた店主の一人は、「店が増えるのはうれしいが、家賃が上がって、古い店が続けられなくなるのではないか」と話す。\n実際、新しいカフェが老舗の豆腐屋の豆腐を使ったメニューを出すなど、協力の動きも少しずつ広がっている。商店街の良さは、店の人と客が顔見知りで、会話を楽しみながら買い物ができることだと思う。新しさだけを追い求めれば、その良さは失われてしまうだろう。新しい店と古い店が互いに協力し合うことで、商店街はこれからも町の中心であり続けられるのではないか。",
+      "options": [
+       "若い店主との会話が少ないこと",
+       "家賃が上がり、古い店が続けられなくなること",
+       "客の年齢層が高くなること",
+       "カフェが増えすぎること"
+      ],
+      "answer": 1,
+      "explanation": "The long-time shopkeeper worries rising rent may make it impossible for old shops to continue."
+     },
+     {
+      "id": "n2-r20",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が考える商店街の良さとは何か。",
+      "passage": "最近、私の住む町の商店街に、若い人が経営する店が増えてきた。昔ながらの豆腐屋や八百屋の間に、小さなカフェや、手作りの雑貨を売る店ができ、休日には町外からも多くの人が訪れるようになった。週末には子ども向けの工作教室が開かれることもあり、家族連れの姿も目立つ。\n変化を喜ぶ声がある一方で、不安を感じる人もいる。長年商店街を支えてきた店主の一人は、「店が増えるのはうれしいが、家賃が上がって、古い店が続けられなくなるのではないか」と話す。\n実際、新しいカフェが老舗の豆腐屋の豆腐を使ったメニューを出すなど、協力の動きも少しずつ広がっている。商店街の良さは、店の人と客が顔見知りで、会話を楽しみながら買い物ができることだと思う。新しさだけを追い求めれば、その良さは失われてしまうだろう。新しい店と古い店が互いに協力し合うことで、商店街はこれからも町の中心であり続けられるのではないか。",
+      "options": [
+       "品物の値段が安いこと",
+       "店が新しくてきれいなこと",
+       "駐車場が広いこと",
+       "店の人と客が会話を楽しみながら買い物ができること"
+      ],
+      "answer": 3,
+      "explanation": "The author values that shopkeepers and customers know each other and can enjoy conversation while shopping."
+     },
+     {
+      "id": "n2-r21",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "最近、私の住む町の商店街に、若い人が経営する店が増えてきた。昔ながらの豆腐屋や八百屋の間に、小さなカフェや、手作りの雑貨を売る店ができ、休日には町外からも多くの人が訪れるようになった。週末には子ども向けの工作教室が開かれることもあり、家族連れの姿も目立つ。\n変化を喜ぶ声がある一方で、不安を感じる人もいる。長年商店街を支えてきた店主の一人は、「店が増えるのはうれしいが、家賃が上がって、古い店が続けられなくなるのではないか」と話す。\n実際、新しいカフェが老舗の豆腐屋の豆腐を使ったメニューを出すなど、協力の動きも少しずつ広がっている。商店街の良さは、店の人と客が顔見知りで、会話を楽しみながら買い物ができることだと思う。新しさだけを追い求めれば、その良さは失われてしまうだろう。新しい店と古い店が互いに協力し合うことで、商店街はこれからも町の中心であり続けられるのではないか。",
+      "options": [
+       "新しい店と古い店が協力し合うことが大切だ",
+       "商店街は変化しないほうがいい",
+       "若い人の店だけが残るべきだ",
+       "家賃を下げるよう行政に頼むべきだ"
+      ],
+      "answer": 0,
+      "explanation": "Author's intent: new and old shops cooperating is what will keep the shopping street at the heart of the town."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "会議はいつ開かれますか。",
+      "passage": null,
+      "options": [
+       "火曜日の午後",
+       "木曜日の午後",
+       "火曜日の午前10時",
+       "木曜日の午前10時"
+      ],
+      "answer": 3,
+      "explanation": "Tuesday is out because of the man's business trip; the meeting is set for Thursday at 10:00.",
+      "transcript": "女：課長、来週の会議の日程なんですが、火曜日の午後か、木曜日の午前で調整していただけますか。\n男：火曜日は出張で大阪へ行くんだ。木曜日の午前なら大丈夫だよ。\n女：では、木曜日の10時から会議室を予約しておきます。\n男：ありがとう。あ、資料は前日までにメールで送ってくれるかな。\n女：はい、承知しました。",
+      "audio": "assets/audio/model-tests/n2/l01.mp3"
+     },
+     {
+      "id": "n2-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人はこのあと、まず何をしますか。",
+      "passage": null,
+      "options": [
+       "資料を完成させる",
+       "プレゼンの練習をする",
+       "家に帰って休む",
+       "上司に報告する"
+      ],
+      "answer": 2,
+      "explanation": "The woman tells him to go home and rest; they will finish the materials together tomorrow morning.",
+      "transcript": "男：すみません、明日のプレゼンの資料、まだ完成していないんですが…。\n女：大丈夫ですよ。今日はもう遅いので、残りは明日の朝、一緒に仕上げましょう。今夜は早く帰って休んでください。\n男：ありがとうございます。では、お先に失礼します。",
+      "audio": "assets/audio/model-tests/n2/l02.mp3"
+     },
+     {
+      "id": "n2-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "このアナウンスの内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "自由席は1号車から3号車である",
+       "この列車は大阪行きである",
+       "列車は30分遅れている",
+       "白線の外側で待たなければならない"
+      ],
+      "answer": 0,
+      "explanation": "The announcement is for the Tokyo-bound Hikari express; free (non-reserved) seats are cars 1–3.",
+      "transcript": "アナウンス：まもなく、3番線に特急ひかり号、東京行きが参ります。通過する列車がありますので、白線の内側までお下がりください。なお、この列車の自由席は1号車から3号車です。",
+      "audio": "assets/audio/model-tests/n2/l03.mp3"
+     },
+     {
+      "id": "n2-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の発言に対する返事として最もよいものはどれですか。\n女：すみません、この荷物、2階まで運んでもらえませんか。",
+      "passage": null,
+      "options": [
+       "いいえ、運びませんでした。",
+       "2階にありますよ。",
+       "重そうですね。",
+       "いいですよ。今すぐ運びます。"
+      ],
+      "answer": 3,
+      "explanation": "The natural response to a request is acceptance: 'Sure, I'll carry it right away.'",
+      "transcript": "女：すみません、この荷物、2階まで運んでもらえませんか。",
+      "audio": "assets/audio/model-tests/n2/l04.mp3"
+     },
+     {
+      "id": "n2-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人の誘いに対する返事として最もよいものはどれですか。\n男：今度の日曜日、みんなでバーベキューをしない？",
+      "passage": null,
+      "options": [
+       "先約があるから、行くよ。",
+       "誘ってくれてありがとう。でも、その日は先約があって行けないんだ。ごめん。",
+       "その日は暇だから、たぶん行かない。",
+       "行きたくないから、先約があることにする。"
+      ],
+      "answer": 1,
+      "explanation": "A polite refusal thanks the speaker for the invitation, then explains a prior engagement and apologises.",
+      "transcript": "男：今度の日曜日、みんなでバーベキューをしない？",
+      "audio": "assets/audio/model-tests/n2/l05.mp3"
+     },
+     {
+      "id": "n2-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "話の内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "徹夜で勉強すると記憶が定着する",
+       "試験の前日は眠らないほうがいい",
+       "睡眠は記憶とは関係がない",
+       "眠っている間に、脳がその日に学んだことを整理する"
+      ],
+      "answer": 3,
+      "explanation": "The lecturer explains that during sleep the brain organises the day's learning into long-term memory.",
+      "transcript": "男：睡眠は、記憶を整理するために欠かせない働きをしています。眠っている間に、脳はその日に学んだことを整理し、必要な情報を長期の記憶として保存します。ですから、試験の前日に徹夜で勉強するより、しっかり眠ったほうが、覚えた内容が定着しやすいのです。",
+      "audio": "assets/audio/model-tests/n2/l06.mp3"
+     },
+     {
+      "id": "n2-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は土曜日の何時から予約しましたか。",
+      "passage": null,
+      "options": [
+       "夜7時",
+       "夜8時",
+       "夜8時半",
+       "夜9時"
+      ],
+      "answer": 2,
+      "explanation": "7 p.m. was fully booked, so he accepted the 8:30 p.m. slot the clerk offered.",
+      "transcript": "女：はい、レストランさくらでございます。\n男：あのう、今週の土曜日の夜7時に、4名で予約したいのですが。\n女：申し訳ございません。土曜日の7時は満席でして、8時半でしたら空いておりますが、いかがでしょうか。\n男：では、8時半でお願いします。\n女：かしこまりました。お名前とお電話番号をお願いいたします。",
+      "audio": "assets/audio/model-tests/n2/l07.mp3"
+     },
+     {
+      "id": "n2-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人はコピーについて、何をしなければなりませんか。",
+      "passage": null,
+      "options": [
+       "13部取って、会議室に置く",
+       "30部取って、女の人に渡す",
+       "30部取って、会議室に置いておく",
+       "会議が終わってから30部取る"
+      ],
+      "answer": 2,
+      "explanation": "He must make 30 copies for the 1 p.m. meeting and leave them in the meeting room.",
+      "transcript": "女：田中さん、悪いんだけど、この書類のコピーを30部取ってもらえないかな。午後1時の会議で使うの。\n男：分かりました。今すぐやります。\n女：ありがとう。終わったら、会議室に置いておいてね。",
+      "audio": "assets/audio/model-tests/n2/l08.mp3"
+     },
+     {
+      "id": "n2-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "駅弁フェアについて正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "1階の特設会場で開かれる",
+       "記念品は来店者全員がもらえる",
+       "駅弁は予約しなければならない",
+       "5階で3日間開かれる"
+      ],
+      "answer": 3,
+      "explanation": "The fair is on the 5th floor and runs for three days; the souvenir is limited to the first 100 people.",
+      "transcript": "アナウンス：本日はご来店いただき、誠にありがとうございます。5階特設会場では、本日より3日間、全国の有名な駅弁を集めた「駅弁フェア」を開催しております。数に限りがございますので、お早めにお買い求めください。また、本日午後3時より、1階入口前で、先着100名様に記念品をプレゼントいたします。",
+      "audio": "assets/audio/model-tests/n2/l09.mp3"
+     },
+     {
+      "id": "n2-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は、母親へのプレゼントに何を買うことにしましたか。",
+      "passage": null,
+      "options": [
+       "花束",
+       "料理の本",
+       "明るい色のスカーフ",
+       "赤いエプロン"
+      ],
+      "answer": 3,
+      "explanation": "Since his mother has started cooking classes and likes bright colours, he decides on a red apron.",
+      "transcript": "男：母の日のプレゼント、何にしようか迷っているんだ。花は去年あげたし…。\n女：お母さん、最近、料理教室に通い始めたんでしょう。エプロンはどう？\n男：いいね。でも、色がたくさんあって迷うなあ。\n女：お母さんは明るい色が好きだって言っていたよ。\n男：じゃあ、赤いエプロンにしよう。",
+      "audio": "assets/audio/model-tests/n2/l10.mp3"
+     },
+     {
+      "id": "n2-l11",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人の発言に対する返事として最もよいものはどれですか。\n男：昨日は手伝ってくれて、本当に助かったよ。ありがとう。",
+      "passage": null,
+      "options": [
+       "いいえ、どういたしまして。",
+       "ありがとう。助かったよ。",
+       "それは大変でしたね。",
+       "手伝ってくれてありがとう。"
+      ],
+      "answer": 0,
+      "explanation": "In response to thanks, どういたしまして ('you're welcome') is the appropriate reply.",
+      "transcript": "男：昨日は手伝ってくれて、本当に助かったよ。ありがとう。",
+      "audio": "assets/audio/model-tests/n2/l11.mp3"
+     },
+     {
+      "id": "n2-l12",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "このニュースの内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "給食の値段が来月から下がる",
+       "市内の小学校が来月から減る",
+       "給食の残りを肥料にして、ゴミを減らす取り組みが始まる",
+       "農家が給食を作ることになった"
+      ],
+      "answer": 2,
+      "explanation": "The city will turn school-lunch leftovers into fertiliser for local farmers, aiming to cut waste by about 10%.",
+      "transcript": "女：市は来月から、市内の全ての小学校で、給食の残りを肥料にする取り組みを始めると発表しました。これまで捨てられていた給食の残りを集めて肥料にし、地域の農家に提供します。市では、この取り組みにより、ゴミの量を年間で約10パーセント減らすことができると見込んでいます。",
+      "audio": "assets/audio/model-tests/n2/l12.mp3"
+     }
+    ]
+   }
+  ]
+ }
+]

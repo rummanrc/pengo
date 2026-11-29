@@ -1,0 +1,962 @@
+[
+ {
+  "id": "model-n3-1",
+  "level": "N3",
+  "title": "Pengo Model Test N3-1",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "この町は買い物に便利で、住みやすいです。「便利」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "べんり",
+       "びんり",
+       "へんり",
+       "べんに"
+      ],
+      "answer": 0,
+      "explanation": "便利 (convenient) is read べんり."
+     },
+     {
+      "id": "n3-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "友達との約束を忘れてはいけません。「約束」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "よくそく",
+       "やくぞく",
+       "やくそく",
+       "やっそく"
+      ],
+      "answer": 2,
+      "explanation": "約束 (promise/appointment) is read やくそく."
+     },
+     {
+      "id": "n3-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "旅行の前に、切符やホテルの準備をしました。「準備」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "じゅんぴ",
+       "じゅんび",
+       "しゅんび",
+       "じゅんみ"
+      ],
+      "answer": 1,
+      "explanation": "準備 (preparation) is read じゅんび."
+     },
+     {
+      "id": "n3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼は日本で働いた経験があります。「経験」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "けいげん",
+       "きょうけん",
+       "けいけい",
+       "けいけん"
+      ],
+      "answer": 3,
+      "explanation": "経験 (experience) is read けいけん."
+     },
+     {
+      "id": "n3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "困った時は、一人で悩まないで、先生に相談してください。「相談」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "そうたん",
+       "あいだん",
+       "そうだん",
+       "そうなん"
+      ],
+      "answer": 2,
+      "explanation": "相談 (consultation/advice) is read そうだん."
+     },
+     {
+      "id": "n3-v06",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "電車の時間に間に合いそうになかったので、駅まで（　）歩きました。",
+      "passage": null,
+      "options": [
+       "急いで",
+       "急がせて",
+       "急ぐなら",
+       "急いでも"
+      ],
+      "answer": 0,
+      "explanation": "急いで歩く means 'walk in a hurry'; the others do not fit the meaning or grammar here."
+     },
+     {
+      "id": "n3-v07",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "昨日送った荷物が、今日の朝、友達の家に（　）。",
+      "passage": null,
+      "options": [
+       "届けました",
+       "届きましたら",
+       "届けさせました",
+       "届きました"
+      ],
+      "answer": 3,
+      "explanation": "届く is the intransitive 'to arrive/be delivered'; 届ける would need a person sending it as the subject."
+     },
+     {
+      "id": "n3-v08",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この町は、外国から来た人が年々（　）います。",
+      "passage": null,
+      "options": [
+       "増やして",
+       "増えて",
+       "増えさせて",
+       "増えたら"
+      ],
+      "answer": 1,
+      "explanation": "人が増える uses the intransitive 増える ('increase'); 増やす is transitive and needs an object."
+     },
+     {
+      "id": "n3-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "新しい仕事にも、だいぶ（　）きました。",
+      "passage": null,
+      "options": [
+       "慣れさせて",
+       "慣れて",
+       "慣らして",
+       "慣れる"
+      ],
+      "answer": 1,
+      "explanation": "慣れる means 'to get used to'; 〜てきました shows the gradual change up to now."
+     },
+     {
+      "id": "n3-v10",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「宿題は だいたい 終わりました。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "全部",
+       "少しだけ",
+       "半分だけ",
+       "ほとんど"
+      ],
+      "answer": 3,
+      "explanation": "だいたい here means 'mostly/almost all', which is closest to ほとんど."
+     },
+     {
+      "id": "n3-v11",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「突然、雨が降り出しました。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "急に",
+       "静かに",
+       "時々",
+       "やっと"
+      ],
+      "answer": 0,
+      "explanation": "突然 (suddenly) is closest in meaning to 急に."
+     },
+     {
+      "id": "n3-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「いろいろ考えましたが、結局、行かないことにしました。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "初めに",
+       "途中で",
+       "最後には",
+       "別々に"
+      ],
+      "answer": 2,
+      "explanation": "結局 means 'in the end/after all', closest to 最後には."
+     },
+     {
+      "id": "n3-v13",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「遠慮」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "電車に遠慮して、遅れてしまいました。",
+       "彼は遠慮が速いので、よく勝ちます。",
+       "店で遠慮を買って、家に帰りました。",
+       "遠慮しないで、もっと食べてください。"
+      ],
+      "answer": 3,
+      "explanation": "遠慮 means refraining out of politeness; 遠慮しないでください is the natural invitation to not hold back."
+     },
+     {
+      "id": "n3-v14",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「連絡」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "駅から家まで、連絡が30分かかります。",
+       "遅れる時は、必ず連絡してください。",
+       "明日の連絡は3時から始まります。",
+       "連絡を開けて、中を見ました。"
+      ],
+      "answer": 1,
+      "explanation": "連絡 means contact/notice; the other sentences misuse it for time, a meeting, and an envelope."
+     },
+     {
+      "id": "n3-v15",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「迎える」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "山を迎えて、一番上まで登りました。",
+       "迎えるを机の上に置きました。",
+       "駅で、帰ってきた友達を迎えました。",
+       "雨が迎えてきたので、傘をさしました。"
+      ],
+      "answer": 2,
+      "explanation": "迎える means to go out to meet/welcome someone arriving, as in meeting a friend at the station."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "パスポートをなくした時は、どうすれ（　）ですか。",
+      "passage": null,
+      "options": [
+       "てもいい",
+       "ばよかった",
+       "ばいい",
+       "なければ"
+      ],
+      "answer": 2,
+      "explanation": "どうすればいいですか is the set pattern for asking what one should do (〜ばいい)."
+     },
+     {
+      "id": "n3-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "明日は大切な試験があるので、今晩は勉強し（　）。",
+      "passage": null,
+      "options": [
+       "なければなりません",
+       "なくてもいいです",
+       "てはいけません",
+       "ないでください"
+      ],
+      "answer": 0,
+      "explanation": "〜なければならない expresses obligation: 'I have to study tonight.'"
+     },
+     {
+      "id": "n3-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "大切な傘を、電車の中に忘れ（　）。",
+      "passage": null,
+      "options": [
+       "ておきました",
+       "てみました",
+       "てありました",
+       "てしまいました"
+      ],
+      "answer": 3,
+      "explanation": "〜てしまう expresses an unfortunate completed action, fitting a regretted forgetting."
+     },
+     {
+      "id": "n3-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "毎日練習して、自転車に乗れる（　）。",
+      "passage": null,
+      "options": [
+       "ことになりました",
+       "ようになりました",
+       "そうになりました",
+       "わけになりました"
+      ],
+      "answer": 1,
+      "explanation": "〜ようになる expresses a change into a state of being able to do something."
+     },
+     {
+      "id": "n3-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "私は子どものころ、富士山に登っ（　）。",
+      "passage": null,
+      "options": [
+       "たことがあります",
+       "たところです",
+       "たばかりです",
+       "たままです"
+      ],
+      "answer": 0,
+      "explanation": "〜たことがある expresses past experience; たばかり/たところ conflict with 子どものころ."
+     },
+     {
+      "id": "n3-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この橋は、100年前に建て（　）。",
+      "passage": null,
+      "options": [
+       "させました",
+       "られています",
+       "られました",
+       "られたいです"
+      ],
+      "answer": 2,
+      "explanation": "The bridge is the receiver of the action, so the passive 建てられました is correct."
+     },
+     {
+      "id": "n3-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "重い荷物を、友達が持っ（　）。",
+      "passage": null,
+      "options": [
+       "てあげました",
+       "てくれました",
+       "てもらいました",
+       "ておきました"
+      ],
+      "answer": 1,
+      "explanation": "友達が〜てくれる describes someone doing a favour for the speaker."
+     },
+     {
+      "id": "n3-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "空が暗くなってきました。今にも雨が（　）。",
+      "passage": null,
+      "options": [
+       "降るそうです",
+       "降りそうもないです",
+       "降らなそうです",
+       "降りそうです"
+      ],
+      "answer": 3,
+      "explanation": "Darkening sky is direct evidence, so the appearance form 降りそうだ is used, not the hearsay 降るそうだ."
+     },
+     {
+      "id": "n3-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "日本語が全然分からない（　）。少しは分かります。",
+      "passage": null,
+      "options": [
+       "わけです",
+       "はずです",
+       "ところです",
+       "わけではありません"
+      ],
+      "answer": 3,
+      "explanation": "〜わけではない partially denies the previous statement: 'It is not that I understand nothing.'"
+     },
+     {
+      "id": "n3-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "昨日買った（　）の傘が、もう壊れてしまいました。",
+      "passage": null,
+      "options": [
+       "ところ",
+       "ばかり",
+       "ため",
+       "まま"
+      ],
+      "answer": 1,
+      "explanation": "〜たばかり means 'just did', fitting 'the umbrella I bought only yesterday already broke'."
+     },
+     {
+      "id": "n3-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "私は ＿＿＿ 日本語を勉強しています。に入る正しい文を選んでください。",
+      "passage": null,
+      "options": [
+       "働く日本でために",
+       "ために日本で働く",
+       "日本で働くために",
+       "日本語を勉強しています日本で働くために"
+      ],
+      "answer": 2,
+      "explanation": "Verb-dictionary form + ために gives purpose: 日本で働くために日本語を勉強しています."
+     },
+     {
+      "id": "n3-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "私は ＿＿＿ 。に入る正しい文を選んでください。",
+      "passage": null,
+      "options": [
+       "雨が降ってきたので傘を買いました",
+       "傘を買いました雨が降ってきたので",
+       "雨が傘を降ってきたので買いました",
+       "降ってきたので雨が傘を買いました"
+      ],
+      "answer": 0,
+      "explanation": "The cause clause must come first: 雨が降ってきたので、傘を買いました."
+     },
+     {
+      "id": "n3-g13",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "私は毎朝、音楽を聞き（　）近くの公園を走っています。体にいいですし、気分もよくなります。",
+      "options": [
+       "ながらに",
+       "ながら",
+       "ながらも",
+       "ながらで"
+      ],
+      "answer": 1,
+      "explanation": "Verb-stem + ながら expresses doing two actions at the same time."
+     },
+     {
+      "id": "n3-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "大切なことは、忘れない（　）ノートに書いておいたほうがいいです。後で思い出そうとしても、なかなか思い出せません。",
+      "options": [
+       "ところに",
+       "ばかりに",
+       "うちに",
+       "くせに"
+      ],
+      "answer": 2,
+      "explanation": "〜ないうちに means 'while still not...; before it happens': write it down before forgetting."
+     },
+     {
+      "id": "n3-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "頭が痛かったので、薬を飲みました。でも、3時間たっても痛いままです。薬を飲んだ（　）、まだ頭が痛いのです。",
+      "options": [
+       "から",
+       "ので",
+       "ために",
+       "のに"
+      ],
+      "answer": 3,
+      "explanation": "〜のに expresses contrast: despite taking the medicine, the headache remains."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 40,
+    "questions": [
+     {
+      "id": "n3-r01",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、なぜ散歩を始めたのですか。",
+      "passage": "私は三年前から、毎朝散歩をするようにしています。初めは健康のために始めたのですが、今では散歩が一日の楽しみになっています。\n朝の町は静かで、空気が気持ちいいです。歩いていると、季節の変化に気づきます。春は川の近くの桜、夏は緑の多い公園の木、秋は色が変わる葉、冬は白くなる山が見えます。前は車や電車で通っていた道も、歩いてみると、新しい店や小さな花に気づくことがあります。\n散歩のいいところは、頭の中が整理できることです。仕事で困っていることがあっても、歩いているうちに、いい考えが浮かぶことがよくあります。それに、近所の人とあいさつをするようになって、友達も増えました。\n雨の日は休みますが、晴れた日は30分ぐらい歩きます。これからも、無理をしないで、長く続けたいと思っています。",
+      "options": [
+       "友達を増やすため",
+       "健康のため",
+       "仕事の考えをまとめるため",
+       "季節の変化を見るため"
+      ],
+      "answer": 1,
+      "explanation": "The writer says the walks began 健康のために (for health)."
+     },
+     {
+      "id": "n3-r02",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "秋には、何が見えるのですか。",
+      "passage": "私は三年前から、毎朝散歩をするようにしています。初めは健康のために始めたのですが、今では散歩が一日の楽しみになっています。\n朝の町は静かで、空気が気持ちいいです。歩いていると、季節の変化に気づきます。春は川の近くの桜、夏は緑の多い公園の木、秋は色が変わる葉、冬は白くなる山が見えます。前は車や電車で通っていた道も、歩いてみると、新しい店や小さな花に気づくことがあります。\n散歩のいいところは、頭の中が整理できることです。仕事で困っていることがあっても、歩いているうちに、いい考えが浮かぶことがよくあります。それに、近所の人とあいさつをするようになって、友達も増えました。\n雨の日は休みますが、晴れた日は30分ぐらい歩きます。これからも、無理をしないで、長く続けたいと思っています。",
+      "options": [
+       "川の近くの桜",
+       "緑の多い公園の木",
+       "白くなる山",
+       "色が変わる葉"
+      ],
+      "answer": 3,
+      "explanation": "For autumn the passage lists 色が変わる葉 (leaves that change colour)."
+     },
+     {
+      "id": "n3-r03",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "歩いてみて、気づくことは何ですか。",
+      "passage": "私は三年前から、毎朝散歩をするようにしています。初めは健康のために始めたのですが、今では散歩が一日の楽しみになっています。\n朝の町は静かで、空気が気持ちいいです。歩いていると、季節の変化に気づきます。春は川の近くの桜、夏は緑の多い公園の木、秋は色が変わる葉、冬は白くなる山が見えます。前は車や電車で通っていた道も、歩いてみると、新しい店や小さな花に気づくことがあります。\n散歩のいいところは、頭の中が整理できることです。仕事で困っていることがあっても、歩いているうちに、いい考えが浮かぶことがよくあります。それに、近所の人とあいさつをするようになって、友達も増えました。\n雨の日は休みますが、晴れた日は30分ぐらい歩きます。これからも、無理をしないで、長く続けたいと思っています。",
+      "options": [
+       "新しい店や小さな花",
+       "近所の人の名前",
+       "仕事の問題の答え",
+       "雨の日の楽しみ"
+      ],
+      "answer": 0,
+      "explanation": "Walking reveals 新しい店や小さな花 that were missed when passing by car or train."
+     },
+     {
+      "id": "n3-r04",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "散歩のいいところとして、書かれていることは何ですか。",
+      "passage": "私は三年前から、毎朝散歩をするようにしています。初めは健康のために始めたのですが、今では散歩が一日の楽しみになっています。\n朝の町は静かで、空気が気持ちいいです。歩いていると、季節の変化に気づきます。春は川の近くの桜、夏は緑の多い公園の木、秋は色が変わる葉、冬は白くなる山が見えます。前は車や電車で通っていた道も、歩いてみると、新しい店や小さな花に気づくことがあります。\n散歩のいいところは、頭の中が整理できることです。仕事で困っていることがあっても、歩いているうちに、いい考えが浮かぶことがよくあります。それに、近所の人とあいさつをするようになって、友達も増えました。\n雨の日は休みますが、晴れた日は30分ぐらい歩きます。これからも、無理をしないで、長く続けたいと思っています。",
+      "options": [
+       "雨の日も休まず歩けること",
+       "友達と一緒に走れること",
+       "歩いているうちに、いい考えが浮かぶこと",
+       "車より早く着くこと"
+      ],
+      "answer": 2,
+      "explanation": "The passage says good ideas often come while walking (いい考えが浮かぶ)."
+     },
+     {
+      "id": "n3-r05",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、これから散歩をどうしたいと思っていますか。",
+      "passage": "私は三年前から、毎朝散歩をするようにしています。初めは健康のために始めたのですが、今では散歩が一日の楽しみになっています。\n朝の町は静かで、空気が気持ちいいです。歩いていると、季節の変化に気づきます。春は川の近くの桜、夏は緑の多い公園の木、秋は色が変わる葉、冬は白くなる山が見えます。前は車や電車で通っていた道も、歩いてみると、新しい店や小さな花に気づくことがあります。\n散歩のいいところは、頭の中が整理できることです。仕事で困っていることがあっても、歩いているうちに、いい考えが浮かぶことがよくあります。それに、近所の人とあいさつをするようになって、友達も増えました。\n雨の日は休みますが、晴れた日は30分ぐらい歩きます。これからも、無理をしないで、長く続けたいと思っています。",
+      "options": [
+       "毎日1時間以上歩きたい",
+       "雨の日も必ず歩きたい",
+       "無理をしないで、長く続けたい",
+       "友達と競争しながら歩きたい"
+      ],
+      "answer": 2,
+      "explanation": "The last line: 無理をしないで、長く続けたい."
+     },
+     {
+      "id": "n3-r06",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "月曜日、プールは何時から開いていますか。",
+      "passage": "さくら市民プールからのお知らせ\nさくら市民プールは、7月1日から8月31日まで、毎日開いています。時間は午前9時から午後8時までですが、月曜日だけは午後1時からです。入場料は、大人400円、中学生と高校生は200円、小学生以下は無料です。ただし、小学生は大人と一緒に入らなければなりません。\nプールに入る前に、必ずシャワーを浴びてください。また、泳ぐ時は帽子をかぶらなければなりません。帽子は受付で借りることができます（100円）。\n8月10日は市民水泳大会があるため、一般の人は午前中、プールを使うことができません。午後1時からは普通に使えます。",
+      "options": [
+       "午前9時",
+       "午後1時",
+       "午前10時",
+       "午後8時"
+      ],
+      "answer": 1,
+      "explanation": "On Mondays only, the pool opens at 午後1時 instead of 午前9時."
+     },
+     {
+      "id": "n3-r07",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "高校生の入場料はいくらですか。",
+      "passage": "さくら市民プールからのお知らせ\nさくら市民プールは、7月1日から8月31日まで、毎日開いています。時間は午前9時から午後8時までですが、月曜日だけは午後1時からです。入場料は、大人400円、中学生と高校生は200円、小学生以下は無料です。ただし、小学生は大人と一緒に入らなければなりません。\nプールに入る前に、必ずシャワーを浴びてください。また、泳ぐ時は帽子をかぶらなければなりません。帽子は受付で借りることができます（100円）。\n8月10日は市民水泳大会があるため、一般の人は午前中、プールを使うことができません。午後1時からは普通に使えます。",
+      "options": [
+       "無料",
+       "100円",
+       "400円",
+       "200円"
+      ],
+      "answer": 3,
+      "explanation": "中学生と高校生は200円 — high school students pay 200 yen."
+     },
+     {
+      "id": "n3-r08",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "小学生がプールに入る時、気をつけることは何ですか。",
+      "passage": "さくら市民プールからのお知らせ\nさくら市民プールは、7月1日から8月31日まで、毎日開いています。時間は午前9時から午後8時までですが、月曜日だけは午後1時からです。入場料は、大人400円、中学生と高校生は200円、小学生以下は無料です。ただし、小学生は大人と一緒に入らなければなりません。\nプールに入る前に、必ずシャワーを浴びてください。また、泳ぐ時は帽子をかぶらなければなりません。帽子は受付で借りることができます（100円）。\n8月10日は市民水泳大会があるため、一般の人は午前中、プールを使うことができません。午後1時からは普通に使えます。",
+      "options": [
+       "大人と一緒に入らなければならない",
+       "帽子を買わなければならない",
+       "午前中に入らなければならない",
+       "シャワーを浴びなくてもいい"
+      ],
+      "answer": 0,
+      "explanation": "小学生は大人と一緒に入らなければなりません — elementary children must be with an adult."
+     },
+     {
+      "id": "n3-r09",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "帽子について、正しいものはどれですか。",
+      "passage": "さくら市民プールからのお知らせ\nさくら市民プールは、7月1日から8月31日まで、毎日開いています。時間は午前9時から午後8時までですが、月曜日だけは午後1時からです。入場料は、大人400円、中学生と高校生は200円、小学生以下は無料です。ただし、小学生は大人と一緒に入らなければなりません。\nプールに入る前に、必ずシャワーを浴びてください。また、泳ぐ時は帽子をかぶらなければなりません。帽子は受付で借りることができます（100円）。\n8月10日は市民水泳大会があるため、一般の人は午前中、プールを使うことができません。午後1時からは普通に使えます。",
+      "options": [
+       "受付で100円で借りることができる",
+       "プールで400円で買わなければならない",
+       "持っていない人は泳いではいけない",
+       "小学生はかぶらなくてもいい"
+      ],
+      "answer": 0,
+      "explanation": "帽子は受付で借りることができます（100円）— caps can be rented at reception for 100 yen."
+     },
+     {
+      "id": "n3-r10",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "8月10日の午前中、一般の人はどうですか。",
+      "passage": "さくら市民プールからのお知らせ\nさくら市民プールは、7月1日から8月31日まで、毎日開いています。時間は午前9時から午後8時までですが、月曜日だけは午後1時からです。入場料は、大人400円、中学生と高校生は200円、小学生以下は無料です。ただし、小学生は大人と一緒に入らなければなりません。\nプールに入る前に、必ずシャワーを浴びてください。また、泳ぐ時は帽子をかぶらなければなりません。帽子は受付で借りることができます（100円）。\n8月10日は市民水泳大会があるため、一般の人は午前中、プールを使うことができません。午後1時からは普通に使えます。",
+      "options": [
+       "無料でプールを使える",
+       "午後1時まで泳ぐことができる",
+       "水泳大会があるので、プールを使えない",
+       "大会に参加しなければならない"
+      ],
+      "answer": 2,
+      "explanation": "Because of the citizens' swimming meet, general visitors cannot use the pool that morning."
+     },
+     {
+      "id": "n3-r11",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "佐藤さんは、なぜ名古屋へ引っ越しましたか。",
+      "passage": "件名：引っ越しのお知らせ\n山田さん\nお元気ですか。私は先月、仕事の関係で名古屋へ引っ越しました。新しい家は駅から歩いて10分で、近くに大きなスーパーもあって、とても便利です。部屋は少し狭いですが、日がよく入って、明るいです。\n名古屋は初めて住む町なので、まだ道がよく分かりません。でも、会社の人が親切にいろいろ教えてくれるので、だんだん慣れてきました。\n来月、東京へ行く予定があります。その時、久しぶりに山田さんに会いたいです。私は土曜日の午後なら都合がいいですが、山田さんの都合を教えてください。\nでは、また連絡します。\n4月10日　佐藤健",
+      "options": [
+       "勉強の関係で",
+       "仕事の関係で",
+       "家族と住むため",
+       "家が安いため"
+      ],
+      "answer": 1,
+      "explanation": "The letter says 仕事の関係で名古屋へ引っ越しました."
+     },
+     {
+      "id": "n3-r12",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "佐藤さんの新しい家について、正しいものはどれですか。",
+      "passage": "件名：引っ越しのお知らせ\n山田さん\nお元気ですか。私は先月、仕事の関係で名古屋へ引っ越しました。新しい家は駅から歩いて10分で、近くに大きなスーパーもあって、とても便利です。部屋は少し狭いですが、日がよく入って、明るいです。\n名古屋は初めて住む町なので、まだ道がよく分かりません。でも、会社の人が親切にいろいろ教えてくれるので、だんだん慣れてきました。\n来月、東京へ行く予定があります。その時、久しぶりに山田さんに会いたいです。私は土曜日の午後なら都合がいいですが、山田さんの都合を教えてください。\nでは、また連絡します。\n4月10日　佐藤健",
+      "options": [
+       "会社から歩いて10分だ",
+       "スーパーまで歩いて10分かかる",
+       "駅から遠くて不便だ",
+       "駅から歩いて10分だ"
+      ],
+      "answer": 3,
+      "explanation": "新しい家は駅から歩いて10分 — the new home is a 10-minute walk from the station."
+     },
+     {
+      "id": "n3-r13",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "佐藤さんは、名古屋の生活にどうなりましたか。",
+      "passage": "件名：引っ越しのお知らせ\n山田さん\nお元気ですか。私は先月、仕事の関係で名古屋へ引っ越しました。新しい家は駅から歩いて10分で、近くに大きなスーパーもあって、とても便利です。部屋は少し狭いですが、日がよく入って、明るいです。\n名古屋は初めて住む町なので、まだ道がよく分かりません。でも、会社の人が親切にいろいろ教えてくれるので、だんだん慣れてきました。\n来月、東京へ行く予定があります。その時、久しぶりに山田さんに会いたいです。私は土曜日の午後なら都合がいいですが、山田さんの都合を教えてください。\nでは、また連絡します。\n4月10日　佐藤健",
+      "options": [
+       "まだ道が分からなくて、困っている",
+       "友達ができなくて、寂しい",
+       "仕事が忙しくて、疲れている",
+       "会社の人に教えてもらって、だんだん慣れてきた"
+      ],
+      "answer": 3,
+      "explanation": "Coworkers kindly teach him things, so he has gradually got used to life there."
+     },
+     {
+      "id": "n3-r14",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "佐藤さんが、この手紙で山田さんに聞きたいことは何ですか。",
+      "passage": "件名：引っ越しのお知らせ\n山田さん\nお元気ですか。私は先月、仕事の関係で名古屋へ引っ越しました。新しい家は駅から歩いて10分で、近くに大きなスーパーもあって、とても便利です。部屋は少し狭いですが、日がよく入って、明るいです。\n名古屋は初めて住む町なので、まだ道がよく分かりません。でも、会社の人が親切にいろいろ教えてくれるので、だんだん慣れてきました。\n来月、東京へ行く予定があります。その時、久しぶりに山田さんに会いたいです。私は土曜日の午後なら都合がいいですが、山田さんの都合を教えてください。\nでは、また連絡します。\n4月10日　佐藤健",
+      "options": [
+       "来月の土曜日の午後の都合",
+       "名古屋の道の案内",
+       "引っ越しを手伝えるかどうか",
+       "東京のホテルの名前"
+      ],
+      "answer": 0,
+      "explanation": "He asks Yamada to tell him his availability (都合) for Saturday afternoon next month."
+     },
+     {
+      "id": "n3-r15",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "自転車通勤のいい点として、書かれていることは何ですか。",
+      "passage": "最近、自転車で通勤する人が増えています。私も去年から自転車通勤を始めました。電車は込んでいて疲れますが、自転車なら好きな時間に出られますし、運動にもなります。\nしかし、問題もあります。雨の日は服がぬれて困りますし、事故も心配です。それに、会社にシャワーを浴びたり着替えたりする場所がないと、夏は大変です。\n私は、自転車通勤は体にも環境にもいいと思います。でも、会社や町が、自転車を置く場所や安全な道を増やさなければ、続けるのは難しいでしょう。便利さだけでなく、安全についてもっと考える必要があると思います。",
+      "options": [
+       "雨の日も服がぬれない",
+       "事故の心配が全くない",
+       "好きな時間に出られて、運動にもなる",
+       "会社でシャワーが浴びられる"
+      ],
+      "answer": 2,
+      "explanation": "Benefits given: leaving at a time you like and getting exercise."
+     },
+     {
+      "id": "n3-r16",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "自転車通勤の問題点として、書かれていないものはどれですか。",
+      "passage": "最近、自転車で通勤する人が増えています。私も去年から自転車通勤を始めました。電車は込んでいて疲れますが、自転車なら好きな時間に出られますし、運動にもなります。\nしかし、問題もあります。雨の日は服がぬれて困りますし、事故も心配です。それに、会社にシャワーを浴びたり着替えたりする場所がないと、夏は大変です。\n私は、自転車通勤は体にも環境にもいいと思います。でも、会社や町が、自転車を置く場所や安全な道を増やさなければ、続けるのは難しいでしょう。便利さだけでなく、安全についてもっと考える必要があると思います。",
+      "options": [
+       "雨の日は服がぬれること",
+       "自転車を買うお金が高いこと",
+       "事故が心配なこと",
+       "着替える場所がないと夏は大変なこと"
+      ],
+      "answer": 1,
+      "explanation": "Cost of buying a bicycle is never mentioned; the other three are stated problems."
+     },
+     {
+      "id": "n3-r17",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、会社や町に何をしてほしいと思っていますか。",
+      "passage": "最近、自転車で通勤する人が増えています。私も去年から自転車通勤を始めました。電車は込んでいて疲れますが、自転車なら好きな時間に出られますし、運動にもなります。\nしかし、問題もあります。雨の日は服がぬれて困りますし、事故も心配です。それに、会社にシャワーを浴びたり着替えたりする場所がないと、夏は大変です。\n私は、自転車通勤は体にも環境にもいいと思います。でも、会社や町が、自転車を置く場所や安全な道を増やさなければ、続けるのは難しいでしょう。便利さだけでなく、安全についてもっと考える必要があると思います。",
+      "options": [
+       "自転車通勤を禁止すること",
+       "自転車を置く場所や安全な道を増やすこと",
+       "電車の料金を安くすること",
+       "シャワーを無料にすること"
+      ],
+      "answer": 1,
+      "explanation": "The writer says bicycle parking and safe roads must increase for people to continue."
+     },
+     {
+      "id": "n3-r18",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者の意見として、一番正しいものはどれですか。",
+      "passage": "最近、自転車で通勤する人が増えています。私も去年から自転車通勤を始めました。電車は込んでいて疲れますが、自転車なら好きな時間に出られますし、運動にもなります。\nしかし、問題もあります。雨の日は服がぬれて困りますし、事故も心配です。それに、会社にシャワーを浴びたり着替えたりする場所がないと、夏は大変です。\n私は、自転車通勤は体にも環境にもいいと思います。でも、会社や町が、自転車を置く場所や安全な道を増やさなければ、続けるのは難しいでしょう。便利さだけでなく、安全についてもっと考える必要があると思います。",
+      "options": [
+       "自転車通勤は問題が多いので、やめたほうがいい",
+       "電車通勤のほうがいつもいい",
+       "便利さだけでなく、安全についても考える必要がある",
+       "安全の問題は自分で解決すべきだ"
+      ],
+      "answer": 2,
+      "explanation": "The conclusion: 便利さだけでなく、安全についてもっと考える必要がある."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3-l01",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "男の人は、何を買いますか。",
+      "passage": null,
+      "options": [
+       "卵だけ",
+       "牛乳と卵",
+       "牛乳だけ",
+       "何も買わない"
+      ],
+      "answer": 2,
+      "explanation": "The woman says the eggs were already bought yesterday, so the man buys only milk.",
+      "transcript": "女：ねえ、帰りにスーパーで牛乳を買ってきてくれる？\n男：いいよ。卵も買おうか？\n女：卵は昨日買ったから、大丈夫。\n男：分かった。じゃあ、牛乳だけだね。",
+      "audio": "assets/audio/model-tests/n3/l01.mp3"
+     },
+     {
+      "id": "n3-l02",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "女の学生は、どうすることにしましたか。",
+      "passage": null,
+      "options": [
+       "図書館で新しい本を借りる",
+       "家に帰って、インターネットで一週間延ばす",
+       "今日、本を返してしまう",
+       "来週、図書館に電話する"
+      ],
+      "answer": 1,
+      "explanation": "She decides to go home and extend the loan by one week online.",
+      "transcript": "女：すみません、この本、返す日を延ばすことはできますか。\n男：はい。インターネットで手続きをすれば、一週間延ばすことができます。\n女：そうですか。じゃあ、家に帰ってからやってみます。\n男：返す日の前日までに手続きをしてくださいね。",
+      "audio": "assets/audio/model-tests/n3/l02.mp3"
+     },
+     {
+      "id": "n3-l03",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "明日の午後、天気はどうなりますか。",
+      "passage": null,
+      "options": [
+       "一日中晴れる",
+       "雪が降る",
+       "風が強くなる",
+       "雨が降る"
+      ],
+      "answer": 3,
+      "explanation": "The forecast says it will be fine in the morning but rain from the afternoon.",
+      "transcript": "男：明日のピクニック、天気はどうかな。\n女：天気予報では、午前中は晴れるけど、午後から雨が降るそうだよ。\n男：じゃあ、午前中だけ行って、昼ご飯の後は帰ろう。\n女：そうだね。そのほうがいいね。",
+      "audio": "assets/audio/model-tests/n3/l03.mp3"
+     },
+     {
+      "id": "n3-l04",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "男の人の傘は、どんな傘ですか。",
+      "passage": null,
+      "options": [
+       "青くて、持ち手が白い傘",
+       "白くて、持ち手が青い傘",
+       "黒くて、持ち手が長い傘",
+       "青くて、花の絵がある傘"
+      ],
+      "answer": 0,
+      "explanation": "He describes a blue umbrella with a white handle.",
+      "transcript": "男：すみません、駅で傘を忘れてしまったんですが、届いていませんか。\n女：どんな傘ですか。\n男：青い傘で、持ち手が白いんです。\n女：少しお待ちください。調べてみます。",
+      "audio": "assets/audio/model-tests/n3/l04.mp3"
+     },
+     {
+      "id": "n3-l05",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "先生は、何と言いましたか。",
+      "passage": null,
+      "options": [
+       "テストが水曜日になった",
+       "テストが金曜日に変わった",
+       "テストがなくなった",
+       "教室が変わった"
+      ],
+      "answer": 1,
+      "explanation": "The teacher announces the test moves from Wednesday to Friday, same classroom.",
+      "transcript": "先生：皆さんに連絡です。来週の水曜日に予定していた日本語のテストは、金曜日に変わりました。教室は同じです。間違えないようにしてください。",
+      "audio": "assets/audio/model-tests/n3/l05.mp3"
+     },
+     {
+      "id": "n3-l06",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "この放送で分かることは何ですか。",
+      "passage": null,
+      "options": [
+       "靴売り場が今日閉まる",
+       "セールが明日から始まる",
+       "靴が今日、2割引で買える",
+       "全ての服が2割引になる"
+      ],
+      "answer": 2,
+      "explanation": "The announcement says all shoes are 20% off today only.",
+      "transcript": "店員：いつも当店をご利用いただき、ありがとうございます。本日、靴売り場では、全ての靴が2割引になっております。セールは本日までです。どうぞお早めにお買い求めください。",
+      "audio": "assets/audio/model-tests/n3/l06.mp3"
+     },
+     {
+      "id": "n3-l07",
+      "section": "listening",
+      "type": "immediate-response",
+      "prompt": "男の人の言葉に対して、女の人は何と言いますか。",
+      "passage": null,
+      "options": [
+       "分かりました。10時からですね。",
+       "変更になりました。",
+       "10時から会議をします。",
+       "会議は変更ですか。"
+      ],
+      "answer": 0,
+      "explanation": "確認の返事として自然なのは『分かりました。10時からですね。』です。",
+      "transcript": "男：明日の会議は、10時からに変更になりました。",
+      "audio": "assets/audio/model-tests/n3/l07.mp3"
+     },
+     {
+      "id": "n3-l08",
+      "section": "listening",
+      "type": "immediate-response",
+      "prompt": "女の人の言葉に対して、男の人は何と言いますか。",
+      "passage": null,
+      "options": [
+       "手伝いましょうか。",
+       "重そうですね。",
+       "荷物を持ちますか。",
+       "ありがとうございます。助かります。"
+      ],
+      "answer": 3,
+      "explanation": "Accepting an offer of help politely: ありがとうございます。助かります。",
+      "transcript": "女：この荷物、重そうですね。手伝いましょうか。",
+      "audio": "assets/audio/model-tests/n3/l08.mp3"
+     },
+     {
+      "id": "n3-l09",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "予約は、いつに変わりましたか。",
+      "passage": null,
+      "options": [
+       "火曜日の3時",
+       "木曜日の3時",
+       "木曜日の4時",
+       "火曜日の4時"
+      ],
+      "answer": 2,
+      "explanation": "The appointment is moved from Tuesday 3:00 to Thursday 4:00.",
+      "transcript": "女：もしもし、歯医者ですが、予約を変更したいんです。火曜日の3時を、木曜日の4時にできますか。\n男：はい、木曜日の4時ですね。大丈夫です。\n女：ありがとうございます。では、木曜日にお願いします。",
+      "audio": "assets/audio/model-tests/n3/l09.mp3"
+     },
+     {
+      "id": "n3-l10",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "女の人は、レストランについてどう言っていますか。",
+      "passage": null,
+      "options": [
+       "安くておいしいが、いつも込んでいる",
+       "高くておいしくない",
+       "安いが、駅から遠い",
+       "おいしいが、夜は開いていない"
+      ],
+      "answer": 0,
+      "explanation": "She says the restaurant is cheap and tasty but always crowded.",
+      "transcript": "男：駅前に新しいレストランができたんだって。行ったことある？\n女：うん、先週行ったよ。安くておいしいんだけど、いつも込んでいるんだ。\n男：じゃあ、早い時間に行ったほうがいいね。\n女：そうだね。6時ごろなら大丈夫だと思う。",
+      "audio": "assets/audio/model-tests/n3/l10.mp3"
+     },
+     {
+      "id": "n3-l11",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "電車は、どうなりますか。",
+      "passage": null,
+      "options": [
+       "止まって、もう来ない",
+       "15分ほど遅れて到着する",
+       "15分早く到着する",
+       "別の駅に到着する"
+      ],
+      "answer": 1,
+      "explanation": "Strong wind will delay the train by about 15 minutes.",
+      "transcript": "駅員：お知らせいたします。強い風のため、3番線の電車は15分ほど遅れて到着する予定です。お急ぎのところ、申し訳ございません。",
+      "audio": "assets/audio/model-tests/n3/l11.mp3"
+     },
+     {
+      "id": "n3-l12",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "男の人は、何を買うことにしましたか。",
+      "passage": null,
+      "options": [
+       "ケーキ",
+       "花とケーキの両方",
+       "何も買わない",
+       "花"
+      ],
+      "answer": 3,
+      "explanation": "Since the cake needs a reservation and flowers can be taken home today, he chooses flowers.",
+      "transcript": "男：母の日のプレゼントに、花とケーキ、どちらがいいと思いますか。\n女：ケーキは予約が必要ですが、花なら今日持って帰れますよ。\n男：じゃあ、花にします。きれいに包んでください。",
+      "audio": "assets/audio/model-tests/n3/l12.mp3"
+     }
+    ]
+   }
+  ]
+ }
+]

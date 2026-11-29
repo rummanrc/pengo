@@ -1,0 +1,808 @@
+[
+ {
+  "id": "model-n5-1",
+  "level": "N5",
+  "title": "Pengo Model Test N5-1",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 20,
+    "questions": [
+     {
+      "id": "n5-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "学校 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "がくこう",
+       "がっこう",
+       "かっこう",
+       "がっこ"
+      ],
+      "answer": 1,
+      "explanation": "学校 is read がっこう (gakkou), meaning school."
+     },
+     {
+      "id": "n5-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "電車 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "てんしゃ",
+       "でんちゃ",
+       "でんしゃ",
+       "てんちゃ"
+      ],
+      "answer": 2,
+      "explanation": "電車 is read でんしゃ (densha), meaning train."
+     },
+     {
+      "id": "n5-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "図書館 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "としょかん",
+       "ずしょかん",
+       "としょがん",
+       "としょうかん"
+      ],
+      "answer": 0,
+      "explanation": "図書館 is read としょかん (toshokan), meaning library."
+     },
+     {
+      "id": "n5-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "飛行機 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "ひこき",
+       "ひぎょうき",
+       "ひこおき",
+       "ひこうき"
+      ],
+      "answer": 3,
+      "explanation": "飛行機 is read ひこうき (hikouki), meaning airplane."
+     },
+     {
+      "id": "n5-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "新聞 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "しんもん",
+       "しんぶん",
+       "しんぷん",
+       "しんぼん"
+      ],
+      "answer": 1,
+      "explanation": "新聞 is read しんぶん (shinbun), meaning newspaper."
+     },
+     {
+      "id": "n5-v06",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "雨が ふって います。＿＿＿を 持って 行きます。",
+      "passage": null,
+      "options": [
+       "くすり",
+       "かさ",
+       "きっぷ",
+       "めがね"
+      ],
+      "answer": 1,
+      "explanation": "When it rains you take an umbrella: かさ (傘)."
+     },
+     {
+      "id": "n5-v07",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "かぜを ひきました。病院で ＿＿＿を もらいました。",
+      "passage": null,
+      "options": [
+       "くだもの",
+       "しゃしん",
+       "くすり",
+       "てがみ"
+      ],
+      "answer": 2,
+      "explanation": "At a hospital for a cold you receive medicine: くすり (薬)."
+     },
+     {
+      "id": "n5-v08",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "電車に 乗る 前に、駅で ＿＿＿を 買います。",
+      "passage": null,
+      "options": [
+       "切符",
+       "辞書",
+       "傘",
+       "財布"
+      ],
+      "answer": 0,
+      "explanation": "You buy a ticket (切符, きっぷ) at the station before boarding a train."
+     },
+     {
+      "id": "n5-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "日曜日、公園を ＿＿＿しました。とても 気持ちが よかったです。",
+      "passage": null,
+      "options": [
+       "散歩",
+       "勉強",
+       "料理",
+       "仕事"
+      ],
+      "answer": 0,
+      "explanation": "Walking in a park for pleasure is 散歩 (さんぽ), a stroll."
+     },
+     {
+      "id": "n5-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "目が よく 見えません。＿＿＿を かけます。",
+      "passage": null,
+      "options": [
+       "ぼうし",
+       "くつした",
+       "てぶくろ",
+       "めがね"
+      ],
+      "answer": 3,
+      "explanation": "You wear glasses (眼鏡, めがね) when you cannot see well."
+     },
+     {
+      "id": "n5-v11",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "この 部屋は 静かです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "うるさくないです",
+       "うるさいです",
+       "くらいです",
+       "あかるいです"
+      ],
+      "answer": 0,
+      "explanation": "静か (しずか, quiet) is closest to うるさくない, 'not noisy'."
+     },
+     {
+      "id": "n5-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "今日は とても 忙しいです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "ひまが あります",
+       "つかれました",
+       "ねむいです",
+       "ひまが ありません"
+      ],
+      "answer": 3,
+      "explanation": "忙しい (いそがしい, busy) means you have no free time: ひまが ありません."
+     },
+     {
+      "id": "n5-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "駅は 家から 近いです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "遠いです",
+       "遠くないです",
+       "新しいです",
+       "古いです"
+      ],
+      "answer": 1,
+      "explanation": "近い (ちかい, near) is closest to 遠くない, 'not far'."
+     },
+     {
+      "id": "n5-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "この かばんは 安いです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "高いです",
+       "重いです",
+       "高くないです",
+       "軽いです"
+      ],
+      "answer": 2,
+      "explanation": "安い (やすい, cheap) is closest to 高くない, 'not expensive'."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 20,
+    "questions": [
+     {
+      "id": "n5-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたし ＿＿＿ 学生です。",
+      "passage": null,
+      "options": [
+       "を",
+       "は",
+       "に",
+       "へ"
+      ],
+      "answer": 1,
+      "explanation": "は marks the topic: わたしは 学生です (X + は)."
+     },
+     {
+      "id": "n5-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "日曜日、友達の 家 ＿＿＿ 遊びに 行きます。",
+      "passage": null,
+      "options": [
+       "が",
+       "は",
+       "を",
+       "に"
+      ],
+      "answer": 3,
+      "explanation": "The destination of 行きます takes に (家に行く). は/が cannot mark a destination, and を does not mark the goal of 行く here."
+     },
+     {
+      "id": "n5-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "学校は 9時 ＿＿＿ 始まります。",
+      "passage": null,
+      "options": [
+       "で",
+       "を",
+       "と",
+       "に"
+      ],
+      "answer": 3,
+      "explanation": "に marks a specific time point: 9時に (X + に)."
+     },
+     {
+      "id": "n5-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは バス ＿＿＿ 学校へ 行きます。",
+      "passage": null,
+      "options": [
+       "に",
+       "を",
+       "で",
+       "は"
+      ],
+      "answer": 2,
+      "explanation": "で marks the means of transport: バスで (X + で)."
+     },
+     {
+      "id": "n5-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "机の 上に 本が ＿＿＿。",
+      "passage": null,
+      "options": [
+       "います",
+       "あります",
+       "です",
+       "します"
+      ],
+      "answer": 1,
+      "explanation": "あります is used for inanimate things like books (Place に Noun が あります)."
+     },
+     {
+      "id": "n5-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "教室に 学生が ＿＿＿。",
+      "passage": null,
+      "options": [
+       "あります",
+       "なります",
+       "ありますか",
+       "います"
+      ],
+      "answer": 3,
+      "explanation": "います is used for animate beings such as students (Place に Animate が います)."
+     },
+     {
+      "id": "n5-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "すみません、もう一度 言って ＿＿＿。",
+      "passage": null,
+      "options": [
+       "ください",
+       "ました",
+       "たいです",
+       "ませんか"
+      ],
+      "answer": 0,
+      "explanation": "て-form + ください makes a polite request: 言ってください."
+     },
+     {
+      "id": "n5-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは 日本へ 行き ＿＿＿です。",
+      "passage": null,
+      "options": [
+       "たい",
+       "ます",
+       "ました",
+       "ない"
+      ],
+      "answer": 0,
+      "explanation": "Verb stem + たい expresses the speaker's desire: 行きたいです."
+     },
+     {
+      "id": "n5-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "バスより 電車の ほうが ＿＿＿です。",
+      "passage": null,
+      "options": [
+       "はやい",
+       "はやく",
+       "はやさ",
+       "はやいに"
+      ],
+      "answer": 0,
+      "explanation": "Comparative pattern A のほうが B より + adjective: 電車のほうが はやいです."
+     },
+     {
+      "id": "n5-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "雨です ＿＿＿、今日は 出かけません。",
+      "passage": null,
+      "options": [
+       "まで",
+       "と",
+       "から",
+       "や"
+      ],
+      "answer": 2,
+      "explanation": "Plain form + から gives a reason: 雨ですから, 'because it is raining'."
+     },
+     {
+      "id": "n5-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "わたしは まいにち バスで 学校へ 行きます。",
+       "わたしは バスで まいにち 学校へ 行きます は。",
+       "学校へ わたしは 行きます バスで まいにち。",
+       "まいにち 学校へ バスで は わたし 行きます。"
+      ],
+      "answer": 0,
+      "explanation": "Correct order: topic + time + means (バスで) + destination (学校へ) + verb."
+     },
+     {
+      "id": "n5-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "映画を 友達と 見ました 一緒に 昨日。",
+       "昨日、友達と 一緒に 映画を 見ました。",
+       "一緒に 映画を 昨日 見ました 友達と。",
+       "友達と 映画を 一緒に 昨日 見ました は。"
+      ],
+      "answer": 1,
+      "explanation": "Correct order uses Noun + と + 一緒に: 友達と 一緒に 映画を 見ました."
+     },
+     {
+      "id": "n5-g13",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "上に 机の 本が あります。",
+       "本が 机の 上に あります。",
+       "机の 本が 上に あります。",
+       "あります 本が 上に 机の。"
+      ],
+      "answer": 1,
+      "explanation": "Location pattern: reference + の + position + に + thing + が あります."
+     },
+     {
+      "id": "n5-g14",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "公園で 明日 遊びます 友達と。",
+       "友達と 公園で 明日 遊びます は。",
+       "明日、友達と 公園で 遊びます。",
+       "遊びます 明日 公園で 友達と は。"
+      ],
+      "answer": 2,
+      "explanation": "Correct order: time + companion (友達と) + place of action (公園で) + verb."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n5-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "としょかんは 土曜日、何時まで 開いて いますか。",
+      "passage": "としょかんからの おしらせです。としょかんは 月曜日から 金曜日まで、午前9時から 午後6時まで 開いて います。土曜日は 午前9時から 午後4時までです。日曜日は 休みです。本は 2週間 借りることが できます。一人 3冊までです。",
+      "options": [
+       "午後6時まで",
+       "午後4時まで",
+       "午前9時まで",
+       "午後5時まで"
+      ],
+      "answer": 1,
+      "explanation": "The notice says Saturday hours are 9 a.m. to 4 p.m."
+     },
+     {
+      "id": "n5-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "としょかんが 休みの 日は いつですか。",
+      "passage": "としょかんからの おしらせです。としょかんは 月曜日から 金曜日まで、午前9時から 午後6時まで 開いて います。土曜日は 午前9時から 午後4時までです。日曜日は 休みです。本は 2週間 借りることが できます。一人 3冊までです。",
+      "options": [
+       "月曜日",
+       "金曜日",
+       "土曜日",
+       "日曜日"
+      ],
+      "answer": 3,
+      "explanation": "The notice says the library is closed on Sundays (日曜日は 休みです)."
+     },
+     {
+      "id": "n5-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "本は 何週間 借りることが できますか。",
+      "passage": "としょかんからの おしらせです。としょかんは 月曜日から 金曜日まで、午前9時から 午後6時まで 開いて います。土曜日は 午前9時から 午後4時までです。日曜日は 休みです。本は 2週間 借りることが できます。一人 3冊までです。",
+      "options": [
+       "1週間",
+       "2週間",
+       "3週間",
+       "4週間"
+      ],
+      "answer": 1,
+      "explanation": "The notice says books can be borrowed for 2 weeks (2週間)."
+     },
+     {
+      "id": "n5-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "一人で 何冊まで 借りることが できますか。",
+      "passage": "としょかんからの おしらせです。としょかんは 月曜日から 金曜日まで、午前9時から 午後6時まで 開いて います。土曜日は 午前9時から 午後4時までです。日曜日は 休みです。本は 2週間 借りることが できます。一人 3冊までです。",
+      "options": [
+       "2冊",
+       "4冊",
+       "3冊",
+       "5冊"
+      ],
+      "answer": 2,
+      "explanation": "The notice says up to 3 books per person (一人 3冊まで)."
+     },
+     {
+      "id": "n5-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "みほさんたちは 何曜日に ピクニックに 行きますか。",
+      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ",
+      "options": [
+       "来週の 日曜日",
+       "来週の 土曜日",
+       "今週の 土曜日",
+       "来週の 金曜日"
+      ],
+      "answer": 1,
+      "explanation": "The email proposes a picnic next Saturday (来週の 土曜日)."
+     },
+     {
+      "id": "n5-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "3人は 何時に どこで 会いますか。",
+      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ",
+      "options": [
+       "9時に 公園で",
+       "10時に 川で",
+       "11時に 駅の 前で",
+       "10時に 駅の 前で"
+      ],
+      "answer": 3,
+      "explanation": "They will meet at 10 o'clock in front of the station (10時に 駅の 前で)."
+     },
+     {
+      "id": "n5-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "さくらさんは 何を 持って 行きますか。",
+      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ",
+      "options": [
+       "サンドイッチ",
+       "果物",
+       "飲み物",
+       "お菓子"
+      ],
+      "answer": 2,
+      "explanation": "Miho asks Sakura to bring drinks (飲み物を お願いします)."
+     },
+     {
+      "id": "n5-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "雨の とき、3人は 何を しますか。",
+      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ",
+      "options": [
+       "家で 映画を 見ます",
+       "公園へ 行きます",
+       "駅で 会います",
+       "買い物を します"
+      ],
+      "answer": 0,
+      "explanation": "If it rains, they will watch a movie at Miho's house."
+     },
+     {
+      "id": "n5-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "けんさんは 毎朝 何時に 起きますか。",
+      "passage": "ぼくの 名前は けんです。ぼくは 毎朝 6時に 起きます。シャワーを あびて、朝御飯を 食べます。7時半に 家を 出て、歩いて 駅へ 行きます。電車で 会社へ 行きます。会社は 9時から 5時までです。夜は 家で 本を 読んだり、音楽を 聞いたり します。11時に 寝ます。",
+      "options": [
+       "5時",
+       "6時",
+       "7時",
+       "7時半"
+      ],
+      "answer": 1,
+      "explanation": "Ken gets up at 6 o'clock every morning (毎朝 6時に 起きます)."
+     },
+     {
+      "id": "n5-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "けんさんは どうやって 駅へ 行きますか。",
+      "passage": "ぼくの 名前は けんです。ぼくは 毎朝 6時に 起きます。シャワーを あびて、朝御飯を 食べます。7時半に 家を 出て、歩いて 駅へ 行きます。電車で 会社へ 行きます。会社は 9時から 5時までです。夜は 家で 本を 読んだり、音楽を 聞いたり します。11時に 寝ます。",
+      "options": [
+       "バスで",
+       "自転車で",
+       "歩いて",
+       "車で"
+      ],
+      "answer": 2,
+      "explanation": "Ken walks to the station (歩いて 駅へ 行きます)."
+     },
+     {
+      "id": "n5-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "けんさんの 会社は 何時から 何時までですか。",
+      "passage": "ぼくの 名前は けんです。ぼくは 毎朝 6時に 起きます。シャワーを あびて、朝御飯を 食べます。7時半に 家を 出て、歩いて 駅へ 行きます。電車で 会社へ 行きます。会社は 9時から 5時までです。夜は 家で 本を 読んだり、音楽を 聞いたり します。11時に 寝ます。",
+      "options": [
+       "9時から 5時まで",
+       "8時から 4時まで",
+       "9時から 6時まで",
+       "10時から 5時まで"
+      ],
+      "answer": 0,
+      "explanation": "His company hours are 9 to 5 (9時から 5時まで)."
+     },
+     {
+      "id": "n5-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "けんさんは 夜、何を しますか。",
+      "passage": "ぼくの 名前は けんです。ぼくは 毎朝 6時に 起きます。シャワーを あびて、朝御飯を 食べます。7時半に 家を 出て、歩いて 駅へ 行きます。電車で 会社へ 行きます。会社は 9時から 5時までです。夜は 家で 本を 読んだり、音楽を 聞いたり します。11時に 寝ます。",
+      "options": [
+       "本を 読んだり、音楽を 聞いたり します",
+       "映画を 見ます",
+       "友達と 遊びます",
+       "日本語を 勉強します"
+      ],
+      "answer": 0,
+      "explanation": "At night he reads books and listens to music."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 25,
+    "questions": [
+     {
+      "id": "n5-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は 何を 買いますか。",
+      "passage": null,
+      "options": [
+       "パンと 牛乳",
+       "パンと 卵",
+       "牛乳と 卵",
+       "パンと 果物"
+      ],
+      "answer": 0,
+      "explanation": "The man decides to buy bread and milk.",
+      "transcript": "女：いらっしゃいませ。\n男：パンを ください。それから、牛乳も ください。\n女：はい、ありがとうございます。",
+      "audio": "assets/audio/model-tests/n5/l01.mp3"
+     },
+     {
+      "id": "n5-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は 何時に 起きますか。",
+      "passage": null,
+      "options": [
+       "6時",
+       "6時半",
+       "7時",
+       "7時半"
+      ],
+      "answer": 1,
+      "explanation": "The woman says she gets up at 6:30.",
+      "transcript": "男：毎朝、何時に 起きますか。\n女：6時半に 起きます。7時に 朝御飯を 食べます。",
+      "audio": "assets/audio/model-tests/n5/l02.mp3"
+     },
+     {
+      "id": "n5-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は どうやって 学校へ 行きますか。",
+      "passage": null,
+      "options": [
+       "歩いて",
+       "自転車で",
+       "バスで",
+       "電車で"
+      ],
+      "answer": 2,
+      "explanation": "The man goes to school by bus.",
+      "transcript": "女：学校へは どうやって 行きますか。\n男：バスで 行きます。歩いて 30分 かかりますから。",
+      "audio": "assets/audio/model-tests/n5/l03.mp3"
+     },
+     {
+      "id": "n5-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は 何を 飲みますか。",
+      "passage": null,
+      "options": [
+       "水",
+       "お茶",
+       "コーヒー",
+       "ジュース"
+      ],
+      "answer": 1,
+      "explanation": "The woman chooses tea (お茶).",
+      "transcript": "男：コーヒーを 飲みますか。\n女：いいえ、お茶を ください。",
+      "audio": "assets/audio/model-tests/n5/l04.mp3"
+     },
+     {
+      "id": "n5-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は いつ 会いますか。",
+      "passage": null,
+      "options": [
+       "今日の 午後",
+       "明日の 午前",
+       "あさって",
+       "明日の 午後"
+      ],
+      "answer": 3,
+      "explanation": "They agree to meet tomorrow afternoon.",
+      "transcript": "男：明日、会いましょう。午前は どうですか。\n女：午前は 仕事が あります。午後は どうですか。\n男：いいですよ。明日の 午後、会いましょう。",
+      "audio": "assets/audio/model-tests/n5/l05.mp3"
+     },
+     {
+      "id": "n5-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人の 部屋は どこですか。",
+      "passage": null,
+      "options": [
+       "2階の 右の 部屋",
+       "2階の 左の 部屋",
+       "3階の 右の 部屋",
+       "1階の 部屋"
+      ],
+      "answer": 0,
+      "explanation": "The announcement/directions place his room on the second floor, on the right.",
+      "transcript": "女：すみません、田中さんの 部屋は どこですか。\n男：2階の 右の 部屋です。",
+      "audio": "assets/audio/model-tests/n5/l06.mp3"
+     },
+     {
+      "id": "n5-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は 何を 忘れましたか。",
+      "passage": null,
+      "options": [
+       "傘",
+       "財布",
+       "鍵",
+       "携帯電話"
+      ],
+      "answer": 2,
+      "explanation": "The woman forgot her key (鍵).",
+      "transcript": "女：あ、鍵を 忘れました。\n男：大丈夫ですか。\n女：家に 電話します。",
+      "audio": "assets/audio/model-tests/n5/l07.mp3"
+     },
+     {
+      "id": "n5-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "アナウンス：電車は 何分 遅れますか。",
+      "passage": null,
+      "options": [
+       "5分",
+       "10分",
+       "15分",
+       "20分"
+      ],
+      "answer": 1,
+      "explanation": "The announcement says the train is 10 minutes late.",
+      "transcript": "アナウンス：電車は 10分 遅れます。すみません。",
+      "audio": "assets/audio/model-tests/n5/l08.mp3"
+     },
+     {
+      "id": "n5-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は 今日 何を しますか。",
+      "passage": null,
+      "options": [
+       "図書館で 勉強します",
+       "友達と 映画を 見ます",
+       "家で 休みます",
+       "買い物を します"
+      ],
+      "answer": 0,
+      "explanation": "The man will study at the library today.",
+      "transcript": "女：今日、何を しますか。\n男：図書館で 勉強します。明日 テストが ありますから。",
+      "audio": "assets/audio/model-tests/n5/l09.mp3"
+     },
+     {
+      "id": "n5-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の 答えは どれですか。—「明日、映画を 見ませんか。」",
+      "passage": null,
+      "options": [
+       "いいですよ。行きましょう。",
+       "すみません、明日は 仕事が あります。",
+       "映画は 好きじゃ ありません。",
+       "明日は 雨です。"
+      ],
+      "answer": 1,
+      "explanation": "The woman declines because she has work tomorrow — an immediate-response item.",
+      "transcript": "男：明日、映画を 見ませんか。\n女：すみません、明日は 仕事が あります。",
+      "audio": "assets/audio/model-tests/n5/l10.mp3"
+     }
+    ]
+   }
+  ]
+ }
+]

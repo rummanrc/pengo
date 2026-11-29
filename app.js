@@ -11,11 +11,11 @@ const STORE_KEY = "pengo:v1";
 const LEGACY_STORE_KEY = "knowkanji:v1";
 const STROKE_BASE = "resources/stroke-order/kanjivg/";
 
-const DB = { levels: {}, byChar: {}, vocab: {}, vById: {}, grammar: {}, gById: {}, meta: null, vocabMeta: null, grammarMeta: null, radicals: [], loaded: false };
+const DB = { levels: {}, byChar: {}, vocab: {}, vById: {}, grammar: {}, gById: {}, meta: null, vocabMeta: null, grammarMeta: null, radicals: [], loaded: false, modelTests: {} };
 
 const defaultStore = () => ({ learned: {}, fav: [], notes: {}, srs: {}, vLearned: {}, vFav: [], vNotes: {}, vSrs: {}, gLearned: {}, gFav: [], gNotes: {}, gSrs: {},
   settings: { theme: "light", dailyGoal: 5, autoplay: true, hideBanner: false }, quizBest: {}, vQuizBest: {}, gQuizBest: {}, course: null,
-  study: { days: {}, loggedLearned: {} }, practice: { session: null, pausedSession: null, returnSession: null, history: [], badges: [], mistakes: {} } });
+  study: { days: {}, loggedLearned: {} }, practice: { session: null, pausedSession: null, returnSession: null, history: [], badges: [], mistakes: {} }, exams: { session: null, history: [] } });
 
 let store = defaultStore();
 try {
@@ -39,6 +39,7 @@ store.settings = Object.assign(defaultStore().settings, store.settings || {});
 store.settings.dailyGoal = Practice.goal(store.settings.dailyGoal);
 delete store.settings.audioEngine;
 store.practice = Practice.normalize(store.practice);
+store.exams = typeof ModelTest !== "undefined" ? ModelTest.normalize(store.exams) : { session: null, history: [] };
 if (store.settings.hideBanner == null) store.settings.hideBanner = false;
 for (const _k of ["vLearned", "vNotes", "vSrs", "vQuizBest", "gLearned", "gNotes", "gSrs", "gQuizBest"]) if (!store[_k]) store[_k] = {};
 if (!store.vFav) store.vFav = [];
@@ -181,6 +182,7 @@ function importBackupText(text) {
     store.settings.dailyGoal = Practice.goal(store.settings.dailyGoal);
     delete store.settings.audioEngine;
     store.practice = Practice.normalize(data.practice);
+    store.exams = typeof ModelTest !== "undefined" ? ModelTest.normalize(data.exams) : { session: null, history: [] };
     migrateStudyItems();
     normalizePracticeDays();
     save(); applyTheme(); Reminders.syncGoal(); render();
@@ -319,6 +321,7 @@ async function loadData() {
     DB.grammar = b.grammar || {};
     DB.vocabMeta = b.vocabMeta || null;
     DB.grammarMeta = b.grammarMeta || null;
+    DB.modelTests = b.modelTests || {};
   }
   for (const lv of LEVELS)
     for (const it of DB.levels[lv]) DB.byChar[it.k] = { item: it, level: lv };
@@ -331,7 +334,7 @@ async function loadData() {
   DB.loaded = true;
 }
 async function loadDataFetch() {
-  const [n5, n4, n3, n2, n1, meta, radicals, v5, v4, v3, v2, v1, vmeta, g5, g4, g3, g2, g1, gmeta] = await Promise.all([
+  const [n5, n4, n3, n2, n1, meta, radicals, v5, v4, v3, v2, v1, vmeta, g5, g4, g3, g2, g1, gmeta, mt5, mt4, mt3, mt2, mt1] = await Promise.all([
     fetch("data/n5.json").then(r => r.json()),
     fetch("data/n4.json").then(r => r.json()),
     fetch("data/n3.json").then(r => r.json()),
@@ -350,7 +353,12 @@ async function loadDataFetch() {
     fetch("data/grammar_n3.json").then(r => r.json()).catch(() => []),
     fetch("data/grammar_n2.json").then(r => r.json()).catch(() => []),
     fetch("data/grammar_n1.json").then(r => r.json()).catch(() => []),
-    fetch("data/grammar_meta.json").then(r => r.json()).catch(() => null)
+    fetch("data/grammar_meta.json").then(r => r.json()).catch(() => null),
+    fetch("data/modeltests_n5.json").then(r => r.json()).catch(() => []),
+    fetch("data/modeltests_n4.json").then(r => r.json()).catch(() => []),
+    fetch("data/modeltests_n3.json").then(r => r.json()).catch(() => []),
+    fetch("data/modeltests_n2.json").then(r => r.json()).catch(() => []),
+    fetch("data/modeltests_n1.json").then(r => r.json()).catch(() => [])
   ]);
   DB.levels = { N5: n5, N4: n4, N3: n3, N2: n2, N1: n1 };
   DB.meta = meta; DB.radicals = radicals;
@@ -358,6 +366,10 @@ async function loadDataFetch() {
   DB.vocabMeta = vmeta;
   DB.grammar = { N5: g5, N4: g4, N3: g3, N2: g2, N1: g1 };
   DB.grammarMeta = gmeta;
+  DB.modelTests = {};
+  [["N5", mt5], ["N4", mt4], ["N3", mt3], ["N2", mt2], ["N1", mt1]].forEach(([lv, arr]) => {
+    if (Array.isArray(arr) && arr[0] && !ModelTest.validateTest(arr[0]).length) DB.modelTests[lv] = arr[0];
+  });
 }
 function allItems() {
   const out = [];
@@ -441,6 +453,7 @@ async function render() {
     else go("#/learn?section=quiz&tab=quiz");
   }
   else if (name === "course") { renderNav("home"); renderCourse(view, seg[1], q); }
+  else if (name === "exam") { renderNav("learn"); if (seg[1] === "run") renderExamRun(view, q); else renderExamHome(view); }
   else if (name === "flashcards") { renderNav("learn"); renderFlashcards(view, q); }
   else if (name === "practice" || name === "review") {
     const target = q.format === "recall" ? "#/flashcards?" : "#/learn?section=quiz&";
@@ -619,7 +632,7 @@ function renderLearn(view, q) {
       return '<a class="level-card" href="#/' + subject[0] + '/' + lv + '"><div class="lvl"><span class="dash-tile-ico t' + (i + 1) + '" aria-hidden="true">' + subject[2] +
         '</span><span class="level-title">' + subject[1] + '</span></div><div class="count">' + stats.learned + ' / ' + stats.total +
         '<span class="sr-only"> learned</span></div>' + progressBar(stats.pct, subject[1] + ' progress') + '</a>';
-    }).join('') + '</div><section id="learnQuizzes" class="learn-quizzes" aria-labelledby="learnQuizTitle"></section>';
+    }).join('') + '</div><section class="card exam-entry"><h2>Model Tests</h2><p class="explain">Take a full timed JLPT-style model test for your level, with listening audio and an unofficial scaled-score estimate.</p><p><a class="btn primary" href="#/exam">Open model tests</a></p></section><section id="learnQuizzes" class="learn-quizzes" aria-labelledby="learnQuizTitle"></section>';
   renderPractice($('#learnQuizzes', view), q, view);
   $$('[data-lv]', view).forEach(c => c.addEventListener('click', () => go('#/learn?lv=' + c.dataset.lv)));
 }

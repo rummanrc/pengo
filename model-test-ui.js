@@ -1,0 +1,225 @@
+"use strict";
+/* Model-test views (#/exam). Loaded before app.js; helpers run after its
+   data/store boot, like practice-ui.js. Test definitions live in
+   DB.modelTests (data/modeltests_n*.json); progress lives in
+   store.exams (see ModelTest.normalize). */
+var examTimer = null;
+
+function examState() {
+  if (!store.exams) store.exams = ModelTest.normalize(null);
+  return store.exams;
+}
+function examTest(level) {
+  return (DB.modelTests && DB.modelTests[level]) || null;
+}
+function examSession() {
+  var st = examState();
+  if (!st.session) return null;
+  var test = examTest(st.session.level);
+  var s = ModelTest.normalizeSession(st.session, test);
+  if (!s) { st.session = null; save(); return null; }
+  st.session = s;
+  return s;
+}
+function examSaveSession(s) { examState().session = s; save(); }
+function examHistoryFor(level) {
+  return examState().history.filter(function (h) { return h.level === level; });
+}
+function examFmtClock(ms) {
+  var sec = Math.max(0, Math.ceil(ms / 1000));
+  var m = Math.floor(sec / 60), s = sec % 60;
+  return m + ":" + String(s).padStart(2, "0");
+}
+function examStopTimer() { if (examTimer) { clearInterval(examTimer); examTimer = null; } }
+
+/* ---------- List page ---------- */
+function renderExamHome(view) {
+  examStopTimer();
+  var st = examState();
+  var active = examSession();
+  view.innerHTML = "<h1>Model Tests</h1>" +
+    "<p class=\"explain\">Full, timed JLPT-style model tests — one per level, with brand-new questions written for Pengo. " +
+    "Scores are <strong>unofficial estimates</strong>: Pengo's scaled score is a simple mapping of your raw score and is not a JLPT pass prediction.</p>" +
+    (active ? "<section class=\"card exam-resume\"><h2>Test in progress</h2><p>" + esc(active.level) +
+      " — section " + (active.sectionIndex + 1) + " of " + examTest(active.level).sections.length +
+      ". Your answers are saved on this device.</p><p><a class=\"btn primary\" href=\"#/exam/run\">Resume test</a> " +
+      "<button type=\"button\" class=\"btn soft\" id=\"examAbandon\">Abandon test</button></p></section>" : "") +
+    "<div class=\"level-grid exam-grid\">" + ModelTest.LEVELS.map(function (lv) {
+      var test = examTest(lv);
+      var hist = examHistoryFor(lv);
+      var last = hist[hist.length - 1], best = hist.reduce(function (b, h) { return !b || h.scaledTotal > b.scaledTotal ? h : b; }, null);
+      var mins = test ? test.sections.reduce(function (n, s) { return n + s.minutes; }, 0) : 0;
+      return "<section class=\"level-card exam-card\"><div class=\"lvl\"><span class=\"level-title\">" + lv + "</span>" +
+        "<span class=\"badge " + levelClass(lv) + "\">" + (test ? ModelTest.totalQuestions(test) + " questions · " + mins + " min" : "Not available") + "</span></div>" +
+        (test ? "<p class=\"explain\">Pass estimate: " + ModelTest.PASS_MARKS[lv] + "/180, with at least " + ModelTest.SECTION_MIN + "/60 in each section.</p>" : "") +
+        (last ? "<p>Last: <strong>" + last.scaledTotal + "/180</strong> (" + (last.estimatedPass ? "pass estimate" : "not yet") + ") · Best: <strong>" + best.scaledTotal + "/180</strong></p>" : "<p class=\"explain\">Not attempted yet.</p>") +
+        (test ? "<p><a class=\"btn primary\" href=\"#/exam/run?lv=" + lv + "\">" + (hist.length ? "Retake" : "Start") + " " + lv + " test</a></p>" : "") +
+        "</section>";
+    }).join("") + "</div>" +
+    (st.history.length ? "<section class=\"card\"><h2>History</h2>" + st.history.slice().reverse().map(function (h) {
+      return "<p>" + esc(h.level) + " · " + new Date(h.finishedAt).toLocaleString() + " · <strong>" + h.scaledTotal + "/180</strong> · " +
+        h.correct + "/" + h.total + " correct · " + (h.estimatedPass ? "Pass estimate" : "Below pass estimate") + "</p>";
+    }).join("") + "</section>" : "");
+  var abandon = $("#examAbandon", view);
+  if (abandon) abandon.addEventListener("click", function () { examState().session = null; save(); renderExamHome(view); });
+}
+
+/* ---------- Runner ---------- */
+function renderExamRun(view, q) {
+  examStopTimer();
+  var s = examSession();
+  if (!s) {
+    var lv = ModelTest.LEVELS.indexOf(q.lv) >= 0 ? q.lv : "N5";
+    var test = examTest(lv);
+    if (!test) { view.innerHTML = "<h1>Model Tests</h1><p class=\"empty\">That test could not be loaded.</p><p><a class=\"btn soft\" href=\"#/exam\">← All model tests</a></p>"; return; }
+    s = ModelTest.newSession(test);
+    examSaveSession(s);
+  }
+  var current = examTest(s.level);
+  if (s.phase === "intro") renderExamIntro(view, current, s);
+  else if (s.phase === "sectionDone") renderExamSectionDone(view, current, s);
+  else renderExamQuestion(view, current, s);
+}
+
+function renderExamIntro(view, test, s) {
+  var sec = test.sections[s.sectionIndex];
+  var answered = Object.keys(s.answers).length;
+  view.innerHTML = "<h1>" + esc(test.title) + "</h1>" +
+    "<section class=\"card exam-intro\"><h2>Section " + (s.sectionIndex + 1) + " of " + test.sections.length + ": " + esc(sec.label) + "</h2>" +
+    "<p>" + sec.questions.length + " questions · Time limit: <strong>" + sec.minutes + " minutes</strong>. " +
+    "When the timer reaches zero the section is submitted automatically.</p>" +
+    (sec.id === "listening" ? "<p>Listening audio can be replayed; the number of plays is shown. Transcripts stay hidden until the results page.</p>" : "") +
+    (s.sectionIndex > 0 ? "<p class=\"explain\">" + answered + " question" + (answered === 1 ? "" : "s") + " answered so far. Earlier sections cannot be revisited.</p>" : "") +
+    "<p><button type=\"button\" class=\"btn primary\" id=\"examStartSection\">Start section</button> " +
+    "<a class=\"btn soft\" href=\"#/exam\">Save &amp; exit</a></p></section>";
+  $("#examStartSection", view).addEventListener("click", function () {
+    s.phase = "running"; s.questionIndex = 0;
+    s.sectionEndsAt = Date.now() + sec.minutes * 60000;
+    examSaveSession(s); renderExamQuestion(view, test, s);
+  });
+}
+
+function renderExamSectionDone(view, test, s) {
+  var sec = test.sections[s.sectionIndex];
+  var done = sec.questions.filter(function (qq) { return s.answers[qq.id] != null; }).length;
+  var last = s.sectionIndex >= test.sections.length - 1;
+  view.innerHTML = "<h1>" + esc(test.title) + "</h1><section class=\"card exam-intro\"><h2>" + esc(sec.label) + " complete</h2>" +
+    "<p>You answered " + done + " of " + sec.questions.length + " questions in this section.</p>" +
+    "<p><button type=\"button\" class=\"btn primary\" id=\"examNextSection\">" + (last ? "See results" : "Continue to next section") + "</button></p></section>";
+  $("#examNextSection", view).addEventListener("click", function () {
+    if (last) { finishExam(view, test, s); return; }
+    s.sectionIndex++; s.questionIndex = 0; s.phase = "intro"; s.sectionEndsAt = 0;
+    examSaveSession(s); renderExamIntro(view, test, s);
+  });
+}
+
+function renderExamQuestion(view, test, s) {
+  var sec = test.sections[s.sectionIndex];
+  var qq = sec.questions[s.questionIndex];
+  var idx = s.questionIndex;
+  view.innerHTML = "<div class=\"exam-head\"><h1>" + esc(sec.label) + "</h1>" +
+    "<p class=\"exam-clock\" role=\"timer\" aria-label=\"Time remaining\">⏱ <span id=\"examClock\">" + examFmtClock(s.sectionEndsAt - Date.now()) + "</span></p></div>" +
+    "<p class=\"explain\">Question " + (idx + 1) + " of " + sec.questions.length + " · " + esc(qq.type) + "</p>" +
+    "<section class=\"card exam-question\">" +
+    (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + esc(qq.passage).replace(/\n/g, "<br>") + "</div>" : "") +
+    (sec.id === "listening" ? examAudioHTML(qq, s) : "") +
+    "<p class=\"exam-prompt jp\" lang=\"ja\">" + esc(qq.prompt) + "</p>" +
+    "<div class=\"exam-options\" role=\"radiogroup\" aria-label=\"Answer choices\">" + qq.options.map(function (opt, i) {
+      return "<button type=\"button\" class=\"exam-option\" data-opt=\"" + i + "\" role=\"radio\" aria-checked=\"" + (s.answers[qq.id] === i) + "\"" +
+        (s.answers[qq.id] === i ? " data-selected=\"1\"" : "") + "><span class=\"exam-opt-num\">" + (i + 1) + "</span><span class=\"jp\" lang=\"ja\">" + esc(opt) + "</span></button>";
+    }).join("") + "</div>" +
+    "<p><button type=\"button\" class=\"btn soft\" id=\"examFlag\" aria-pressed=\"" + !!s.flags[qq.id] + "\">" + (s.flags[qq.id] ? "★ Flagged for review" : "☆ Flag for review") + "</button></p>" +
+    "</section>" +
+    "<nav class=\"exam-navgrid\" aria-label=\"Question navigator\">" + sec.questions.map(function (nq, i) {
+      var cls = "exam-navcell" + (i === idx ? " current" : "") + (s.answers[nq.id] != null ? " answered" : "") + (s.flags[nq.id] ? " flagged" : "");
+      return "<button type=\"button\" class=\"" + cls + "\" data-nav=\"" + i + "\" aria-label=\"Question " + (i + 1) + "\">" + (i + 1) + "</button>";
+    }).join("") + "</nav>" +
+    "<p class=\"exam-actions\"><button type=\"button\" class=\"btn soft\" id=\"examPrev\"" + (idx === 0 ? " disabled" : "") + ">← Previous</button> " +
+    (idx < sec.questions.length - 1 ? "<button type=\"button\" class=\"btn primary\" id=\"examNext\">Next →</button>"
+      : "<button type=\"button\" class=\"btn primary\" id=\"examSubmitSection\">Submit section</button>") +
+    " <a class=\"btn soft\" href=\"#/exam\">Save &amp; exit</a></p>";
+
+  $$(".exam-option", view).forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      s.answers[qq.id] = Number(btn.dataset.opt);
+      examSaveSession(s); renderExamQuestion(view, test, s);
+    });
+  });
+  $$("[data-nav]", view).forEach(function (btn) {
+    btn.addEventListener("click", function () { s.questionIndex = Number(btn.dataset.nav); examSaveSession(s); renderExamQuestion(view, test, s); });
+  });
+  $("#examFlag", view).addEventListener("click", function () {
+    if (s.flags[qq.id]) delete s.flags[qq.id]; else s.flags[qq.id] = true;
+    examSaveSession(s); renderExamQuestion(view, test, s);
+  });
+  var prev = $("#examPrev", view);
+  if (prev) prev.addEventListener("click", function () { s.questionIndex--; examSaveSession(s); renderExamQuestion(view, test, s); });
+  var next = $("#examNext", view);
+  if (next) next.addEventListener("click", function () { s.questionIndex++; examSaveSession(s); renderExamQuestion(view, test, s); });
+  var submit = $("#examSubmitSection", view);
+  if (submit) submit.addEventListener("click", function () { examStopTimer(); s.phase = "sectionDone"; s.sectionEndsAt = 0; examSaveSession(s); renderExamSectionDone(view, test, s); });
+  var audio = $("#examAudio", view);
+  if (audio) audio.addEventListener("play", function () {
+    s.replays[qq.id] = (s.replays[qq.id] || 0) + 1; examSaveSession(s);
+    var label = $("#examPlays", view); if (label) label.textContent = "Plays: " + s.replays[qq.id];
+  });
+  examStopTimer();
+  examTimer = setInterval(function () {
+    var el = $("#examClock", view);
+    if (!el) { examStopTimer(); return; }
+    var left = s.sectionEndsAt - Date.now();
+    el.textContent = examFmtClock(left);
+    if (left <= 0) {
+      examStopTimer(); s.phase = "sectionDone"; s.sectionEndsAt = 0; examSaveSession(s);
+      if ((location.hash || "").indexOf("#/exam/run") === 0) renderExamSectionDone(view, test, s);
+    }
+  }, 500);
+}
+
+function examAudioHTML(qq, s) {
+  if (!qq.audio) return "<p class=\"exam-audio-missing\" role=\"note\">Audio is unavailable for this item in this build — read the question carefully and answer as best you can. The transcript is shown on the results page.</p>";
+  return "<p class=\"exam-audio\"><audio id=\"examAudio\" controls preload=\"metadata\" src=\"" + esc(qq.audio) + "\"></audio> " +
+    "<span id=\"examPlays\">Plays: " + (s.replays[qq.id] || 0) + "</span></p>";
+}
+
+function finishExam(view, test, s) {
+  examStopTimer();
+  var result = ModelTest.score(test, s.answers);
+  examState().history.push({ testId: test.id, level: test.level, finishedAt: Date.now(),
+    correct: result.correct, total: result.total, scaledTotal: result.scaled.total,
+    estimatedPass: result.estimatedPass, answers: Object.assign({}, s.answers) });
+  examState().session = null; save();
+  renderExamResults(view, test, s.answers, result);
+}
+
+/* ---------- Results ---------- */
+function renderExamResults(view, test, answers, result) {
+  result = result || ModelTest.score(test, answers);
+  var rows = ModelTest.SECTIONS.map(function (id) {
+    var sec = test.sections.find(function (x) { return x.id === id; });
+    var p = result.perSection[id];
+    return "<tr><td>" + esc(sec.label) + "</td><td>" + p.correct + "/" + p.total + "</td><td>" + p.pct + "%</td></tr>";
+  }).join("");
+  view.innerHTML = "<h1>" + esc(test.title) + " — Results</h1>" +
+    "<section class=\"card exam-result\"><h2>" + (result.estimatedPass ? "Pass estimate 🎉" : "Not yet — keep going") + "</h2>" +
+    "<p class=\"exam-total\"><strong>" + result.scaled.total + " / 180</strong> estimated scaled score · " + result.correct + "/" + result.total + " correct</p>" +
+    "<table class=\"exam-table\"><thead><tr><th>Section</th><th>Raw</th><th>Raw %</th></tr></thead><tbody>" + rows + "</tbody></table>" +
+    "<p>Language Knowledge + Reading: <strong>" + result.scaled.languageReading + "/120</strong> · Listening: <strong>" + result.scaled.listening + "/60</strong><br>" +
+    "Scaled sections — Language Knowledge " + result.scaled.languageKnowledge + "/60 · Reading " + result.scaled.reading + "/60 · Listening " + result.scaled.listening + "/60 " +
+    "(sectional minimum " + result.sectionMin + "/60; overall pass mark " + result.passMark + "/180)</p>" +
+    "<p class=\"explain\">" + esc(result.disclaimer) + "</p>" +
+    "<p><a class=\"btn primary\" href=\"#/exam\">All model tests</a></p></section>" +
+    "<h2>Review</h2>" + test.sections.map(function (sec) {
+      return "<h3>" + esc(sec.label) + "</h3>" + sec.questions.map(function (qq, i) {
+        var yours = answers[qq.id];
+        var ok = yours === qq.answer;
+        return "<section class=\"card exam-review " + (ok ? "ok" : "miss") + "\"><p class=\"explain\">" + (i + 1) + ". " + esc(qq.type) + " — " + (ok ? "Correct" : yours == null ? "Not answered" : "Incorrect") + "</p>" +
+          (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + esc(qq.passage).replace(/\n/g, "<br>") + "</div>" : "") +
+          (qq.transcript ? "<p class=\"exam-transcript jp\" lang=\"ja\"><strong>Transcript:</strong><br>" + esc(qq.transcript).replace(/\n/g, "<br>") + "</p>" : "") +
+          "<p class=\"exam-prompt jp\" lang=\"ja\">" + esc(qq.prompt) + "</p><ol class=\"exam-review-options\">" + qq.options.map(function (opt, oi) {
+            return "<li" + (oi === qq.answer ? " class=\"correct\"" : oi === yours ? " class=\"yours\"" : "") + "><span class=\"jp\" lang=\"ja\">" + esc(opt) + "</span>" +
+              (oi === qq.answer ? " ✓" : oi === yours ? " (your answer)" : "") + "</li>";
+          }).join("") + "</ol><p class=\"explain\">" + esc(qq.explanation) + "</p></section>";
+      }).join("");
+    }).join("");
+}
