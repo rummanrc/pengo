@@ -22,11 +22,11 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     const state = () => page.evaluate(() => JSON.parse(localStorage.getItem(STORE_KEY)));
 
     await route('#/exam');
-    check((await page.locator('.exam-card').count()) === 5, 'five level cards render');
+    check((await page.locator('.exam-card').count()) === 10, 'ten test cards render (two per level)');
     check((await page.locator('#view').textContent()).includes('unofficial estimates'), 'honesty label on list page');
 
-    // Start the N5 test and answer the first question of section 1.
-    await page.locator('a[href="#/exam/run?lv=N5"]').click();
+    // Start the N5 Test 1 and answer the first question of section 1.
+    await page.locator('a[href="#/exam/run?test=model-n5-1"]').click();
     await page.locator('#examStartSection').waitFor();
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
@@ -50,7 +50,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     // Drive the whole test to completion via the app's own state machine:
     // answer every remaining question through the UI helpers in-page.
     await page.evaluate(() => {
-      const test = DB.modelTests.N5;
+      const test = DB.modelTests.N5.find(t => t.id === 'model-n5-1');
       const st = store.exams.session;
       test.sections.forEach((sec, si) => {
         sec.questions.forEach(q => { st.answers[q.id] = q.answer; });
@@ -71,6 +71,28 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     s = await state();
     check(s.exams.session === null, 'session cleared after finish');
     check(s.exams.history.length === 1 && s.exams.history[0].scaledTotal === 180, 'perfect run recorded in history');
+    check(s.exams.history[0].testId === 'model-n5-1', 'history entry keyed by test id');
+
+    // Test 2 of the same level starts independently, keyed by its own id:
+    // its session must not be confused with the finished Test 1.
+    await page.evaluate(() => go('#/exam'));
+    await page.locator('a[href="#/exam/run?test=model-n5-2"]').waitFor();
+    await page.locator('a[href="#/exam/run?test=model-n5-2"]').click();
+    await page.locator('#examStartSection').waitFor();
+    check((await page.locator('#view').textContent()).includes('N5-2'), 'test 2 intro shows its own title');
+    await page.locator('#examStartSection').click();
+    await page.locator('.exam-option').first().waitFor();
+    check((await page.locator('.exam-navcell').count()) === 14, 'test 2 navigator shows its vocabulary questions');
+    await page.locator('.exam-option').first().click();
+    s = await state();
+    check(s.exams.session && s.exams.session.testId === 'model-n5-2', 'test 2 session keyed by its own test id');
+    check(Object.keys(s.exams.session.answers).length === 1 && Object.keys(s.exams.session.answers)[0].startsWith('n5t2-'), 'test 2 answer recorded against a test 2 question');
+    check(s.exams.history.length === 1, 'starting test 2 does not disturb test 1 history');
+    // Per-test history on the list page: Test 1 shows its score, Test 2 does not inherit it.
+    await page.evaluate(() => go('#/exam'));
+    await page.locator('.exam-card[data-test-id="model-n5-1"]').waitFor();
+    check((await page.locator('.exam-card[data-test-id="model-n5-1"]').textContent()).includes('180/180'), 'test 1 card shows its own best score');
+    check((await page.locator('.exam-card[data-test-id="model-n5-2"]').textContent()).includes('Not attempted yet'), 'test 2 card does not inherit test 1 history');
 
     check(errors.length === 0, 'no page errors: ' + errors.join('; '));
     console.log('model-test browser: ' + checks + ' checks passed');

@@ -958,5 +958,965 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n3-2",
+  "level": "N3",
+  "title": "Pengo Model Test N3-2",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3t2-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "引っ越し先が決まったら、新しい住所を教えてください。「住所」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "じゅうしょ",
+       "じゅうしょう",
+       "すみしょ",
+       "じゅうじょ"
+      ],
+      "answer": 0,
+      "explanation": "住所 (address) is read じゅうしょ."
+     },
+     {
+      "id": "n3t2-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "先生が文法について、学生に説明しました。「説明」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "せいめい",
+       "せつめい",
+       "せつみょう",
+       "せちめい"
+      ],
+      "answer": 1,
+      "explanation": "説明 (explanation) is read せつめい."
+     },
+     {
+      "id": "n3t2-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "子どもだけで火を使うのは、安全ではありません。「安全」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "あんせん",
+       "あんぜん",
+       "やすぜん",
+       "あんぜい"
+      ],
+      "answer": 1,
+      "explanation": "安全 (safety) is read あんぜん."
+     },
+     {
+      "id": "n3t2-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "留学は、外国の文化を知るいい機会です。「機会」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "きえ",
+       "きかい",
+       "きがい",
+       "きかえ"
+      ],
+      "answer": 1,
+      "explanation": "機会 (opportunity/chance) is read きかい."
+     },
+     {
+      "id": "n3t2-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "会議の後で、部長に仕事の進み方を報告しました。「報告」の読み方を選んでください。",
+      "passage": null,
+      "options": [
+       "ほうこく",
+       "ほうごく",
+       "ほこく",
+       "ほうかく"
+      ],
+      "answer": 0,
+      "explanation": "報告 (report) is read ほうこく."
+     },
+     {
+      "id": "n3t2-v06",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "兄は世界中の古いコインを（　）います。",
+      "passage": null,
+      "options": [
+       "集めて",
+       "集まって",
+       "集めさせて",
+       "集まったら"
+      ],
+      "answer": 0,
+      "explanation": "集める is the transitive 'collect'; コインを集めている describes his hobby."
+     },
+     {
+      "id": "n3t2-v07",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この町の人口は、去年より少し（　）います。",
+      "passage": null,
+      "options": [
+       "減らして",
+       "減って",
+       "減らさせて",
+       "減るなら"
+      ],
+      "answer": 1,
+      "explanation": "人口が減る uses the intransitive 減る ('decrease'); 減らす would need someone reducing something."
+     },
+     {
+      "id": "n3t2-v08",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この雨は、明日も（　）そうです。",
+      "passage": null,
+      "options": [
+       "続ける",
+       "続かせる",
+       "続く",
+       "続いて"
+      ],
+      "answer": 2,
+      "explanation": "続く ('continue') is the intransitive verb, and hearsay そうだ attaches to the plain form: 雨が続くそうです. 続ける is transitive, 続かせる is causative, and 続いて (て-form) cannot precede そうです."
+     },
+     {
+      "id": "n3t2-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "買う前に、この店の値段をほかの店と（　）みました。",
+      "passage": null,
+      "options": [
+       "比べさせて",
+       "比べるなら",
+       "比べられて",
+       "比べて"
+      ],
+      "answer": 3,
+      "explanation": "比べてみる means 'try comparing'; 値段をほかの店と比べる is the transitive use."
+     },
+     {
+      "id": "n3t2-v10",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「彼は普通、バスで大学へ行きます。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "特別に",
+       "いつも",
+       "絶対に",
+       "全然"
+      ],
+      "answer": 1,
+      "explanation": "普通 here means 'usually', closest to いつも."
+     },
+     {
+      "id": "n3t2-v11",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「家へ帰る途中で、友達に会いました。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "帰った後で",
+       "帰る前",
+       "帰っている時",
+       "帰った時"
+      ],
+      "answer": 2,
+      "explanation": "途中 means 'on the way', i.e. while returning home."
+     },
+     {
+      "id": "n3t2-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「最初に、名前と住所を書いてください。」の下線部に一番近い意味のものを選んでください。",
+      "passage": null,
+      "options": [
+       "最後に",
+       "途中で",
+       "別々に",
+       "初めに"
+      ],
+      "answer": 3,
+      "explanation": "最初に means 'first of all', closest to 初めに."
+     },
+     {
+      "id": "n3t2-v13",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「注意」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "階段はすべりやすいので、注意してください。",
+       "注意を食べて、元気になりました。",
+       "彼は注意が速くて、よく泳ぎます。",
+       "窓に注意を置いて、花を飾りました。"
+      ],
+      "answer": 0,
+      "explanation": "注意する means to be careful/pay attention; only the stairs sentence uses it naturally."
+     },
+     {
+      "id": "n3t2-v14",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「招待」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "雨を招待して、庭に出しました。",
+       "友達を誕生日のパーティーに招待しました。",
+       "招待を開けて、中の手紙を読みました。",
+       "駅まで招待が30分かかります。"
+      ],
+      "answer": 1,
+      "explanation": "招待する means to invite someone, as in inviting a friend to a party."
+     },
+     {
+      "id": "n3t2-v15",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「預ける」を使った文として正しいものを選んでください。",
+      "passage": null,
+      "options": [
+       "山に預けて、一番上まで登りました。",
+       "預けるを机の上に置きました。",
+       "雨が預けてきたので、傘をさしました。",
+       "旅行の間、友達に犬を預けました。"
+      ],
+      "answer": 3,
+      "explanation": "預ける means to leave something/someone in another's care, as with a dog while travelling."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3t2-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "天気予報が当たるかどうか分かりませんが、明日は天気が悪くなる（　）。傘を持って行ったほうがいいです。",
+      "passage": null,
+      "options": [
+       "かもしれない",
+       "にちがいない",
+       "はずがない",
+       "わけがない"
+      ],
+      "answer": 0,
+      "explanation": "かもしれない expresses possibility ('might'); the speaker explicitly says they do not know whether the forecast is right, which rules out the certainty of にちがいない and the impossibility of はずがない / わけがない."
+     },
+     {
+      "id": "n3t2-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は3時に駅に着く電車に乗りました。今はもう4時ですから、駅に着いている（　）です。",
+      "passage": null,
+      "options": [
+       "はず",
+       "ところ",
+       "ばかり",
+       "まま"
+      ],
+      "answer": 0,
+      "explanation": "〜はずだ expresses a confident expectation based on reasoning: his train was due at 3 and it is now 4, so he should have arrived. ところ / ばかり / まま cannot follow 着いている〜です in this pattern."
+     },
+     {
+      "id": "n3t2-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "旅行の前に、ホテルを予約し（　）。",
+      "passage": null,
+      "options": [
+       "ておきました",
+       "てしまいました",
+       "てありました",
+       "てみました"
+      ],
+      "answer": 0,
+      "explanation": "〜ておく is doing something in advance, fitting booking a hotel before a trip."
+     },
+     {
+      "id": "n3t2-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "その靴、少し小さいですね。一度履い（　）もいいですか。",
+      "passage": null,
+      "options": [
+       "ておいて",
+       "てしまって",
+       "てみて",
+       "てあって"
+      ],
+      "answer": 2,
+      "explanation": "〜てみる means 'try doing'; 履いてみてもいいですか asks permission to try them on."
+     },
+     {
+      "id": "n3t2-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "母は弟に、自分の部屋を掃除（　）。",
+      "passage": null,
+      "options": [
+       "させました",
+       "られました",
+       "なりました",
+       "くれました"
+      ],
+      "answer": 0,
+      "explanation": "The causative 掃除させる is used when a mother makes her younger brother clean his room."
+     },
+     {
+      "id": "n3t2-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "このスープは、塩を入れ（　）ので、とてもしょっぱいです。",
+      "passage": null,
+      "options": [
+       "すぎた",
+       "すぎる",
+       "すぎては",
+       "すぎさせる"
+      ],
+      "answer": 0,
+      "explanation": "Verb-stem + すぎる expresses excess; here past 入れすぎた explains why it is too salty."
+     },
+     {
+      "id": "n3t2-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この字は小さくて、私には読み（　）です。",
+      "passage": null,
+      "options": [
+       "やすい",
+       "にくい",
+       "すぎる",
+       "たい"
+      ],
+      "answer": 1,
+      "explanation": "〜にくい means 'hard to do'; small characters are hard to read."
+     },
+     {
+      "id": "n3t2-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "熱があるなら、無理をしないで早く病院へ行っ（　）。",
+      "passage": null,
+      "options": [
+       "たばかりです",
+       "たところです",
+       "たままです",
+       "たほうがいいです"
+      ],
+      "answer": 3,
+      "explanation": "〜たほうがいい gives advice: 'you had better go to hospital.'"
+     },
+     {
+      "id": "n3t2-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "今朝は忙しくて、朝ごはんを食べ（　）学校へ行きました。",
+      "passage": null,
+      "options": [
+       "ずに",
+       "ながら",
+       "ために",
+       "おかげで"
+      ],
+      "answer": 0,
+      "explanation": "〜ずに means 'without doing': went to school without eating breakfast."
+     },
+     {
+      "id": "n3t2-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "雨の（　）は、明日の試合は中止になります。",
+      "passage": null,
+      "options": [
+       "場合",
+       "途中",
+       "最中",
+       "間"
+      ],
+      "answer": 0,
+      "explanation": "〜の場合は means 'in the case of'; 雨の場合は sets the condition for cancellation."
+     },
+     {
+      "id": "n3t2-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "私は ＿＿＿ 。に入る正しい文を選んでください。",
+      "passage": null,
+      "options": [
+       "来月から新しい仕事を始めることにしました",
+       "新しい仕事を来月からことにしました始める",
+       "始めることにしました新しい仕事を来月から",
+       "ことにしました来月から新しい仕事を始める"
+      ],
+      "answer": 0,
+      "explanation": "V-dictionary + ことにする is the decision pattern: 新しい仕事を始めることにしました."
+     },
+     {
+      "id": "n3t2-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "日曜日、私は ＿＿＿ 。に入る正しい文を選んでください。",
+      "passage": null,
+      "options": [
+       "本を読んだり音楽を聞いたりします",
+       "本を聞いたり音楽を読んだりします",
+       "読んだり本を聞いたり音楽をします",
+       "音楽を本を読んだり聞いたりします"
+      ],
+      "answer": 0,
+      "explanation": "〜たり〜たりする lists sample activities with matching objects: 本を読んだり、音楽を聞いたりします."
+     },
+     {
+      "id": "n3t2-g13",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "私は数学が苦手でしたが、先生が休みの日にも教えてくださいました。その（　）、試験に合格することができました。本当に感謝しています。",
+      "options": [
+       "おかげで",
+       "せいで",
+       "ために",
+       "くせに"
+      ],
+      "answer": 0,
+      "explanation": "〜おかげで credits a positive cause: thanks to the teacher's help, she passed."
+     },
+     {
+      "id": "n3t2-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "父は、この曲を聞く（　）、いつも学生時代のことを思い出すそうです。若いころ、友達とよく一緒に歌った曲なのだそうです。",
+      "options": [
+       "うちに",
+       "たびに",
+       "ところに",
+       "ままに"
+      ],
+      "answer": 1,
+      "explanation": "〜たびに means 'every time': いつも marks the habitual reading — every time he hears the song, he always remembers his school days. うちに (gradual change while doing) clashes with いつも here."
+     },
+     {
+      "id": "n3t2-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　）に入る正しいものを選んでください。",
+      "passage": "今日は母が仕事で忙しいので、母の（　）私が夕ごはんを作ることにしました。簡単な料理ですが、家族みんなで食べるのが楽しみです。",
+      "options": [
+       "代わりに",
+       "について",
+       "にとって",
+       "によって"
+      ],
+      "answer": 0,
+      "explanation": "〜の代わりに means 'instead of': the speaker cooks instead of the busy mother."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 40,
+    "questions": [
+     {
+      "id": "n3t2-r01",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、一年前までどうしていましたか。",
+      "passage": "私は一年前から、自分で料理を作るようにしています。前は忙しいと言って、店で買ったものばかり食べていました。でも、体によくないし、お金もかかります。\n初めは簡単な料理しか作れませんでした。野菜を切るのも遅くて、味も毎回違いました。インターネットで作り方を調べて、何度も練習するうちに、だんだん上手になりました。今は、カレーや魚料理など、十種類ぐらい作れるようになりました。\n料理のいいところは、自分で味を決められることです。辛いものが好きな日は辛く、疲れている日はあっさりした味にできます。それに、野菜をたくさん使うようになって、前より元気になった気がします。\n友達が家に来た時、私の料理を食べて「おいしい」と言ってくれたのが、一番嬉しかったです。これからも、新しい料理に挑戦したいと思っています。",
+      "options": [
+       "自分で料理を作っていた",
+       "店で買ったものばかり食べていた",
+       "友達と毎日料理していた",
+       "野菜をたくさん食べていた"
+      ],
+      "answer": 1,
+      "explanation": "Before, the writer ate only shop-bought food, using being busy as the reason."
+     },
+     {
+      "id": "n3t2-r02",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、初め料理がどうでしたか。",
+      "passage": "私は一年前から、自分で料理を作るようにしています。前は忙しいと言って、店で買ったものばかり食べていました。でも、体によくないし、お金もかかります。\n初めは簡単な料理しか作れませんでした。野菜を切るのも遅くて、味も毎回違いました。インターネットで作り方を調べて、何度も練習するうちに、だんだん上手になりました。今は、カレーや魚料理など、十種類ぐらい作れるようになりました。\n料理のいいところは、自分で味を決められることです。辛いものが好きな日は辛く、疲れている日はあっさりした味にできます。それに、野菜をたくさん使うようになって、前より元気になった気がします。\n友達が家に来た時、私の料理を食べて「おいしい」と言ってくれたのが、一番嬉しかったです。これからも、新しい料理に挑戦したいと思っています。",
+      "options": [
+       "野菜を切るのが速かった",
+       "味はいつも同じだった",
+       "十種類の料理が作れた",
+       "簡単な料理しか作れなかった"
+      ],
+      "answer": 3,
+      "explanation": "At first the writer could only make simple dishes."
+     },
+     {
+      "id": "n3t2-r03",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者は、どうやって料理が上手になりましたか。",
+      "passage": "私は一年前から、自分で料理を作るようにしています。前は忙しいと言って、店で買ったものばかり食べていました。でも、体によくないし、お金もかかります。\n初めは簡単な料理しか作れませんでした。野菜を切るのも遅くて、味も毎回違いました。インターネットで作り方を調べて、何度も練習するうちに、だんだん上手になりました。今は、カレーや魚料理など、十種類ぐらい作れるようになりました。\n料理のいいところは、自分で味を決められることです。辛いものが好きな日は辛く、疲れている日はあっさりした味にできます。それに、野菜をたくさん使うようになって、前より元気になった気がします。\n友達が家に来た時、私の料理を食べて「おいしい」と言ってくれたのが、一番嬉しかったです。これからも、新しい料理に挑戦したいと思っています。",
+      "options": [
+       "料理学校に通って",
+       "友達に毎日教えてもらって",
+       "作り方を調べて、何度も練習して",
+       "店の人に作り方を聞いて"
+      ],
+      "answer": 2,
+      "explanation": "The writer looked up recipes online and practised repeatedly."
+     },
+     {
+      "id": "n3t2-r04",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "料理のいいところとして、書かれていることは何ですか。",
+      "passage": "私は一年前から、自分で料理を作るようにしています。前は忙しいと言って、店で買ったものばかり食べていました。でも、体によくないし、お金もかかります。\n初めは簡単な料理しか作れませんでした。野菜を切るのも遅くて、味も毎回違いました。インターネットで作り方を調べて、何度も練習するうちに、だんだん上手になりました。今は、カレーや魚料理など、十種類ぐらい作れるようになりました。\n料理のいいところは、自分で味を決められることです。辛いものが好きな日は辛く、疲れている日はあっさりした味にできます。それに、野菜をたくさん使うようになって、前より元気になった気がします。\n友達が家に来た時、私の料理を食べて「おいしい」と言ってくれたのが、一番嬉しかったです。これからも、新しい料理に挑戦したいと思っています。",
+      "options": [
+       "自分で味を決められること",
+       "店より速く作れること",
+       "友達が毎日来ること",
+       "お金が全くかからないこと"
+      ],
+      "answer": 0,
+      "explanation": "The stated benefit is being able to decide the flavour yourself."
+     },
+     {
+      "id": "n3t2-r05",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者が一番嬉しかったことは何ですか。",
+      "passage": "私は一年前から、自分で料理を作るようにしています。前は忙しいと言って、店で買ったものばかり食べていました。でも、体によくないし、お金もかかります。\n初めは簡単な料理しか作れませんでした。野菜を切るのも遅くて、味も毎回違いました。インターネットで作り方を調べて、何度も練習するうちに、だんだん上手になりました。今は、カレーや魚料理など、十種類ぐらい作れるようになりました。\n料理のいいところは、自分で味を決められることです。辛いものが好きな日は辛く、疲れている日はあっさりした味にできます。それに、野菜をたくさん使うようになって、前より元気になった気がします。\n友達が家に来た時、私の料理を食べて「おいしい」と言ってくれたのが、一番嬉しかったです。これからも、新しい料理に挑戦したいと思っています。",
+      "options": [
+       "十種類の料理が作れるようになったこと",
+       "友達が料理を食べて「おいしい」と言ってくれたこと",
+       "野菜を速く切れるようになったこと",
+       "前より元気になったこと"
+      ],
+      "answer": 1,
+      "explanation": "The happiest moment was a friend tasting the cooking and saying it was delicious."
+     },
+     {
+      "id": "n3t2-r06",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "料理講座は、いつありますか。",
+      "passage": "みどり文化センター　秋の講座のお知らせ\nみどり文化センターでは、10月から新しい講座が始まります。料理講座は毎週火曜日の午前10時から12時までで、料金は3か月で9,000円です。ヨガ講座は毎週木曜日の午後7時から8時までで、料金は3か月で6,000円です。どちらも、初めての人でも参加できます。\n申し込みは9月1日から始まります。センターの窓口のほか、電話でも申し込むことができます。ただし、人気の講座は早く満員になることがあるので、早めに申し込んでください。\n9月20日には、無料の体験日があります。料理講座とヨガ講座の両方を、一日だけ無料で試すことができます。体験日だけでも、事前に申し込みが必要です。",
+      "options": [
+       "毎週木曜日の午後7時から",
+       "毎週火曜日の午前10時から",
+       "9月20日だけ",
+       "毎週火曜日の午後7時から"
+      ],
+      "answer": 1,
+      "explanation": "The cooking class is every Tuesday 10:00–12:00."
+     },
+     {
+      "id": "n3t2-r07",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "ヨガ講座の料金は、3か月でいくらですか。",
+      "passage": "みどり文化センター　秋の講座のお知らせ\nみどり文化センターでは、10月から新しい講座が始まります。料理講座は毎週火曜日の午前10時から12時までで、料金は3か月で9,000円です。ヨガ講座は毎週木曜日の午後7時から8時までで、料金は3か月で6,000円です。どちらも、初めての人でも参加できます。\n申し込みは9月1日から始まります。センターの窓口のほか、電話でも申し込むことができます。ただし、人気の講座は早く満員になることがあるので、早めに申し込んでください。\n9月20日には、無料の体験日があります。料理講座とヨガ講座の両方を、一日だけ無料で試すことができます。体験日だけでも、事前に申し込みが必要です。",
+      "options": [
+       "9,000円",
+       "無料",
+       "6,000円",
+       "3,000円"
+      ],
+      "answer": 2,
+      "explanation": "The yoga class costs 6,000 yen for three months."
+     },
+     {
+      "id": "n3t2-r08",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "講座の申し込みについて、正しいものはどれですか。",
+      "passage": "みどり文化センター　秋の講座のお知らせ\nみどり文化センターでは、10月から新しい講座が始まります。料理講座は毎週火曜日の午前10時から12時までで、料金は3か月で9,000円です。ヨガ講座は毎週木曜日の午後7時から8時までで、料金は3か月で6,000円です。どちらも、初めての人でも参加できます。\n申し込みは9月1日から始まります。センターの窓口のほか、電話でも申し込むことができます。ただし、人気の講座は早く満員になることがあるので、早めに申し込んでください。\n9月20日には、無料の体験日があります。料理講座とヨガ講座の両方を、一日だけ無料で試すことができます。体験日だけでも、事前に申し込みが必要です。",
+      "options": [
+       "9月1日から、窓口と電話で申し込める",
+       "窓口だけで申し込める",
+       "申し込みは10月から始まる",
+       "満員になることはない"
+      ],
+      "answer": 0,
+      "explanation": "Applications start September 1, at the desk or by phone."
+     },
+     {
+      "id": "n3t2-r09",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "9月20日の体験日について、正しいものはどれですか。",
+      "passage": "みどり文化センター　秋の講座のお知らせ\nみどり文化センターでは、10月から新しい講座が始まります。料理講座は毎週火曜日の午前10時から12時までで、料金は3か月で9,000円です。ヨガ講座は毎週木曜日の午後7時から8時までで、料金は3か月で6,000円です。どちらも、初めての人でも参加できます。\n申し込みは9月1日から始まります。センターの窓口のほか、電話でも申し込むことができます。ただし、人気の講座は早く満員になることがあるので、早めに申し込んでください。\n9月20日には、無料の体験日があります。料理講座とヨガ講座の両方を、一日だけ無料で試すことができます。体験日だけでも、事前に申し込みが必要です。",
+      "options": [
+       "料理講座だけ無料で試せる",
+       "申し込みは必要ない",
+       "お金を払わなければならない",
+       "両方の講座を無料で試せるが、事前の申し込みが必要だ"
+      ],
+      "answer": 3,
+      "explanation": "On the trial day both classes can be tried free, but advance application is required."
+     },
+     {
+      "id": "n3t2-r10",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "なぜ早めに申し込んだほうがいいのですか。",
+      "passage": "みどり文化センター　秋の講座のお知らせ\nみどり文化センターでは、10月から新しい講座が始まります。料理講座は毎週火曜日の午前10時から12時までで、料金は3か月で9,000円です。ヨガ講座は毎週木曜日の午後7時から8時までで、料金は3か月で6,000円です。どちらも、初めての人でも参加できます。\n申し込みは9月1日から始まります。センターの窓口のほか、電話でも申し込むことができます。ただし、人気の講座は早く満員になることがあるので、早めに申し込んでください。\n9月20日には、無料の体験日があります。料理講座とヨガ講座の両方を、一日だけ無料で試すことができます。体験日だけでも、事前に申し込みが必要です。",
+      "options": [
+       "料金が安くなるから",
+       "人気の講座は早く満員になることがあるから",
+       "体験日がなくなるから",
+       "電話が込んでくるから"
+      ],
+      "answer": 1,
+      "explanation": "Popular classes may fill up quickly, so apply early."
+     },
+     {
+      "id": "n3t2-r11",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "高橋さんは、どこでアルバイトをしていますか。",
+      "passage": "件名：アルバイトを始めました\n鈴木さん\n久しぶりです。元気ですか。私は先月から、駅前の本屋でアルバイトを始めました。週に三日、午後5時から9時まで働いています。\n仕事は、本を棚に並べたり、お客さんに本の場所を教えたりすることです。初めは本の種類が多くて覚えるのが大変でしたが、店長が優しく教えてくれるので、だんだん慣れてきました。\n給料はまだ少ないですが、自分で働いて得たお金で、ずっと欲しかった自転車を買う予定です。大学の勉強と両立するのは大変ですが、頑張ります。\n今度、鈴木さんの町へ遊びに行きます。その時は、新しい自転車で会いに行きますね。\n8月15日　高橋美咲",
+      "options": [
+       "大学の図書館",
+       "駅前のレストラン",
+       "駅前の本屋",
+       "鈴木さんの町の店"
+      ],
+      "answer": 2,
+      "explanation": "She works part-time at a bookshop in front of the station."
+     },
+     {
+      "id": "n3t2-r12",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "高橋さんの仕事は、どんなことですか。",
+      "passage": "件名：アルバイトを始めました\n鈴木さん\n久しぶりです。元気ですか。私は先月から、駅前の本屋でアルバイトを始めました。週に三日、午後5時から9時まで働いています。\n仕事は、本を棚に並べたり、お客さんに本の場所を教えたりすることです。初めは本の種類が多くて覚えるのが大変でしたが、店長が優しく教えてくれるので、だんだん慣れてきました。\n給料はまだ少ないですが、自分で働いて得たお金で、ずっと欲しかった自転車を買う予定です。大学の勉強と両立するのは大変ですが、頑張ります。\n今度、鈴木さんの町へ遊びに行きます。その時は、新しい自転車で会いに行きますね。\n8月15日　高橋美咲",
+      "options": [
+       "本を棚に並べたり、お客さんに本の場所を教えたりすること",
+       "料理を作ったり、掃除をしたりすること",
+       "本を書いたり、絵を描いたりすること",
+       "お客さんの家に本を届けること"
+      ],
+      "answer": 0,
+      "explanation": "Her work is shelving books and showing customers where books are."
+     },
+     {
+      "id": "n3t2-r13",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "高橋さんは、給料で何をする予定ですか。",
+      "passage": "件名：アルバイトを始めました\n鈴木さん\n久しぶりです。元気ですか。私は先月から、駅前の本屋でアルバイトを始めました。週に三日、午後5時から9時まで働いています。\n仕事は、本を棚に並べたり、お客さんに本の場所を教えたりすることです。初めは本の種類が多くて覚えるのが大変でしたが、店長が優しく教えてくれるので、だんだん慣れてきました。\n給料はまだ少ないですが、自分で働いて得たお金で、ずっと欲しかった自転車を買う予定です。大学の勉強と両立するのは大変ですが、頑張ります。\n今度、鈴木さんの町へ遊びに行きます。その時は、新しい自転車で会いに行きますね。\n8月15日　高橋美咲",
+      "options": [
+       "旅行に行く",
+       "ずっと欲しかった自転車を買う",
+       "大学の本を全部買う",
+       "友達にプレゼントを買う"
+      ],
+      "answer": 1,
+      "explanation": "She plans to buy the bicycle she has long wanted."
+     },
+     {
+      "id": "n3t2-r14",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "高橋さんは、アルバイトにどうなりましたか。",
+      "passage": "件名：アルバイトを始めました\n鈴木さん\n久しぶりです。元気ですか。私は先月から、駅前の本屋でアルバイトを始めました。週に三日、午後5時から9時まで働いています。\n仕事は、本を棚に並べたり、お客さんに本の場所を教えたりすることです。初めは本の種類が多くて覚えるのが大変でしたが、店長が優しく教えてくれるので、だんだん慣れてきました。\n給料はまだ少ないですが、自分で働いて得たお金で、ずっと欲しかった自転車を買う予定です。大学の勉強と両立するのは大変ですが、頑張ります。\n今度、鈴木さんの町へ遊びに行きます。その時は、新しい自転車で会いに行きますね。\n8月15日　高橋美咲",
+      "options": [
+       "店長が厳しくて、困っている",
+       "まだ全然慣れていない",
+       "仕事を辞めたいと思っている",
+       "店長に教えてもらって、だんだん慣れてきた"
+      ],
+      "answer": 3,
+      "explanation": "The manager kindly teaches her, so she has gradually got used to the job."
+     },
+     {
+      "id": "n3t2-r15",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "買い物の時、最近多くの人がしていることは何ですか。",
+      "passage": "最近、ゴミを減らそうとする人が増えています。私の町でも、買い物の時に自分の袋を持って行く人が多くなりました。店でもらう袋は便利ですが、使った後に捨ててしまうものがほとんどです。\nゴミが増えると、それを燃やすための費用も増えますし、環境にもよくありません。一人一人が少しずつ気をつければ、町全体では大きな変化になります。例えば、買い物袋を持って行く、水筒を使う、必要なものだけを買う、といったことです。\nもちろん、袋や容器が全く必要ないわけではありません。大切なのは、無理のない範囲で、できることから始めることです。小さなことでも、長く続けることが一番大切だと思います。",
+      "options": [
+       "店の袋をたくさんもらうこと",
+       "自分の袋を持って行くこと",
+       "水筒を店で買うこと",
+       "必要なもの以外も買うこと"
+      ],
+      "answer": 1,
+      "explanation": "Many people now bring their own shopping bags."
+     },
+     {
+      "id": "n3t2-r16",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "ゴミが増えると、どうなりますか。",
+      "passage": "最近、ゴミを減らそうとする人が増えています。私の町でも、買い物の時に自分の袋を持って行く人が多くなりました。店でもらう袋は便利ですが、使った後に捨ててしまうものがほとんどです。\nゴミが増えると、それを燃やすための費用も増えますし、環境にもよくありません。一人一人が少しずつ気をつければ、町全体では大きな変化になります。例えば、買い物袋を持って行く、水筒を使う、必要なものだけを買う、といったことです。\nもちろん、袋や容器が全く必要ないわけではありません。大切なのは、無理のない範囲で、できることから始めることです。小さなことでも、長く続けることが一番大切だと思います。",
+      "options": [
+       "燃やすための費用が増えて、環境にもよくない",
+       "町の店が増える",
+       "買い物が便利になる",
+       "費用が減って、環境がよくなる"
+      ],
+      "answer": 0,
+      "explanation": "More rubbish raises burning costs and is bad for the environment."
+     },
+     {
+      "id": "n3t2-r17",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "ゴミを減らす方法として、書かれていないものはどれですか。",
+      "passage": "最近、ゴミを減らそうとする人が増えています。私の町でも、買い物の時に自分の袋を持って行く人が多くなりました。店でもらう袋は便利ですが、使った後に捨ててしまうものがほとんどです。\nゴミが増えると、それを燃やすための費用も増えますし、環境にもよくありません。一人一人が少しずつ気をつければ、町全体では大きな変化になります。例えば、買い物袋を持って行く、水筒を使う、必要なものだけを買う、といったことです。\nもちろん、袋や容器が全く必要ないわけではありません。大切なのは、無理のない範囲で、できることから始めることです。小さなことでも、長く続けることが一番大切だと思います。",
+      "options": [
+       "買い物袋を持って行くこと",
+       "水筒を使うこと",
+       "必要なものだけを買うこと",
+       "店の袋を毎回新しいものに変えること"
+      ],
+      "answer": 3,
+      "explanation": "Changing to a new shop bag each time is not listed; the other three are given as examples."
+     },
+     {
+      "id": "n3t2-r18",
+      "section": "reading",
+      "type": "comprehension",
+      "prompt": "筆者の意見として、一番正しいものはどれですか。",
+      "passage": "最近、ゴミを減らそうとする人が増えています。私の町でも、買い物の時に自分の袋を持って行く人が多くなりました。店でもらう袋は便利ですが、使った後に捨ててしまうものがほとんどです。\nゴミが増えると、それを燃やすための費用も増えますし、環境にもよくありません。一人一人が少しずつ気をつければ、町全体では大きな変化になります。例えば、買い物袋を持って行く、水筒を使う、必要なものだけを買う、といったことです。\nもちろん、袋や容器が全く必要ないわけではありません。大切なのは、無理のない範囲で、できることから始めることです。小さなことでも、長く続けることが一番大切だと思います。",
+      "options": [
+       "袋や容器は全く使ってはいけない",
+       "無理のない範囲で、できることから始めて、長く続けることが大切だ",
+       "一人では何も変わらないので、やらなくていい",
+       "便利なものは全部捨てるべきだ"
+      ],
+      "answer": 1,
+      "explanation": "The conclusion: start with what you can do, within reasonable limits, and keep it up."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n3t2-l01",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "男の人は、まず何をしますか。",
+      "passage": null,
+      "options": [
+       "資料をコピーする",
+       "数字を確かめる",
+       "部屋を予約する",
+       "部長に電話する"
+      ],
+      "answer": 1,
+      "explanation": "The boss asks him to check the numbers first, before copying the materials.",
+      "transcript": "女：明日の会議の資料なんだけど、まず数字を確かめてくれる？\n男：はい。その後でコピーすればいいですか。\n女：そう。コピーは後でいいから、まず数字をお願いね。\n男：分かりました。",
+      "audio": "assets/audio/model-tests/n3/t2-l01.mp3"
+     },
+     {
+      "id": "n3t2-l02",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "男の人は、荷物をどうやって送ることにしましたか。",
+      "passage": null,
+      "options": [
+       "船便で送る",
+       "送らないことにする",
+       "友達に持って行ってもらう",
+       "航空便で送る"
+      ],
+      "answer": 3,
+      "explanation": "Because the birthday is next week, he chooses airmail even though it costs more.",
+      "transcript": "男：この荷物をカナダへ送りたいんですが、いくらかかりますか。\n店員：船便なら安いですが、2か月ぐらいかかります。航空便は高いですが、一週間で届きます。\n男：来週、友達の誕生日なんです。じゃあ、航空便でお願いします。\n店員：かしこまりました。",
+      "audio": "assets/audio/model-tests/n3/t2-l02.mp3"
+     },
+     {
+      "id": "n3t2-l03",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "男の人は、なぜスポーツクラブを辞めましたか。",
+      "passage": null,
+      "options": [
+       "クラブの料金が高くなったから",
+       "引っ越したから",
+       "仕事が忙しくなったから",
+       "スポーツが嫌いになったから"
+      ],
+      "answer": 2,
+      "explanation": "He quit because work became busy and he could no longer go.",
+      "transcript": "女：最近、スポーツクラブで会わないね。\n男：実は、先月辞めたんだ。仕事が忙しくなって、行く時間がなくて。\n女：そうなんだ。残念だね。\n男：また暇になったら、戻りたいと思っているよ。",
+      "audio": "assets/audio/model-tests/n3/t2-l03.mp3"
+     },
+     {
+      "id": "n3t2-l04",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "女の人の週末の予定は、どう変わりましたか。",
+      "passage": null,
+      "options": [
+       "旅行に行くことになった",
+       "祖母が来るので、家にいることになった",
+       "友達と映画を見ることになった",
+       "アルバイトをすることになった"
+      ],
+      "answer": 1,
+      "explanation": "Her grandmother is visiting, so she will stay home instead of travelling.",
+      "transcript": "男：週末、旅行に行くって言っていたよね。\n女：その予定は変わったの。祖母が家に来ることになって。\n男：じゃあ、旅行は行かないんだ。\n女：うん。祖母と家でゆっくり過ごすつもり。",
+      "audio": "assets/audio/model-tests/n3/t2-l04.mp3"
+     },
+     {
+      "id": "n3t2-l05",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "先生は、明日の集合について何と言いましたか。",
+      "passage": null,
+      "options": [
+       "午前9時に駅に集まる",
+       "午前8時に学校の門の前に集まる",
+       "午前8時に教室に集まる",
+       "午前9時に学校の門の前に集まる"
+      ],
+      "answer": 1,
+      "explanation": "The teacher announces: tomorrow, gather at 8 a.m. in front of the school gate.",
+      "transcript": "先生：明日の遠足について連絡します。集合は午前8時、場所は学校の門の前です。遅れないようにしてください。雨でも遠足はありますから、傘を忘れないでください。",
+      "audio": "assets/audio/model-tests/n3/t2-l05.mp3"
+     },
+     {
+      "id": "n3t2-l06",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "この放送で分かることは何ですか。",
+      "passage": null,
+      "options": [
+       "図書館が新しくなる",
+       "図書館は来週の月曜日、工事のため休みになる",
+       "図書館は毎日午後5時に閉まる",
+       "来週から本が借りられなくなる"
+      ],
+      "answer": 1,
+      "explanation": "The city library will be closed next Monday for construction work.",
+      "transcript": "アナウンス：市立図書館からのお知らせです。来週の月曜日は、建物の工事のため、一日お休みします。火曜日からは普通に開いています。ご迷惑をおかけしますが、よろしくお願いいたします。",
+      "audio": "assets/audio/model-tests/n3/t2-l06.mp3"
+     },
+     {
+      "id": "n3t2-l07",
+      "section": "listening",
+      "type": "immediate-response",
+      "prompt": "男の人の言葉に対して、女の人は何と言いますか。",
+      "passage": null,
+      "options": [
+       "分かりました。気をつけて来てください。",
+       "遅れてください。",
+       "電車が遅れます。",
+       "もう着きましたか。"
+      ],
+      "answer": 0,
+      "explanation": "A natural reply to someone delayed by a train: 'Understood. Please come safely.'",
+      "transcript": "男：すみません、電車が遅れているので、少し遅れます。",
+      "audio": "assets/audio/model-tests/n3/t2-l07.mp3"
+     },
+     {
+      "id": "n3t2-l08",
+      "section": "listening",
+      "type": "immediate-response",
+      "prompt": "女の人の言葉に対して、男の人は何と言いますか。",
+      "passage": null,
+      "options": [
+       "緊張しましたか。",
+       "練習は明日からです。",
+       "たくさん練習したから、大丈夫だと思います。",
+       "発表は来週ですね。"
+      ],
+      "answer": 2,
+      "explanation": "Reassuring a nervous colleague: 'We practised a lot, so I think it will be fine.'",
+      "transcript": "女：明日の発表、少し緊張しますね。",
+      "audio": "assets/audio/model-tests/n3/t2-l08.mp3"
+     },
+     {
+      "id": "n3t2-l09",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "女の人のホテルの予約は、どう変わりましたか。",
+      "passage": null,
+      "options": [
+       "2泊から3泊になった",
+       "3泊から2泊になった",
+       "部屋の数が増えた",
+       "日付が一週間後になった"
+      ],
+      "answer": 0,
+      "explanation": "She extends her stay from two nights to three.",
+      "transcript": "女：もしもし、予約を変更したいんですが、今週の金曜日から2泊の予約を、3泊にできますか。\n店員：はい、3泊ですね。日曜日まででよろしいですか。\n女：はい、お願いします。\n店員：かしこまりました。変更いたしました。",
+      "audio": "assets/audio/model-tests/n3/t2-l09.mp3"
+     },
+     {
+      "id": "n3t2-l10",
+      "section": "listening",
+      "type": "point-understanding",
+      "prompt": "男の人は、新しい教科書についてどう言っていますか。",
+      "passage": null,
+      "options": [
+       "説明が分かりやすいが、練習問題が少ない",
+       "説明が難しくて、練習問題が多い",
+       "値段が高くて、買えない",
+       "絵が多くて、説明がない"
+      ],
+      "answer": 0,
+      "explanation": "He says the explanations are easy to follow, but there are too few practice exercises.",
+      "transcript": "女：新しい教科書、どう？使いやすい？\n男：説明は分かりやすいんだけど、練習問題が少ないんだ。\n女：じゃあ、問題はほかの本で練習したほうがいいね。\n男：そうだね。そうするつもり。",
+      "audio": "assets/audio/model-tests/n3/t2-l10.mp3"
+     },
+     {
+      "id": "n3t2-l11",
+      "section": "listening",
+      "type": "summary",
+      "prompt": "大阪行きの電車は、どうなりますか。",
+      "passage": null,
+      "options": [
+       "5番線から出る",
+       "今日は運休する",
+       "2番線から出る",
+       "30分遅れて出る"
+      ],
+      "answer": 2,
+      "explanation": "The Osaka train will now depart from platform 2, not platform 5.",
+      "transcript": "アナウンス：お知らせいたします。大阪行きの電車は、5番線から2番線に変更になりました。お乗り間違えのないよう、ご注意ください。発車時刻は変わりません。",
+      "audio": "assets/audio/model-tests/n3/t2-l11.mp3"
+     },
+     {
+      "id": "n3t2-l12",
+      "section": "listening",
+      "type": "task-understanding",
+      "prompt": "女の人は、今晩何をすることにしましたか。",
+      "passage": null,
+      "options": [
+       "料理を作る",
+       "レストランの予約をする",
+       "友達に電話する",
+       "メニューを調べる"
+      ],
+      "answer": 1,
+      "explanation": "They decide the woman will book the restaurant tonight.",
+      "transcript": "男：今度の土曜日、みんなで食事に行こう。レストラン、予約したほうがいいかな。\n女：うん、土曜日は込むから、今晩私が予約しておくよ。\n男：ありがとう。人数は4人だよ。\n女：分かった。4人で予約するね。",
+      "audio": "assets/audio/model-tests/n3/t2-l12.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]

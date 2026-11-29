@@ -1033,5 +1033,1040 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n2-2",
+  "level": "N2",
+  "title": "Pengo Model Test N2-2",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n2t2-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "あと少しで合格だったのに、本当に惜しい結果だった。「惜しい」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "くやしい",
+       "おしい",
+       "もったいない",
+       "かなしい"
+      ],
+      "answer": 1,
+      "explanation": "惜しい is read おしい (oshii), meaning 'close/regrettable — just missing'."
+     },
+     {
+      "id": "n2t2-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "大雨が工事の進行を妨げた。「妨げた」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ぼうげた",
+       "さまたげた",
+       "さわげた",
+       "じゃまげた"
+      ],
+      "answer": 1,
+      "explanation": "妨げる is read さまたげる (samatageru), meaning 'to hinder/obstruct'."
+     },
+     {
+      "id": "n2t2-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "冬に備えて、食料を蓄えておく。「蓄えて」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ちくえて",
+       "たくわえて",
+       "ためて",
+       "そなえて"
+      ],
+      "answer": 1,
+      "explanation": "蓄える is read たくわえる (takuwaeru), meaning 'to store up / save up'. ためる is written 貯める/溜める, not 蓄える."
+     },
+     {
+      "id": "n2t2-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "地震で古い塀が崩れた。「崩れた」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ほうれた",
+       "くずれた",
+       "こわれた",
+       "たおれた"
+      ],
+      "answer": 1,
+      "explanation": "崩れる is read くずれる (kuzureru), meaning 'to crumble/collapse'. 倒れる is たおれる, written with different kanji."
+     },
+     {
+      "id": "n2t2-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "風船が大きく膨らんだ。「膨らんだ」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ぼうらんだ",
+       "ふくらんだ",
+       "はらんだ",
+       "ふくれた"
+      ],
+      "answer": 1,
+      "explanation": "膨らむ is read ふくらむ (fukuramu), meaning 'to swell/expand'."
+     },
+     {
+      "id": "n2t2-v06",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "彼の説明は分かりにくく、人によって（　かいしゃく　）が違った。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "解釈",
+       "海釈",
+       "改釈",
+       "解借"
+      ],
+      "answer": 0,
+      "explanation": "解釈 (kaishaku) means 'interpretation'; the other three are not real compounds with this reading/meaning."
+     },
+     {
+      "id": "n2t2-v07",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "事故の件数が年々（　ぞうだい　）している。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "像大",
+       "増大",
+       "造大",
+       "増代"
+      ],
+      "answer": 1,
+      "explanation": "増大 (zoudai) means 'increase/growth' in size or number; 像大, 造大 and 増代 are not standard compounds."
+     },
+     {
+      "id": "n2t2-v08",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "彼は（　しょうきょくてき　）で、自分から意見を言おうとしない。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "小極的",
+       "消局的",
+       "証極的",
+       "消極的"
+      ],
+      "answer": 3,
+      "explanation": "消極的 (shoukyokuteki) means 'passive/negative (attitude)'; the others are not real words."
+     },
+     {
+      "id": "n2t2-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この道は事故が多いので、運転手は（　　）に運転しなければならない。",
+      "passage": null,
+      "options": [
+       "慎重",
+       "大胆",
+       "乱暴",
+       "適当"
+      ],
+      "answer": 0,
+      "explanation": "慎重 (carefully/cautiously) fits: because the road has many accidents, drivers must drive cautiously. 大胆/乱暴/適当 contradict the warning."
+     },
+     {
+      "id": "n2t2-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "この商品は、店全体の売り上げの約4割を（　　）いる。",
+      "passage": null,
+      "options": [
+       "占めて",
+       "含めて",
+       "避けて",
+       "余って"
+      ],
+      "answer": 0,
+      "explanation": "占める means 'to account for (a proportion)': the product accounts for about 40% of total sales. 含める takes a different structure ('include something in'), 避ける ('avoid') makes no sense with a proportion, and 余る means 'remain'."
+     },
+     {
+      "id": "n2t2-v11",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "その会社は、多くの借金を（　　）いて、経営が苦しくなっている。",
+      "passage": null,
+      "options": [
+       "抱えて",
+       "抱いて",
+       "掲げて",
+       "担いで"
+      ],
+      "answer": 0,
+      "explanation": "抱える is the standard collocation for carrying a burden such as debt/problems (借金を抱える). 抱く is for feelings/ideals, 掲げる for slogans/signs, 担ぐ for physically shouldering objects."
+     },
+     {
+      "id": "n2t2-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "試験の残り時間はわずかしかない。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "たくさん",
+       "ほんの少しだけ",
+       "十分に",
+       "まったく"
+      ],
+      "answer": 1,
+      "explanation": "わずか means 'only a very small amount', i.e. ほんの少しだけ."
+     },
+     {
+      "id": "n2t2-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "強い風が吹いたら、洗濯物がたちまち飛ばされてしまった。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "やがて",
+       "次第に",
+       "すぐに",
+       "時々"
+      ],
+      "answer": 2,
+      "explanation": "たちまち means 'in an instant / immediately', i.e. すぐに. やがて and 次第に imply gradual passage of time."
+     },
+     {
+      "id": "n2t2-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "彼が約束を破るなんて、まさかあり得ない。意味が最も近い文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼が約束を破るかもしれない。",
+       "彼が約束を破るはずがない。",
+       "彼が約束を破るのは仕方がない。",
+       "彼が約束を破ることがよくある。"
+      ],
+      "answer": 1,
+      "explanation": "まさか〜あり得ない expresses strong disbelief: 'there is no way he would break his promise' = 破るはずがない."
+     },
+     {
+      "id": "n2t2-v15",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「覆う」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "空は厚い雲に覆われている。",
+       "彼は帽子を覆って出かけた。",
+       "彼女は歌を覆うのが上手だ。",
+       "私はコップの水を覆って飲んだ。"
+      ],
+      "answer": 0,
+      "explanation": "覆う means 'to cover': the sky is covered with thick clouds. Hats are かぶる, songs cannot be 'covered' in this sense, and one does not 覆う water to drink it."
+     },
+     {
+      "id": "n2t2-v16",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「潰れる」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼は試験に潰れて、合格した。",
+       "彼女はピアノを潰れるのが上手だ。",
+       "景気が悪くなり、小さな店が潰れてしまった。",
+       "電車が人を潰れて運んだ。"
+      ],
+      "answer": 2,
+      "explanation": "潰れる means 'to collapse / go bankrupt': the small shop went out of business. The other sentences misuse the verb grammatically or semantically."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2t2-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "人口の増加（　　）、交通渋滞も深刻になってきた。",
+      "passage": null,
+      "options": [
+       "に伴って",
+       "に伴えば",
+       "に伴っても",
+       "に伴うほど"
+      ],
+      "answer": 0,
+      "explanation": "〜に伴って means 'along with / accompanying': as the population increased, traffic congestion worsened too."
+     },
+     {
+      "id": "n2t2-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "赤ちゃんの笑顔を見ると、疲れていても笑わず（　　）。",
+      "passage": null,
+      "options": [
+       "にはいられない",
+       "ではいられないわけだ",
+       "にはいられる",
+       "にはいられないはずだ"
+      ],
+      "answer": 0,
+      "explanation": "V negative stem + ずにはいられない means 'cannot help doing': 笑わずにはいられない = cannot help smiling."
+     },
+     {
+      "id": "n2t2-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は心配する（　　）、何度も病院に電話をかけた。",
+      "passage": null,
+      "options": [
+       "あまりから",
+       "あまり",
+       "あまりの",
+       "あまりでは"
+      ],
+      "answer": 1,
+      "explanation": "Plain form + あまり means 'because of too much (worrying)': out of excessive worry, he phoned the hospital repeatedly. あまりの needs a following noun, and あまりから / あまりでは are not forms of this pattern."
+     },
+     {
+      "id": "n2t2-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "年齢（　　）、誰でもこの講座に参加できます。",
+      "passage": null,
+      "options": [
+       "にかかわらず",
+       "にかかわって",
+       "にかかわるほど",
+       "にかかわり"
+      ],
+      "answer": 0,
+      "explanation": "Noun + にかかわらず means 'regardless of': anyone can join regardless of age."
+     },
+     {
+      "id": "n2t2-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "詳しい事情は分かりませんが、その件については私からは申し上げ（　　）。",
+      "passage": null,
+      "options": [
+       "かねます",
+       "かねないです",
+       "がたいです",
+       "かねてください"
+      ],
+      "answer": 0,
+      "explanation": "V stem + かねる means 'cannot (bring oneself to) do': 申し上げかねます is the formal 'I am unable to say'. かねない means 'might (do something bad)', which reverses the meaning; がたい is for objective difficulty, and かねてください is not a form."
+     },
+     {
+      "id": "n2t2-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼女の気持ちは、本人にしか分からず、他人には理解し（　　）。",
+      "passage": null,
+      "options": [
+       "かねない",
+       "得る",
+       "がたい",
+       "っこない"
+      ],
+      "answer": 2,
+      "explanation": "V stem + がたい means 'hard/difficult to (formally)': 理解しがたい = hard to comprehend. 得る would mean 'can understand', contradicting 本人にしか分からず; かねない ('might') and っこない (casual, needs plain form) do not fit."
+     },
+     {
+      "id": "n2t2-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "パスポートを持ってこ（　　）、海外旅行には行けない。",
+      "passage": null,
+      "options": [
+       "ないことには",
+       "ないことでも",
+       "ないことから",
+       "ないことほど"
+      ],
+      "answer": 0,
+      "explanation": "Vない + ことには〜ない means 'unless you do X, you cannot do Y': without bringing your passport, you cannot travel abroad."
+     },
+     {
+      "id": "n2t2-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "面接の結果（　　）、採用の条件が変わることもあります。",
+      "passage": null,
+      "options": [
+       "次第に",
+       "次第",
+       "次第では",
+       "次第にも"
+      ],
+      "answer": 2,
+      "explanation": "Noun + 次第では means 'depending on': depending on the interview result, the hiring conditions may change. 次第 alone after a noun does not fit this frame."
+     },
+     {
+      "id": "n2t2-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "指示（　　）、正確に作業を進めてください。",
+      "passage": null,
+      "options": [
+       "にしたがって",
+       "にしたがえば",
+       "にしたがっても",
+       "にしたがうほど"
+      ],
+      "answer": 0,
+      "explanation": "〜にしたがって means 'in accordance with (the instructions)': please proceed exactly as instructed."
+     },
+     {
+      "id": "n2t2-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "地元で大きな祭りが開かれたの（　　）、彼は伝統芸能の保存活動を始めた。",
+      "passage": null,
+      "options": [
+       "を契機に",
+       "を契機で",
+       "を契機は",
+       "を契機も"
+      ],
+      "answer": 0,
+      "explanation": "〜を契機に means 'taking X as the opportunity/turning point': the festival prompted him to start preservation activities."
+     },
+     {
+      "id": "n2t2-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼は雨の中、傘もささずに駅まで走って行った」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "彼は、雨の中を、傘もささずに駅まで走って行った。",
+       "彼は、傘も雨の中を、ささずに駅まで走って行った。",
+       "彼は、駅まで雨の中を傘も、ささずに走って行った。",
+       "彼は、走って雨の中を、傘もささずに駅まで行った。"
+      ],
+      "answer": 0,
+      "explanation": "The constituents must stay intact: 雨の中を (path) → 傘もささずに (manner, without an umbrella) → 駅まで (destination) → 走って行った. The other options split 傘もささずに or misplace the main verb."
+     },
+     {
+      "id": "n2t2-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「この計画は、専門家の意見を聞いた上で、もう一度検討することになった」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "この計画は、もう一度専門家の意見を、聞いた上で検討することになった。",
+       "この計画は、専門家の意見を聞いた上で、もう一度検討することになった。",
+       "この計画は、検討することになった、専門家の意見を聞いた上で、もう一度。",
+       "この計画は、聞いた上で専門家の意見を、もう一度検討することになった。"
+      ],
+      "answer": 1,
+      "explanation": "The prerequisite clause 専門家の意見を聞いた上で must stay intact before もう一度検討することになった."
+     },
+     {
+      "id": "n2t2-g13",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼女は将来の夢を叶えるために、毎日欠かさず練習を続けている」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "彼女は、練習を将来の夢を叶えるために、毎日欠かさず続けている。",
+       "彼女は、毎日欠かさず将来の夢を、叶えるために練習を続けている。",
+       "彼女は、将来の夢を叶えるために、毎日欠かさず練習を続けている。",
+       "彼女は、続けている、将来の夢を叶えるために毎日欠かさず練習を。"
+      ],
+      "answer": 2,
+      "explanation": "Purpose clause 将来の夢を叶えるために → frequency 毎日欠かさず → object+verb 練習を続けている is the natural order."
+     },
+     {
+      "id": "n2t2-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　１　）に入る最もよいものはどれですか。",
+      "passage": "市民図書館からのお知らせ\nいつも市民図書館をご利用いただき、ありがとうございます。\n当館では、来月から、インターネット（　１　）本の予約ができるサービスを開始いたします。これにより、ご自宅からでも、24時間（　２　）予約の申し込みが可能になります。\nなお、サービス開始直後は申し込みが集中し、予約の確定までに時間がかかる（　３　）。お急ぎの方は、これまで通りカウンターでの申し込みもご利用いただけます。\n今後とも、皆様に親しまれる図書館を目指してまいりますので、よろしくお願いいたします。",
+      "options": [
+       "を通じて",
+       "を通しては",
+       "を通じる",
+       "が通じて"
+      ],
+      "answer": 0,
+      "explanation": "〜を通じて means 'through/via': reservations via the internet. を通じて is the adverbial form fitting before 本の予約ができる; the other options have the wrong particle or form."
+     },
+     {
+      "id": "n2t2-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　２　）に入る最もよいものはどれですか。",
+      "passage": "市民図書館からのお知らせ\nいつも市民図書館をご利用いただき、ありがとうございます。\n当館では、来月から、インターネット（　１　）本の予約ができるサービスを開始いたします。これにより、ご自宅からでも、24時間（　２　）予約の申し込みが可能になります。\nなお、サービス開始直後は申し込みが集中し、予約の確定までに時間がかかる（　３　）。お急ぎの方は、これまで通りカウンターでの申し込みもご利用いただけます。\n今後とも、皆様に親しまれる図書館を目指してまいりますので、よろしくお願いいたします。",
+      "options": [
+       "にわたって",
+       "にわたりたい",
+       "にわたるほど",
+       "にわたれば"
+      ],
+      "answer": 0,
+      "explanation": "〜にわたって means 'over/spanning': applications are possible over the whole 24 hours."
+     },
+     {
+      "id": "n2t2-g16",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "（　３　）に入る最もよいものはどれですか。",
+      "passage": "市民図書館からのお知らせ\nいつも市民図書館をご利用いただき、ありがとうございます。\n当館では、来月から、インターネット（　１　）本の予約ができるサービスを開始いたします。これにより、ご自宅からでも、24時間（　２　）予約の申し込みが可能になります。\nなお、サービス開始直後は申し込みが集中し、予約の確定までに時間がかかる（　３　）。お急ぎの方は、これまで通りカウンターでの申し込みもご利用いただけます。\n今後とも、皆様に親しまれる図書館を目指してまいりますので、よろしくお願いいたします。",
+      "options": [
+       "わけです",
+       "恐れがあります",
+       "つもりです",
+       "はずでした"
+      ],
+      "answer": 1,
+      "explanation": "〜恐れがある means 'there is a risk that': confirmation may take time — a standard warning in formal notices."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 45,
+    "questions": [
+     {
+      "id": "n2t2-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "最近の公共図書館に新しく期待されている役割は何か。",
+      "passage": "最近、公共図書館の役割が大きく変わりつつある。かつて図書館といえば、本を借りたり、静かに勉強したりする場所だった。しかし今では、地域の人々が集まり、交流する場所としての役割も期待されている。\n私の住む市では、図書館の中に小さなカフェができ、子育て中の親が子どもを遊ばせながら本を選べるコーナーも設けられた。週末には、地域のお年寄りが子どもたちに昔話を読み聞かせる会も開かれている。利用者からは「本を借りるためだけでなく、人と会うために来るようになった」という声も聞かれる。\n一方で、図書館本来の静けさを求める人からは、にぎやかになりすぎることへの心配も出ている。図書館は、誰にとっても使いやすい場所でなければならない。にぎわいの場と静けさの場を、時間や場所でうまく分ける工夫が必要だろう。\n本を読む場所から、人と人をつなぐ場所へ。図書館の変化は、地域社会の変化そのものを表しているのかもしれない。",
+      "options": [
+       "本を安く売ること",
+       "地域の人々が集まり、交流する場所となること",
+       "試験のための教室を貸すこと",
+       "本を長期間保管すること"
+      ],
+      "answer": 1,
+      "explanation": "Libraries are now also expected to be places where local people gather and interact."
+     },
+     {
+      "id": "n2t2-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この市の図書館について正しいものはどれか。",
+      "passage": "最近、公共図書館の役割が大きく変わりつつある。かつて図書館といえば、本を借りたり、静かに勉強したりする場所だった。しかし今では、地域の人々が集まり、交流する場所としての役割も期待されている。\n私の住む市では、図書館の中に小さなカフェができ、子育て中の親が子どもを遊ばせながら本を選べるコーナーも設けられた。週末には、地域のお年寄りが子どもたちに昔話を読み聞かせる会も開かれている。利用者からは「本を借りるためだけでなく、人と会うために来るようになった」という声も聞かれる。\n一方で、図書館本来の静けさを求める人からは、にぎやかになりすぎることへの心配も出ている。図書館は、誰にとっても使いやすい場所でなければならない。にぎわいの場と静けさの場を、時間や場所でうまく分ける工夫が必要だろう。\n本を読む場所から、人と人をつなぐ場所へ。図書館の変化は、地域社会の変化そのものを表しているのかもしれない。",
+      "options": [
+       "子ども向けの本はなくなった",
+       "週末は閉館している",
+       "お年寄りが子どもに昔話を読み聞かせる会がある",
+       "カフェでは本を読んではいけない"
+      ],
+      "answer": 2,
+      "explanation": "On weekends, local elderly people hold storytelling sessions reading old tales to children."
+     },
+     {
+      "id": "n2t2-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "図書館の変化について、心配する声があるのはなぜか。",
+      "passage": "最近、公共図書館の役割が大きく変わりつつある。かつて図書館といえば、本を借りたり、静かに勉強したりする場所だった。しかし今では、地域の人々が集まり、交流する場所としての役割も期待されている。\n私の住む市では、図書館の中に小さなカフェができ、子育て中の親が子どもを遊ばせながら本を選べるコーナーも設けられた。週末には、地域のお年寄りが子どもたちに昔話を読み聞かせる会も開かれている。利用者からは「本を借りるためだけでなく、人と会うために来るようになった」という声も聞かれる。\n一方で、図書館本来の静けさを求める人からは、にぎやかになりすぎることへの心配も出ている。図書館は、誰にとっても使いやすい場所でなければならない。にぎわいの場と静けさの場を、時間や場所でうまく分ける工夫が必要だろう。\n本を読む場所から、人と人をつなぐ場所へ。図書館の変化は、地域社会の変化そのものを表しているのかもしれない。",
+      "options": [
+       "利用者が減っているから",
+       "本の数が減っているから",
+       "にぎやかになりすぎて、静けさを求める人に配慮が必要だから",
+       "カフェの料金が高いから"
+      ],
+      "answer": 2,
+      "explanation": "People who want the library's original quiet worry it is becoming too lively; quiet and lively spaces need to be separated by time/place."
+     },
+     {
+      "id": "n2t2-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "最近、公共図書館の役割が大きく変わりつつある。かつて図書館といえば、本を借りたり、静かに勉強したりする場所だった。しかし今では、地域の人々が集まり、交流する場所としての役割も期待されている。\n私の住む市では、図書館の中に小さなカフェができ、子育て中の親が子どもを遊ばせながら本を選べるコーナーも設けられた。週末には、地域のお年寄りが子どもたちに昔話を読み聞かせる会も開かれている。利用者からは「本を借りるためだけでなく、人と会うために来るようになった」という声も聞かれる。\n一方で、図書館本来の静けさを求める人からは、にぎやかになりすぎることへの心配も出ている。図書館は、誰にとっても使いやすい場所でなければならない。にぎわいの場と静けさの場を、時間や場所でうまく分ける工夫が必要だろう。\n本を読む場所から、人と人をつなぐ場所へ。図書館の変化は、地域社会の変化そのものを表しているのかもしれない。",
+      "options": [
+       "図書館は静かでなければならない",
+       "図書館は本を読む場所から、人と人をつなぐ場所へ変わりつつあり、それは地域社会の変化を表している",
+       "カフェのある図書館を増やすべきだ",
+       "本を借りる人は減るべきだ"
+      ],
+      "answer": 1,
+      "explanation": "Author's intent: libraries are changing from places to read into places connecting people, reflecting changes in local society."
+     },
+     {
+      "id": "n2t2-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "市民プールの最終入場は何時か。",
+      "passage": "市民プール利用のご案内\n市民プールは、7月1日から8月31日まで開館します。開館時間は午前9時から午後6時までで、最終入場は午後5時30分です。\n利用料金は、大人400円、中学生以下200円です。未就学のお子様は無料ですが、必ず保護者と一緒に入場してください。また、小学3年生以下のお子様は、保護者の付き添いが必要です。\nプールに入る前には、必ずシャワーを浴びてください。日焼け止めや化粧は、プールの水を汚す原因となるため、入水前に落としてください。なお、ガラス製の水中メガネや、金属のついた浮き輪は、安全のため持ち込むことができません。\n雷が鳴った場合は、係員の指示に従い、速やかにプールから上がってください。天候により、予告なく休館する場合がありますので、ホームページで最新情報をご確認ください。",
+      "options": [
+       "午後6時",
+       "午後5時",
+       "午後5時30分",
+       "午前9時"
+      ],
+      "answer": 2,
+      "explanation": "The pool is open 9:00–18:00, with last entry at 17:30."
+     },
+     {
+      "id": "n2t2-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "小学2年生の子どもがプールを利用する場合、正しいものはどれか。",
+      "passage": "市民プール利用のご案内\n市民プールは、7月1日から8月31日まで開館します。開館時間は午前9時から午後6時までで、最終入場は午後5時30分です。\n利用料金は、大人400円、中学生以下200円です。未就学のお子様は無料ですが、必ず保護者と一緒に入場してください。また、小学3年生以下のお子様は、保護者の付き添いが必要です。\nプールに入る前には、必ずシャワーを浴びてください。日焼け止めや化粧は、プールの水を汚す原因となるため、入水前に落としてください。なお、ガラス製の水中メガネや、金属のついた浮き輪は、安全のため持ち込むことができません。\n雷が鳴った場合は、係員の指示に従い、速やかにプールから上がってください。天候により、予告なく休館する場合がありますので、ホームページで最新情報をご確認ください。",
+      "options": [
+       "一人で入場できる",
+       "料金は400円である",
+       "保護者と一緒でなければならず、付き添いが必要である",
+       "水中メガネを持ち込める"
+      ],
+      "answer": 2,
+      "explanation": "Children in grade 3 or below must be accompanied by a guardian; under-school-age children are free but the grade-2 child pays the child fee and needs accompaniment."
+     },
+     {
+      "id": "n2t2-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "プールに入る前にしなければならないことは何か。",
+      "passage": "市民プール利用のご案内\n市民プールは、7月1日から8月31日まで開館します。開館時間は午前9時から午後6時までで、最終入場は午後5時30分です。\n利用料金は、大人400円、中学生以下200円です。未就学のお子様は無料ですが、必ず保護者と一緒に入場してください。また、小学3年生以下のお子様は、保護者の付き添いが必要です。\nプールに入る前には、必ずシャワーを浴びてください。日焼け止めや化粧は、プールの水を汚す原因となるため、入水前に落としてください。なお、ガラス製の水中メガネや、金属のついた浮き輪は、安全のため持ち込むことができません。\n雷が鳴った場合は、係員の指示に従い、速やかにプールから上がってください。天候により、予告なく休館する場合がありますので、ホームページで最新情報をご確認ください。",
+      "options": [
+       "係員に名前を伝えること",
+       "シャワーを浴び、日焼け止めや化粧を落とすこと",
+       "浮き輪を借りること",
+       "ホームページで予約すること"
+      ],
+      "answer": 1,
+      "explanation": "Before entering, users must shower and remove sunscreen/makeup, which dirty the water."
+     },
+     {
+      "id": "n2t2-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "プールに持ち込むことができないものはどれか。",
+      "passage": "市民プール利用のご案内\n市民プールは、7月1日から8月31日まで開館します。開館時間は午前9時から午後6時までで、最終入場は午後5時30分です。\n利用料金は、大人400円、中学生以下200円です。未就学のお子様は無料ですが、必ず保護者と一緒に入場してください。また、小学3年生以下のお子様は、保護者の付き添いが必要です。\nプールに入る前には、必ずシャワーを浴びてください。日焼け止めや化粧は、プールの水を汚す原因となるため、入水前に落としてください。なお、ガラス製の水中メガネや、金属のついた浮き輪は、安全のため持ち込むことができません。\n雷が鳴った場合は、係員の指示に従い、速やかにプールから上がってください。天候により、予告なく休館する場合がありますので、ホームページで最新情報をご確認ください。",
+      "options": [
+       "タオル",
+       "水着",
+       "日焼け止めのボトル",
+       "ガラス製の水中メガネや金属のついた浮き輪"
+      ],
+      "answer": 3,
+      "explanation": "For safety, glass goggles and floats with metal parts may not be brought in."
+     },
+     {
+      "id": "n2t2-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "若い職人が手仕事を選ぶ理由として、本文で述べられているものはどれか。",
+      "passage": "最近、伝統工芸の世界に若い職人が増えているという。機械で大量に作られる安い製品があふれる時代に、あえて手間のかかる手仕事を選ぶ若者がいるのは、少し意外に感じられるかもしれない。\n若い職人の一人は、「大量生産の製品は便利だが、作った人の顔が見えない。自分の作ったものを、誰が、どんなふうに使ってくれるのかが分かるのがうれしい」と語る。インターネットを通じて、自分の作品を全国の人に直接届けられるようになったことも、若い職人を支えている。\nもちろん、課題も多い。技術を身につけるには長い時間がかかり、その間の収入は決して多くない。伝統を守ることと、新しい感覚を取り入れることのバランスも難しい。\nそれでも、手仕事の価値が見直されているのは確かだ。使い捨ての時代だからこそ、長く大切に使えるものへの憧れが強まっているのではないだろうか。",
+      "options": [
+       "収入が安定しているから",
+       "自分の作ったものを誰がどう使うかが分かるのがうれしいから",
+       "機械を使うのが嫌いだから",
+       "親に勧められたから"
+      ],
+      "answer": 1,
+      "explanation": "A young artisan says the joy is knowing who uses what he made and how — unlike mass-produced goods where the maker's face is invisible."
+     },
+     {
+      "id": "n2t2-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "若い職人を支えているものとして、本文で述べられているものはどれか。",
+      "passage": "最近、伝統工芸の世界に若い職人が増えているという。機械で大量に作られる安い製品があふれる時代に、あえて手間のかかる手仕事を選ぶ若者がいるのは、少し意外に感じられるかもしれない。\n若い職人の一人は、「大量生産の製品は便利だが、作った人の顔が見えない。自分の作ったものを、誰が、どんなふうに使ってくれるのかが分かるのがうれしい」と語る。インターネットを通じて、自分の作品を全国の人に直接届けられるようになったことも、若い職人を支えている。\nもちろん、課題も多い。技術を身につけるには長い時間がかかり、その間の収入は決して多くない。伝統を守ることと、新しい感覚を取り入れることのバランスも難しい。\nそれでも、手仕事の価値が見直されているのは確かだ。使い捨ての時代だからこそ、長く大切に使えるものへの憧れが強まっているのではないだろうか。",
+      "options": [
+       "国の大きな補助金",
+       "安い材料の輸入",
+       "インターネットを通じて作品を全国の人に直接届けられること",
+       "大量生産の技術"
+      ],
+      "answer": 2,
+      "explanation": "The internet lets young artisans deliver their work directly to people nationwide."
+     },
+     {
+      "id": "n2t2-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "伝統工芸の課題として、本文で述べられていないものはどれか。",
+      "passage": "最近、伝統工芸の世界に若い職人が増えているという。機械で大量に作られる安い製品があふれる時代に、あえて手間のかかる手仕事を選ぶ若者がいるのは、少し意外に感じられるかもしれない。\n若い職人の一人は、「大量生産の製品は便利だが、作った人の顔が見えない。自分の作ったものを、誰が、どんなふうに使ってくれるのかが分かるのがうれしい」と語る。インターネットを通じて、自分の作品を全国の人に直接届けられるようになったことも、若い職人を支えている。\nもちろん、課題も多い。技術を身につけるには長い時間がかかり、その間の収入は決して多くない。伝統を守ることと、新しい感覚を取り入れることのバランスも難しい。\nそれでも、手仕事の価値が見直されているのは確かだ。使い捨ての時代だからこそ、長く大切に使えるものへの憧れが強まっているのではないだろうか。",
+      "options": [
+       "技術を身につけるのに長い時間がかかること",
+       "修行中の収入が多くないこと",
+       "伝統と新しい感覚のバランスが難しいこと",
+       "作品を買う人がまったくいないこと"
+      ],
+      "answer": 3,
+      "explanation": "No buyers at all is not stated; the text says the value of handwork is being reappraised. The other three are stated challenges."
+     },
+     {
+      "id": "n2t2-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者の考えとして最も適切なものはどれか。",
+      "passage": "最近、伝統工芸の世界に若い職人が増えているという。機械で大量に作られる安い製品があふれる時代に、あえて手間のかかる手仕事を選ぶ若者がいるのは、少し意外に感じられるかもしれない。\n若い職人の一人は、「大量生産の製品は便利だが、作った人の顔が見えない。自分の作ったものを、誰が、どんなふうに使ってくれるのかが分かるのがうれしい」と語る。インターネットを通じて、自分の作品を全国の人に直接届けられるようになったことも、若い職人を支えている。\nもちろん、課題も多い。技術を身につけるには長い時間がかかり、その間の収入は決して多くない。伝統を守ることと、新しい感覚を取り入れることのバランスも難しい。\nそれでも、手仕事の価値が見直されているのは確かだ。使い捨ての時代だからこそ、長く大切に使えるものへの憧れが強まっているのではないだろうか。",
+      "options": [
+       "使い捨ての時代だからこそ、長く大切に使えるものへの憧れが強まっている",
+       "伝統工芸は機械生産に完全に負けた",
+       "若者は手仕事を選ぶべきではない",
+       "伝統は変えてはいけない"
+      ],
+      "answer": 0,
+      "explanation": "The author concludes that precisely in a throwaway age, longing for things that can be used carefully for a long time is growing."
+     },
+     {
+      "id": "n2t2-r13",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "一人暮らしの大学生が、荷物が少なく、できるだけ安く引っ越したい。最も合うプランはどれか。",
+      "passage": "引っ越しサービス料金のご案内\nひまわり引っ越しセンターでは、3月・4月の引っ越しシーズンに向けて、次のプランをご用意しています。料金はすべて税込みです。\n単身プラン：荷物が少ない一人暮らしの方に。料金18,000円から。作業員1名、トラック1台（軽）。段ボール10箱まで無料。\n家族プラン：3人以上のご家族に。料金65,000円から。作業員3名、トラック1台（2トン）。段ボール30箱まで無料。エアコンの取り外し・取り付けは別料金（1台12,000円）。\nおまかせプラン：荷造りから荷解きまで全て任せたい方に。料金95,000円から。作業員4名。段ボールは必要数すべて無料。前日の荷造りサービス付き。\n学生割引：学生証の提示で、単身プランのみ10％引き（他の割引との併用はできません）。\n申し込みは、引っ越し希望日の2週間前までにお願いします。3月・4月の土曜日は大変混み合いますので、お早めにお申し込みください。キャンセルは3日前まで無料、それ以降は料金の20％をいただきます。",
+      "options": [
+       "家族プラン",
+       "おまかせプラン",
+       "単身プラン（学生割引で10％引き）",
+       "エアコン付き家族プラン"
+      ],
+      "answer": 2,
+      "explanation": "The single-person plan suits small loads, and the student discount (10% off, single plan only) makes it cheapest."
+     },
+     {
+      "id": "n2t2-r14",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "家族プランについて正しいものはどれか。",
+      "passage": "引っ越しサービス料金のご案内\nひまわり引っ越しセンターでは、3月・4月の引っ越しシーズンに向けて、次のプランをご用意しています。料金はすべて税込みです。\n単身プラン：荷物が少ない一人暮らしの方に。料金18,000円から。作業員1名、トラック1台（軽）。段ボール10箱まで無料。\n家族プラン：3人以上のご家族に。料金65,000円から。作業員3名、トラック1台（2トン）。段ボール30箱まで無料。エアコンの取り外し・取り付けは別料金（1台12,000円）。\nおまかせプラン：荷造りから荷解きまで全て任せたい方に。料金95,000円から。作業員4名。段ボールは必要数すべて無料。前日の荷造りサービス付き。\n学生割引：学生証の提示で、単身プランのみ10％引き（他の割引との併用はできません）。\n申し込みは、引っ越し希望日の2週間前までにお願いします。3月・4月の土曜日は大変混み合いますので、お早めにお申し込みください。キャンセルは3日前まで無料、それ以降は料金の20％をいただきます。",
+      "options": [
+       "作業員は1名である",
+       "段ボールは10箱まで無料である",
+       "料金は65,000円からで、段ボール30箱まで無料である",
+       "エアコンの取り外しは無料である"
+      ],
+      "answer": 2,
+      "explanation": "Family plan: from ¥65,000, 3 staff, 30 boxes free; air-conditioner removal/installation costs ¥12,000 per unit extra."
+     },
+     {
+      "id": "n2t2-r15",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "おまかせプランについて正しいものはどれか。",
+      "passage": "引っ越しサービス料金のご案内\nひまわり引っ越しセンターでは、3月・4月の引っ越しシーズンに向けて、次のプランをご用意しています。料金はすべて税込みです。\n単身プラン：荷物が少ない一人暮らしの方に。料金18,000円から。作業員1名、トラック1台（軽）。段ボール10箱まで無料。\n家族プラン：3人以上のご家族に。料金65,000円から。作業員3名、トラック1台（2トン）。段ボール30箱まで無料。エアコンの取り外し・取り付けは別料金（1台12,000円）。\nおまかせプラン：荷造りから荷解きまで全て任せたい方に。料金95,000円から。作業員4名。段ボールは必要数すべて無料。前日の荷造りサービス付き。\n学生割引：学生証の提示で、単身プランのみ10％引き（他の割引との併用はできません）。\n申し込みは、引っ越し希望日の2週間前までにお願いします。3月・4月の土曜日は大変混み合いますので、お早めにお申し込みください。キャンセルは3日前まで無料、それ以降は料金の20％をいただきます。",
+      "options": [
+       "荷造りは自分でしなければならない",
+       "段ボールは10箱までしか使えない",
+       "荷造りから荷解きまで任せられ、前日の荷造りサービスが付いている",
+       "学生割引が使える"
+      ],
+      "answer": 2,
+      "explanation": "The full-service plan covers packing to unpacking, all boxes free, with a packing service the day before. Student discount is single-plan only."
+     },
+     {
+      "id": "n2t2-r16",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "キャンセルについて正しいものはどれか。",
+      "passage": "引っ越しサービス料金のご案内\nひまわり引っ越しセンターでは、3月・4月の引っ越しシーズンに向けて、次のプランをご用意しています。料金はすべて税込みです。\n単身プラン：荷物が少ない一人暮らしの方に。料金18,000円から。作業員1名、トラック1台（軽）。段ボール10箱まで無料。\n家族プラン：3人以上のご家族に。料金65,000円から。作業員3名、トラック1台（2トン）。段ボール30箱まで無料。エアコンの取り外し・取り付けは別料金（1台12,000円）。\nおまかせプラン：荷造りから荷解きまで全て任せたい方に。料金95,000円から。作業員4名。段ボールは必要数すべて無料。前日の荷造りサービス付き。\n学生割引：学生証の提示で、単身プランのみ10％引き（他の割引との併用はできません）。\n申し込みは、引っ越し希望日の2週間前までにお願いします。3月・4月の土曜日は大変混み合いますので、お早めにお申し込みください。キャンセルは3日前まで無料、それ以降は料金の20％をいただきます。",
+      "options": [
+       "いつでも無料でキャンセルできる",
+       "3日前までは無料だが、それ以降は料金の20％がかかる",
+       "キャンセルは一切できない",
+       "前日まで無料である"
+      ],
+      "answer": 1,
+      "explanation": "Cancellation is free until 3 days before; after that, 20% of the fee is charged."
+     },
+     {
+      "id": "n2t2-r17",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "申し込みについて正しいものはどれか。",
+      "passage": "引っ越しサービス料金のご案内\nひまわり引っ越しセンターでは、3月・4月の引っ越しシーズンに向けて、次のプランをご用意しています。料金はすべて税込みです。\n単身プラン：荷物が少ない一人暮らしの方に。料金18,000円から。作業員1名、トラック1台（軽）。段ボール10箱まで無料。\n家族プラン：3人以上のご家族に。料金65,000円から。作業員3名、トラック1台（2トン）。段ボール30箱まで無料。エアコンの取り外し・取り付けは別料金（1台12,000円）。\nおまかせプラン：荷造りから荷解きまで全て任せたい方に。料金95,000円から。作業員4名。段ボールは必要数すべて無料。前日の荷造りサービス付き。\n学生割引：学生証の提示で、単身プランのみ10％引き（他の割引との併用はできません）。\n申し込みは、引っ越し希望日の2週間前までにお願いします。3月・4月の土曜日は大変混み合いますので、お早めにお申し込みください。キャンセルは3日前まで無料、それ以降は料金の20％をいただきます。",
+      "options": [
+       "引っ越しの前日まで申し込める",
+       "3月・4月の土曜日は空いている",
+       "学生割引は他の割引と併用できる",
+       "引っ越し希望日の2週間前までに申し込む必要がある"
+      ],
+      "answer": 3,
+      "explanation": "Applications must be made by two weeks before the desired moving date."
+     },
+     {
+      "id": "n2t2-r18",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "文章Aの筆者の主張は何か。",
+      "passage": "【文章A】\nペットボトルの使用を減らすため、学校に給水機を置き、生徒にマイボトルを持ってくるよう勧めるべきだ。ペットボトルは便利だが、ゴミが増え、環境への負担が大きい。給水機があれば、生徒はお金をかけずに水を飲めるし、ゴミも減る。最初は不便に感じる生徒もいるだろうが、習慣になれば、環境を守る意識も自然に育つはずだ。\n【文章B】\nマイボトルの利用を勧めること自体には賛成だが、学校が一方的に決めるやり方には疑問がある。マイボトルを忘れた生徒や、経済的な理由で買えない生徒への配慮も必要だ。また、給水機の衛生管理を誰がするのかという問題もある。生徒自身が話し合ってルールを決めるなど、生徒の意見を取り入れた進め方が大切ではないだろうか。",
+      "options": [
+       "学校に給水機を置き、マイボトルを勧めることで、ゴミと環境への負担を減らすべきだ",
+       "ペットボトルを禁止すべきだ",
+       "生徒に水を買わせるべきだ",
+       "給水機は衛生的に問題がある"
+      ],
+      "answer": 0,
+      "explanation": "Author A argues for water dispensers and my-bottles to cut waste and environmental burden."
+     },
+     {
+      "id": "n2t2-r19",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "文章Bの筆者が疑問を持っているのは、どのような点か。",
+      "passage": "【文章A】\nペットボトルの使用を減らすため、学校に給水機を置き、生徒にマイボトルを持ってくるよう勧めるべきだ。ペットボトルは便利だが、ゴミが増え、環境への負担が大きい。給水機があれば、生徒はお金をかけずに水を飲めるし、ゴミも減る。最初は不便に感じる生徒もいるだろうが、習慣になれば、環境を守る意識も自然に育つはずだ。\n【文章B】\nマイボトルの利用を勧めること自体には賛成だが、学校が一方的に決めるやり方には疑問がある。マイボトルを忘れた生徒や、経済的な理由で買えない生徒への配慮も必要だ。また、給水機の衛生管理を誰がするのかという問題もある。生徒自身が話し合ってルールを決めるなど、生徒の意見を取り入れた進め方が大切ではないだろうか。",
+      "options": [
+       "マイボトルを使うこと自体",
+       "学校が一方的に決める進め方や、配慮・衛生管理の問題",
+       "環境を守ることの大切さ",
+       "給水機を置く費用"
+      ],
+      "answer": 1,
+      "explanation": "Author B supports my-bottles but questions a top-down approach, noting consideration for students who forget/cannot afford bottles and hygiene management of dispensers."
+     },
+     {
+      "id": "n2t2-r20",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "文章Aと文章Bに共通している考えはどれか。",
+      "passage": "【文章A】\nペットボトルの使用を減らすため、学校に給水機を置き、生徒にマイボトルを持ってくるよう勧めるべきだ。ペットボトルは便利だが、ゴミが増え、環境への負担が大きい。給水機があれば、生徒はお金をかけずに水を飲めるし、ゴミも減る。最初は不便に感じる生徒もいるだろうが、習慣になれば、環境を守る意識も自然に育つはずだ。\n【文章B】\nマイボトルの利用を勧めること自体には賛成だが、学校が一方的に決めるやり方には疑問がある。マイボトルを忘れた生徒や、経済的な理由で買えない生徒への配慮も必要だ。また、給水機の衛生管理を誰がするのかという問題もある。生徒自身が話し合ってルールを決めるなど、生徒の意見を取り入れた進め方が大切ではないだろうか。",
+      "options": [
+       "ペットボトルを今すぐ禁止すべきだ",
+       "給水機は必要ない",
+       "マイボトルの利用を勧めること自体は良いことだ",
+       "生徒の意見は聞く必要がない"
+      ],
+      "answer": 2,
+      "explanation": "B explicitly says he agrees with promoting my-bottle use itself; A also promotes it. Both share this point."
+     },
+     {
+      "id": "n2t2-r21",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "文章Bの筆者が大切だと言っている進め方はどれか。",
+      "passage": "【文章A】\nペットボトルの使用を減らすため、学校に給水機を置き、生徒にマイボトルを持ってくるよう勧めるべきだ。ペットボトルは便利だが、ゴミが増え、環境への負担が大きい。給水機があれば、生徒はお金をかけずに水を飲めるし、ゴミも減る。最初は不便に感じる生徒もいるだろうが、習慣になれば、環境を守る意識も自然に育つはずだ。\n【文章B】\nマイボトルの利用を勧めること自体には賛成だが、学校が一方的に決めるやり方には疑問がある。マイボトルを忘れた生徒や、経済的な理由で買えない生徒への配慮も必要だ。また、給水機の衛生管理を誰がするのかという問題もある。生徒自身が話し合ってルールを決めるなど、生徒の意見を取り入れた進め方が大切ではないだろうか。",
+      "options": [
+       "学校がすぐに決めて実行すること",
+       "生徒自身が話し合ってルールを決めるなど、生徒の意見を取り入れること",
+       "保護者だけで決めること",
+       "何も決めずに様子を見ること"
+      ],
+      "answer": 1,
+      "explanation": "B says an approach incorporating students' opinions, such as students discussing and deciding rules themselves, is important."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2t2-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は、歯医者の予約を何曜日の何時に変更しましたか。",
+      "passage": null,
+      "options": [
+       "水曜日の午前10時",
+       "水曜日の午後3時",
+       "金曜日の午前10時",
+       "金曜日の午後3時"
+      ],
+      "answer": 3,
+      "explanation": "Wednesday afternoon was fully booked; she changed the appointment to Friday at 3 p.m.",
+      "transcript": "女：すみません、歯科クリニックですか。来週水曜日の午前10時に予約している山田ですが、仕事が入ってしまって、変更をお願いしたいのですが。\n店員：かしこまりました。水曜日の午後でしたら、3時が空いておりますが、いかがですか。\n女：水曜日の午後は会議があるんです。金曜日は空いていますか。\n店員：金曜日でしたら、午前10時と午後3時が空いております。\n女：では、金曜日の午後3時にお願いします。\n店員：かしこまりました。金曜日の午後3時に変更いたします。",
+      "audio": "assets/audio/model-tests/n2/t2-l01.mp3"
+     },
+     {
+      "id": "n2t2-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は、空港へ何時に出発することにしましたか。",
+      "passage": null,
+      "options": [
+       "午前6時",
+       "午前6時半",
+       "午前7時",
+       "午前7時半"
+      ],
+      "answer": 1,
+      "explanation": "The flight is at 9:00; allowing two hours and a 30-minute train ride with possible delays, they decide to leave at 6:30.",
+      "transcript": "男：明日の飛行機、9時発だよね。空港には何時に着けばいいかな。\n女：国内線でも、2時間前には着いていたほうが安心だと思うよ。\n男：家から空港まで電車で30分だけど、遅れることもあるし…。\n女：じゃあ、6時半に出発しよう。7時には着けるし、余裕があるよ。\n男：そうだね。じゃあ、6時半に出よう。荷物は今夜のうちに準備しておくよ。",
+      "audio": "assets/audio/model-tests/n2/t2-l02.mp3"
+     },
+     {
+      "id": "n2t2-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "このアナウンスの内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "美術館は明日も開館する",
+       "特別展は来週の日曜日までである",
+       "月曜日は開館する",
+       "入館料は無料である"
+      ],
+      "answer": 1,
+      "explanation": "The announcement says the museum is closed on Mondays and the special exhibition runs until next Sunday.",
+      "transcript": "アナウンス：本日は市立美術館にご来館いただき、ありがとうございます。当館は毎週月曜日が休館日となっております。また、現在開催中の特別展「海の風景画」は、来週の日曜日までとなっております。閉館時間は午後5時ですので、お帰りの際はお忘れ物のないようご注意ください。",
+      "audio": "assets/audio/model-tests/n2/t2-l03.mp3"
+     },
+     {
+      "id": "n2t2-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の発言に対する返事として最もよいものはどれですか。\n女：すみません、報告書の提出が遅れてしまって、申し訳ありません。",
+      "passage": null,
+      "options": [
+       "いいえ、遅れました。",
+       "気にしないでください。次は早めにお願いしますね。",
+       "申し訳ありませんでした。",
+       "提出してくれてありがとう。"
+      ],
+      "answer": 1,
+      "explanation": "In response to an apology, accepting it gently and asking for earlier submission next time is the natural reply.",
+      "transcript": "女：すみません、報告書の提出が遅れてしまって、申し訳ありません。",
+      "audio": "assets/audio/model-tests/n2/t2-l04.mp3"
+     },
+     {
+      "id": "n2t2-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人の発言に対する返事として最もよいものはどれですか。\n男：この資料、明日までに目を通しておいてもらえませんか。",
+      "passage": null,
+      "options": [
+       "目を通しましたよ。",
+       "資料は明日です。",
+       "分かりました。明日までに読んでおきます。",
+       "読んでもらえませんか。"
+      ],
+      "answer": 2,
+      "explanation": "The natural response to the request is acceptance: 'Understood, I'll read it by tomorrow.'",
+      "transcript": "男：この資料、明日までに目を通しておいてもらえませんか。",
+      "audio": "assets/audio/model-tests/n2/t2-l05.mp3"
+     },
+     {
+      "id": "n2t2-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "話の内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "ミツバチは花の色を見分けられない",
+       "ミツバチが減ると、野菜や果物の生産に影響が出る",
+       "ミツバチは蜂蜜を作るだけの昆虫である",
+       "農薬はミツバチに影響しない"
+      ],
+      "answer": 1,
+      "explanation": "The talk explains bees carry pollen for many vegetables and fruits, so a decline in bees would affect food production.",
+      "transcript": "先生：ミツバチは、蜂蜜を作るだけの昆虫ではありません。花から花へ飛び回ることで花粉を運び、多くの野菜や果物が実るのを助けています。\n先生：私たちが食べる野菜や果物のうち、かなりの部分がミツバチのような昆虫の働きに支えられていると言われています。\n先生：ところが近年、農薬の影響や環境の変化によって、ミツバチの数は世界的に減っています。\n先生：ミツバチが減れば、野菜や果物の生産に影響が出て、私たちの食生活も変わってしまう恐れがあります。身近な昆虫の問題は、実は私たちの生活と深くつながっているのです。",
+      "audio": "assets/audio/model-tests/n2/t2-l06.mp3"
+     },
+     {
+      "id": "n2t2-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は、靴についてどうすることにしましたか。",
+      "passage": null,
+      "options": [
+       "大きいサイズに交換する",
+       "色を変えて交換する",
+       "返品して、お金を返してもらう",
+       "そのまま履くことにする"
+      ],
+      "answer": 0,
+      "explanation": "The 24 cm pair is tight; the same colour is available in 24.5 cm, so she exchanges it for the larger size.",
+      "transcript": "女：すみません、この靴、24センチを買ったんですが、少しきつくて…。\n店員：かしこまりました。大きいサイズへの交換でしたら可能です。24.5センチがございますが、いかがですか。\n女：色は同じものがありますか。\n店員：はい、同じ色で24.5センチがございます。\n女：では、24.5センチに交換をお願いします。\n店員：かしこまりました。レシートをお持ちですか。…ありがとうございます。少々お待ちください。",
+      "audio": "assets/audio/model-tests/n2/t2-l07.mp3"
+     },
+     {
+      "id": "n2t2-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は、スーパーで何を買わなければなりませんか。",
+      "passage": null,
+      "options": [
+       "卵と牛乳とパン",
+       "卵とチーズとパン",
+       "牛乳とチーズとヨーグルト",
+       "卵と牛乳とチーズ"
+      ],
+      "answer": 3,
+      "explanation": "His wife asks for eggs, milk and cheese; bread is already at home, and yoghurt is not requested.",
+      "transcript": "男：もしもし、今スーパーにいるんだけど、買うものがあったら言って。\n女：ありがとう。卵と牛乳をお願い。それから、チーズも切らしていたから買ってきて。\n男：パンは？\n女：パンは家にまだあるから大丈夫。ヨーグルトも昨日買ったよ。\n男：分かった。卵と牛乳とチーズだね。",
+      "audio": "assets/audio/model-tests/n2/t2-l08.mp3"
+     },
+     {
+      "id": "n2t2-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "このお知らせの内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "橋の工事は終わった",
+       "バスは通常通り運行している",
+       "川沿いの道路は工事のため、来月末まで通行止めである",
+       "自転車も通ることができない"
+      ],
+      "answer": 2,
+      "explanation": "The notice says the riverside road is closed to traffic until the end of next month due to bridge construction; pedestrians and cyclists can still pass.",
+      "transcript": "アナウンス：地域の皆様にお知らせします。橋の架け替え工事のため、川沿いの道路は来月末まで車両通行止めとなります。期間中、バスは迂回ルートを運行しますので、バス停の位置が一部変更になります。なお、歩行者と自転車は通ることができます。ご不便をおかけしますが、ご協力をお願いいたします。",
+      "audio": "assets/audio/model-tests/n2/t2-l09.mp3"
+     },
+     {
+      "id": "n2t2-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は、セミナーの会場としてどこを選ぶことにしましたか。",
+      "passage": null,
+      "options": [
+       "駅前の大きなホール",
+       "会社の中の会議室",
+       "駅から遠いが安い会場",
+       "参加者が50人入れる、駅に近い会場"
+      ],
+      "answer": 3,
+      "explanation": "They expect about 50 participants, so they reject the company room (30 max) and the cheap but distant venue, choosing the station-near venue that holds 50.",
+      "transcript": "女：来月のセミナーの会場なんですが、参加者は50人ぐらいになりそうです。\n男：会社の会議室は30人までしか入らないから、無理だね。\n女：駅から遠い会場は安いんですが、参加者が来にくいと思います。\n男：じゃあ、駅に近い会場にしよう。50人入れる部屋があるって聞いたよ。\n女：そうしましょう。料金は少し高いですが、参加者の多さを考えると、そのほうがいいですね。",
+      "audio": "assets/audio/model-tests/n2/t2-l10.mp3"
+     },
+     {
+      "id": "n2t2-l11",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の発言に対する返事として最もよいものはどれですか。\n女：課長への昇進、おめでとうございます。",
+      "passage": null,
+      "options": [
+       "おめでとうございます。",
+       "昇進しました。",
+       "ありがとうございます。これからもよろしくお願いします。",
+       "よろしくお願いしますでした。"
+      ],
+      "answer": 2,
+      "explanation": "In response to congratulations, thanking the speaker and asking for continued support is the natural reply.",
+      "transcript": "女：課長への昇進、おめでとうございます。",
+      "audio": "assets/audio/model-tests/n2/t2-l11.mp3"
+     },
+     {
+      "id": "n2t2-l12",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "このニュースの内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "市内の図書館が来月から減る",
+       "図書館の開館時間が来月から短くなる",
+       "図書館が夜8時まで開くようになり、子育て相談の窓口もできる",
+       "図書館で本を売るようになる"
+      ],
+      "answer": 2,
+      "explanation": "The news says the city library will extend opening to 8 p.m. from next month and open a childcare consultation desk.",
+      "transcript": "女：市は来月から、市立図書館の開館時間を夜8時まで延長すると発表しました。仕事帰りの人にも利用しやすくするのが狙いです。また、図書館の中に、子育ての相談ができる窓口も新しく設けられます。市では、図書館を本を読む場所としてだけでなく、地域の人々が集まる場所にしていきたいと話しています。",
+      "audio": "assets/audio/model-tests/n2/t2-l12.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]

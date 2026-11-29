@@ -9,21 +9,38 @@ function examState() {
   if (!store.exams) store.exams = ModelTest.normalize(null);
   return store.exams;
 }
-function examTest(level) {
-  return (DB.modelTests && DB.modelTests[level]) || null;
+function examTests(level) {
+  var arr = DB.modelTests && DB.modelTests[level];
+  if (Array.isArray(arr)) return arr;
+  return arr ? [arr] : [];
+}
+function examTest(level, testId) {
+  var arr = examTests(level);
+  if (testId) return arr.find(function (t) { return t.id === testId; }) || null;
+  return arr[0] || null;
+}
+function examTestById(testId) {
+  if (!testId) return null;
+  for (var i = 0; i < ModelTest.LEVELS.length; i++) {
+    var t = examTest(ModelTest.LEVELS[i], testId);
+    if (t) return t;
+  }
+  return null;
 }
 function examSession() {
   var st = examState();
   if (!st.session) return null;
-  var test = examTest(st.session.level);
+  var test = examTestById(st.session.testId) || examTest(st.session.level);
   var s = ModelTest.normalizeSession(st.session, test);
   if (!s) { st.session = null; save(); return null; }
   st.session = s;
   return s;
 }
 function examSaveSession(s) { examState().session = s; save(); }
-function examHistoryFor(level) {
-  return examState().history.filter(function (h) { return h.level === level; });
+function examHistoryFor(level, testId) {
+  return examState().history.filter(function (h) {
+    return h.level === level && (!testId || h.testId === testId);
+  });
 }
 function examFmtClock(ms) {
   var sec = Math.max(0, Math.ceil(ms / 1000));
@@ -37,27 +54,36 @@ function renderExamHome(view) {
   examStopTimer();
   var st = examState();
   var active = examSession();
+  var activeTest = active ? examTestById(active.testId) : null;
   view.innerHTML = "<h1>Model Tests</h1>" +
-    "<p class=\"explain\">Full, timed JLPT-style model tests — one per level, with brand-new questions written for Pengo. " +
+    "<p class=\"explain\">Full, timed JLPT-style model tests — two per level, with brand-new questions written for Pengo. " +
     "Scores are <strong>unofficial estimates</strong>: Pengo's scaled score is a simple mapping of your raw score and is not a JLPT pass prediction.</p>" +
-    (active ? "<section class=\"card exam-resume\"><h2>Test in progress</h2><p>" + esc(active.level) +
-      " — section " + (active.sectionIndex + 1) + " of " + examTest(active.level).sections.length +
+    (active ? "<section class=\"card exam-resume\"><h2>Test in progress</h2><p>" + esc(activeTest ? activeTest.title : active.level) +
+      " — section " + (active.sectionIndex + 1) + " of " + (activeTest ? activeTest.sections.length : 4) +
       ". Your answers are saved on this device.</p><p><a class=\"btn primary\" href=\"#/exam/run\">Resume test</a> " +
       "<button type=\"button\" class=\"btn soft\" id=\"examAbandon\">Abandon test</button></p></section>" : "") +
     "<div class=\"level-grid exam-grid\">" + ModelTest.LEVELS.map(function (lv) {
-      var test = examTest(lv);
-      var hist = examHistoryFor(lv);
-      var last = hist[hist.length - 1], best = hist.reduce(function (b, h) { return !b || h.scaledTotal > b.scaledTotal ? h : b; }, null);
-      var mins = test ? test.sections.reduce(function (n, s) { return n + s.minutes; }, 0) : 0;
-      return "<section class=\"level-card exam-card\"><div class=\"lvl\"><span class=\"level-title\">" + lv + "</span>" +
-        "<span class=\"badge " + levelClass(lv) + "\">" + (test ? ModelTest.totalQuestions(test) + " questions · " + mins + " min" : "Not available") + "</span></div>" +
-        (test ? "<p class=\"explain\">Pass estimate: " + ModelTest.PASS_MARKS[lv] + "/180, with at least " + ModelTest.SECTION_MIN + "/60 in each section.</p>" : "") +
-        (last ? "<p>Last: <strong>" + last.scaledTotal + "/180</strong> (" + (last.estimatedPass ? "pass estimate" : "not yet") + ") · Best: <strong>" + best.scaledTotal + "/180</strong></p>" : "<p class=\"explain\">Not attempted yet.</p>") +
-        (test ? "<p><a class=\"btn primary\" href=\"#/exam/run?lv=" + lv + "\">" + (hist.length ? "Retake" : "Start") + " " + lv + " test</a></p>" : "") +
-        "</section>";
+      var tests = examTests(lv);
+      if (!tests.length) {
+        return "<section class=\"level-card exam-card\"><div class=\"lvl\"><span class=\"level-title\">" + lv + "</span>" +
+          "<span class=\"badge " + levelClass(lv) + "\">Not available</span></div></section>";
+      }
+      return tests.map(function (test) {
+        var hist = examHistoryFor(lv, test.id);
+        var last = hist[hist.length - 1], best = hist.reduce(function (b, h) { return !b || h.scaledTotal > b.scaledTotal ? h : b; }, null);
+        var mins = test.sections.reduce(function (n, s) { return n + s.minutes; }, 0);
+        return "<section class=\"level-card exam-card\" data-test-id=\"" + esc(test.id) + "\"><div class=\"lvl\"><span class=\"level-title\">" + lv + "</span>" +
+          "<span class=\"badge " + levelClass(lv) + "\">" + ModelTest.totalQuestions(test) + " questions · " + mins + " min</span></div>" +
+          "<h3>" + esc(test.title) + "</h3>" +
+          "<p class=\"explain\">Pass estimate: " + ModelTest.PASS_MARKS[lv] + "/180, with at least " + ModelTest.SECTION_MIN + "/60 in each section.</p>" +
+          (last ? "<p>Last: <strong>" + last.scaledTotal + "/180</strong> (" + (last.estimatedPass ? "pass estimate" : "not yet") + ") · Best: <strong>" + best.scaledTotal + "/180</strong></p>" : "<p class=\"explain\">Not attempted yet.</p>") +
+          "<p><a class=\"btn primary\" href=\"#/exam/run?test=" + encodeURIComponent(test.id) + "\">" + (hist.length ? "Retake" : "Start") + " " + esc(test.title) + "</a></p>" +
+          "</section>";
+      }).join("");
     }).join("") + "</div>" +
     (st.history.length ? "<section class=\"card\"><h2>History</h2>" + st.history.slice().reverse().map(function (h) {
-      return "<p>" + esc(h.level) + " · " + new Date(h.finishedAt).toLocaleString() + " · <strong>" + h.scaledTotal + "/180</strong> · " +
+      var ht = examTestById(h.testId);
+      return "<p>" + esc(ht ? ht.title : h.level) + " · " + new Date(h.finishedAt).toLocaleString() + " · <strong>" + h.scaledTotal + "/180</strong> · " +
         h.correct + "/" + h.total + " correct · " + (h.estimatedPass ? "Pass estimate" : "Below pass estimate") + "</p>";
     }).join("") + "</section>" : "");
   var abandon = $("#examAbandon", view);
@@ -70,12 +96,12 @@ function renderExamRun(view, q) {
   var s = examSession();
   if (!s) {
     var lv = ModelTest.LEVELS.indexOf(q.lv) >= 0 ? q.lv : "N5";
-    var test = examTest(lv);
+    var test = (q.test && examTestById(q.test)) || examTest(lv);
     if (!test) { view.innerHTML = "<h1>Model Tests</h1><p class=\"empty\">That test could not be loaded.</p><p><a class=\"btn soft\" href=\"#/exam\">← All model tests</a></p>"; return; }
     s = ModelTest.newSession(test);
     examSaveSession(s);
   }
-  var current = examTest(s.level);
+  var current = examTestById(s.testId) || examTest(s.level);
   if (s.phase === "intro") renderExamIntro(view, current, s);
   else if (s.phase === "sectionDone") renderExamSectionDone(view, current, s);
   else renderExamQuestion(view, current, s);

@@ -323,6 +323,13 @@ async function loadData() {
     DB.grammarMeta = b.grammarMeta || null;
     DB.modelTests = b.modelTests || {};
   }
+  /* Normalise model tests to validated lists per level (older bundles
+     stored a single test object per level). */
+  for (const lv of LEVELS) {
+    let arr = DB.modelTests[lv];
+    if (arr && !Array.isArray(arr)) arr = [arr];
+    DB.modelTests[lv] = (arr || []).filter(t => t && typeof ModelTest !== "undefined" && !ModelTest.validateTest(t).length);
+  }
   for (const lv of LEVELS)
     for (const it of DB.levels[lv]) DB.byChar[it.k] = { item: it, level: lv };
   DB.vById = {};
@@ -368,7 +375,7 @@ async function loadDataFetch() {
   DB.grammarMeta = gmeta;
   DB.modelTests = {};
   [["N5", mt5], ["N4", mt4], ["N3", mt3], ["N2", mt2], ["N1", mt1]].forEach(([lv, arr]) => {
-    if (Array.isArray(arr) && arr[0] && !ModelTest.validateTest(arr[0]).length) DB.modelTests[lv] = arr[0];
+    if (Array.isArray(arr)) DB.modelTests[lv] = arr;
   });
 }
 function allItems() {

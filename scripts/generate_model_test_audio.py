@@ -75,8 +75,8 @@ def main():
     made = 0
     for lv in levels:
         data = json.loads((ROOT / "data" / ("modeltests_%s.json" % lv.lower())).read_text(encoding="utf-8"))
-        test = data[0]
-        for sec in test["sections"]:
+        for test in data:
+         for sec in test["sections"]:
             if sec["id"] != "listening":
                 continue
             for q in sec["questions"]:

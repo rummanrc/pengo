@@ -44,7 +44,7 @@ except OSError:
 try:
     for lv in ["N5", "N4", "N3", "N2", "N1"]:
         with open(OUT / ("modeltests_%s.json" % lv.lower()), encoding="utf-8") as f:
-            payload.setdefault("modelTests", {})[lv] = json.load(f)[0]
+            payload.setdefault("modelTests", {})[lv] = json.load(f)
 except OSError:
     payload["modelTests"] = {}
 
