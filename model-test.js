@@ -21,10 +21,10 @@ var ModelTest = (function () {
     if (typeof q.type !== "string" || !q.type) return q.id + ": missing type";
     if (typeof q.prompt !== "string" || !q.prompt) return q.id + ": missing prompt";
     if (q.passage != null && typeof q.passage !== "string") return q.id + ": passage must be string or null";
-    if (!Array.isArray(q.options) || q.options.length !== 4) return q.id + ": needs exactly 4 options";
+    if (!Array.isArray(q.options) || q.options.length !== (sectionId === "listening" && ["quick-response", "verbal-expression"].indexOf(q.type) >= 0 ? 3 : 4)) return q.id + ": incorrect option count for item type";
     if (!q.options.every(function (o) { return typeof o === "string" && o.length > 0; })) return q.id + ": options must be non-empty strings";
-    if (new Set(q.options).size !== 4) return q.id + ": options must be distinct";
-    if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) return q.id + ": answer out of range";
+    if (new Set(q.options).size !== q.options.length) return q.id + ": options must be distinct";
+    if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) return q.id + ": answer out of range";
     if (typeof q.explanation !== "string" || !q.explanation) return q.id + ": missing explanation";
     if (sectionId === "listening") {
       if (typeof q.transcript !== "string" || !q.transcript) return q.id + ": listening needs a transcript";
@@ -40,10 +40,11 @@ var ModelTest = (function () {
     if (typeof test.id !== "string" || !test.id) errors.push("test missing id");
     if (LEVELS.indexOf(test.level) < 0) errors.push("test level invalid: " + test.level);
     if (!Array.isArray(test.sections) || !test.sections.length) { errors.push("test has no sections"); return errors; }
-    var ids = {};
+    var ids = {}, sections = {};
     test.sections.forEach(function (sec) {
       if (!isObj(sec) || SECTIONS.indexOf(sec.id) < 0) { errors.push("bad section: " + (sec && sec.id)); return; }
-      if (!Number.isFinite(sec.minutes) || sec.minutes <= 0) errors.push(sec.id + ": bad minutes");
+      if (sections[sec.id]) errors.push("duplicate section " + sec.id);
+      sections[sec.id] = true;
       if (!Array.isArray(sec.questions) || !sec.questions.length) { errors.push(sec.id + ": no questions"); return; }
       sec.questions.forEach(function (q) {
         var err = validateQuestion(q, sec.id);
@@ -67,35 +68,50 @@ var ModelTest = (function () {
   }
   function totalQuestions(test) { return allQuestions(test).length; }
 
+  /* Content sections stay separate for scoring; timed papers follow the JLPT. */
+  function examSections(test) {
+    var advanced = test.level === "N1" || test.level === "N2";
+    var groups = advanced ? [["vocabulary", "grammar", "reading"], ["listening"]]
+      : [["vocabulary"], ["grammar", "reading"], ["listening"]];
+    var times = { N5: [20, 40, 30], N4: [25, 55, 35], N3: [30, 70, 40], N2: [105, 50], N1: [110, 55] }[test.level];
+    return groups.map(function (ids, i) {
+      return { id: ids.join("-"), label: ids.length === 3 ? "Language Knowledge & Reading" : ids.length === 2 ? "Grammar & Reading" : ids[0] === "listening" ? "Listening" : "Vocabulary",
+        minutes: times[i], questions: allQuestions(test).filter(function (q) { return ids.indexOf(q.section) >= 0; }) };
+    });
+  }
+
   /* A fresh in-progress session. answers/flags are keyed by question id. */
   function newSession(test, now) {
-    return { version: 1, testId: test.id, level: test.level,
+    return { version: 2, testVersion: test.version, testId: test.id, level: test.level,
       sectionIndex: 0, questionIndex: 0, phase: "intro",
-      answers: {}, flags: {}, replays: {},
+      answers: {}, flags: {}, replays: {}, audioDone: {}, audioPositions: {},
       sectionEndsAt: 0, startedAt: now || Date.now(), finishedAt: 0 };
   }
 
   /* Keep only sessions that still match a known test shape. */
   function normalizeSession(s, test) {
-    if (!isObj(s) || s.version !== 1 || !test || s.testId !== test.id) return null;
+    if (!isObj(s) || s.version !== 2 || !test || s.testId !== test.id || s.testVersion !== test.version) return null;
     var known = {};
-    allQuestions(test).forEach(function (q) { known[q.id] = true; });
+    allQuestions(test).forEach(function (q) { known[q.id] = q.options.length; });
     var answers = {}, flags = {}, replays = {};
     Object.keys(isObj(s.answers) ? s.answers : {}).forEach(function (id) {
       var a = s.answers[id];
-      if (known[id] && Number.isInteger(a) && a >= 0 && a <= 3) answers[id] = a;
+      if (known[id] && Number.isInteger(a) && a >= 0 && a < known[id]) answers[id] = a;
     });
     Object.keys(isObj(s.flags) ? s.flags : {}).forEach(function (id) { if (known[id] && s.flags[id]) flags[id] = true; });
     Object.keys(isObj(s.replays) ? s.replays : {}).forEach(function (id) {
       if (known[id] && Number.isFinite(s.replays[id]) && s.replays[id] > 0) replays[id] = Math.floor(s.replays[id]);
     });
-    var sectionIndex = Math.min(Math.max(0, Math.floor(Number(s.sectionIndex) || 0)), test.sections.length - 1);
-    var sec = test.sections[sectionIndex];
-    return { version: 1, testId: s.testId, level: test.level,
+    var papers = examSections(test);
+    var sectionIndex = Math.min(Math.max(0, Math.floor(Number(s.sectionIndex) || 0)), papers.length - 1);
+    var sec = papers[sectionIndex];
+    return { version: 2, testVersion: test.version, testId: s.testId, level: test.level,
       sectionIndex: sectionIndex,
       questionIndex: Math.min(Math.max(0, Math.floor(Number(s.questionIndex) || 0)), Math.max(0, sec.questions.length - 1)),
       phase: ["intro", "running", "sectionDone"].indexOf(s.phase) >= 0 ? s.phase : "intro",
       answers: answers, flags: flags, replays: replays,
+      audioDone: Object.fromEntries(Object.entries(isObj(s.audioDone) ? s.audioDone : {}).filter(function (e) { return known[e[0]] && e[1] === true; })),
+      audioPositions: Object.fromEntries(Object.entries(isObj(s.audioPositions) ? s.audioPositions : {}).filter(function (e) { return known[e[0]] && Number.isFinite(e[1]) && e[1] >= 0; })),
       sectionEndsAt: Number.isFinite(s.sectionEndsAt) ? s.sectionEndsAt : 0,
       startedAt: Number.isFinite(s.startedAt) ? s.startedAt : Date.now(), finishedAt: 0 };
   }
@@ -116,13 +132,7 @@ var ModelTest = (function () {
     return Math.round((raw / total) * points);
   }
 
-  /* Score a finished (or partial) answer set.
-     Grouping follows the JLPT: Language Knowledge (Vocabulary+Grammar)
-     and Reading are reported separately at N1–N3 in the real exam and
-     combined at N4–N5; Pengo always reports per-section raw scores, a
-     combined Language Knowledge + Reading scaled score /120, Listening
-     /60, and a total /180. The sectional minimum check uses each
-     60-point scaled section (Language Knowledge, Reading, Listening). */
+  /* Linear practice estimates use the official level-specific scoring sections. */
   function score(test, answers) {
     answers = answers || {};
     var per = {};
@@ -138,10 +148,16 @@ var ModelTest = (function () {
     var reading = scale(per.reading.correct, per.reading.total, 60);
     var listening = scale(per.listening.correct, per.listening.total, 60);
     var languageReading = scale(lkRaw + per.reading.correct, lkTotal + per.reading.total, 120);
+    var combined = test.level === "N4" || test.level === "N5";
+    if (!combined) languageReading = languageKnowledge + reading;
     var scaledTotal = languageReading + listening;
     var passMark = PASS_MARKS[test.level] || 90;
-    var sectionsPass = languageKnowledge >= SECTION_MIN && reading >= SECTION_MIN && listening >= SECTION_MIN;
-    return { perSection: per,
+    var sectionsPass = (combined ? languageReading >= 38 : languageKnowledge >= SECTION_MIN && reading >= SECTION_MIN) && listening >= SECTION_MIN;
+    var scoringSections = combined
+      ? [{ label: "Language Knowledge & Reading", score: languageReading, max: 120, minimum: 38 }]
+      : [{ label: "Language Knowledge", score: languageKnowledge, max: 60, minimum: 19 }, { label: "Reading", score: reading, max: 60, minimum: 19 }];
+    scoringSections.push({ label: "Listening", score: listening, max: 60, minimum: 19 });
+    return { perSection: per, scoringSections: scoringSections,
       scaled: { languageKnowledge: languageKnowledge, reading: reading,
         languageReading: languageReading, listening: listening, total: scaledTotal },
       passMark: passMark, sectionMin: SECTION_MIN, sectionsPass: sectionsPass,
@@ -152,7 +168,7 @@ var ModelTest = (function () {
   }
 
   return { LEVELS: LEVELS, SECTIONS: SECTIONS, PASS_MARKS: PASS_MARKS, SECTION_MIN: SECTION_MIN,
-    validateTest: validateTest, validateQuestion: validateQuestion,
+    examSections: examSections, validateTest: validateTest, validateQuestion: validateQuestion,
     allQuestions: allQuestions, totalQuestions: totalQuestions,
     newSession: newSession, normalizeSession: normalizeSession,
     normalize: normalize, score: score };

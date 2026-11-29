@@ -65,7 +65,7 @@ The repository defines no performance SLA, uptime commitment, certified browser 
 
 ## Scope boundaries
 
-Accounts, backend services, cloud sync, audio practice, a reading comprehension curriculum, and full-length JLPT mock exams are not implemented. Learning cards use `#/flashcards`; one-tap quiz choices and due/mistake reviews live in `#/learn?section=quiz`. There is no standalone Review page or tab; old Review/practice bookmarks redirect to the appropriate current route. Optional native reminders, open-page browser notifications, and calendar export are implemented; web closed-page push and offline caching are not. The mnemonic model hook is an extension point with no model integration shipped.
+Accounts, backend services, cloud sync, a standalone reading curriculum, and full-length JLPT mock exams are not implemented. Condensed JLPT-style practice sets at `#/exam` include reading and generated listening audio; see [model-tests](model-tests.md) for coverage and limitations. Learning cards use `#/flashcards`; one-tap quiz choices and due/mistake reviews live in `#/learn?section=quiz`. There is no standalone Review page or tab; old Review/practice bookmarks redirect to the appropriate current route. Optional native reminders, open-page browser notifications, and calendar export are implemented; web closed-page push and offline caching are not. The mnemonic model hook is an extension point with no model integration shipped.
 
 Exam choices are generated offline from a July/December first-Sunday rule. They are planning estimates, not a retrieved calendar of confirmed local sessions. Content counts are dated in the [root README](../README.md#content-snapshot); runtime totals should continue to come from data.
 

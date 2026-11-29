@@ -437,6 +437,7 @@ async function render() {
 
   if (!DB.loaded) { $("#view").innerHTML = "<p class=\"empty\">Loading kanji data...</p>"; return; }
   const { seg, q } = parseHash();
+  if (typeof examStopTimer === "function") examStopTimer();
   if (q.introTour === '1' && !(window.OnboardingTour && OnboardingTour.active)) {
     history.replaceState(history.state, '', '#/'); render(); return;
   }
@@ -639,7 +640,7 @@ function renderLearn(view, q) {
       return '<a class="level-card" href="#/' + subject[0] + '/' + lv + '"><div class="lvl"><span class="dash-tile-ico t' + (i + 1) + '" aria-hidden="true">' + subject[2] +
         '</span><span class="level-title">' + subject[1] + '</span></div><div class="count">' + stats.learned + ' / ' + stats.total +
         '<span class="sr-only"> learned</span></div>' + progressBar(stats.pct, subject[1] + ' progress') + '</a>';
-    }).join('') + '</div><section class="card exam-entry"><h2>Model Tests</h2><p class="explain">Take a full timed JLPT-style model test for your level, with listening audio and an unofficial scaled-score estimate.</p><p><a class="btn primary" href="#/exam">Open model tests</a></p></section><section id="learnQuizzes" class="learn-quizzes" aria-labelledby="learnQuizTitle"></section>';
+    }).join('') + '</div><section class="card exam-entry"><h2>Model Tests</h2><p class="explain">Take a condensed timed JLPT-style practice set for your level, with listening audio and an unofficial scaled-score estimate.</p><p><a class="btn primary" href="#/exam">Open model tests</a></p></section><section id="learnQuizzes" class="learn-quizzes" aria-labelledby="learnQuizTitle"></section>';
   renderPractice($('#learnQuizzes', view), q, view);
   $$('[data-lv]', view).forEach(c => c.addEventListener('click', () => go('#/learn?lv=' + c.dataset.lv)));
 }

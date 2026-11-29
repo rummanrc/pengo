@@ -21,7 +21,7 @@ function fakeTest(level, perSection) {
 }
 
 test('bundled model tests validate and match promised counts', () => {
-  const expected = { N5: 50, N4: 55, N3: 60, N2: 65, N1: 70 };
+  const expected = { N5: [55,56,55], N4: [60,60,60], N3: [67,67,67], N2: [72,70,70], N1: [79,77,77] };
   for (const lv of M.LEVELS) {
     const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'modeltests_' + lv.toLowerCase() + '.json'), 'utf8'));
     assert.equal(data.length, 3, lv + ': three tests per level');
@@ -30,7 +30,7 @@ test('bundled model tests validate and match promised counts', () => {
     const prompts = new Set();
     for (const t of data) {
       assert.equal(M.validateTest(t).length, 0, lv + '/' + t.id + ': ' + M.validateTest(t).join('; '));
-      assert.equal(M.totalQuestions(t), expected[lv], lv + '/' + t.id + ' count');
+      assert.equal(M.totalQuestions(t), expected[lv][data.indexOf(t)], lv + '/' + t.id + ' count');
       const listening = t.sections.find(s => s.id === 'listening');
       assert.ok(listening.questions.length >= 8, lv + ' listening >= 8');
       for (const q of listening.questions) assert.ok(q.audio && q.transcript, lv + ' listening audio+transcript');
@@ -111,6 +111,97 @@ test('session normalize keeps valid answers, drops junk', () => {
   assert.equal(n.flags[t.sections[1].questions[0].id], true);
   assert.equal(M.normalizeSession(s, fakeTest('N4', 3)), null);
   assert.equal(M.normalizeSession(null, t), null);
+});
+
+test('official timed papers keep grammar and reading navigable together', () => {
+  for (const lv of M.LEVELS) {
+    const t = fakeTest(lv, 2), papers = M.examSections(t);
+    assert.equal(papers.length, ['N1', 'N2'].includes(lv) ? 2 : 3);
+    const expectedTimes = {N5:[20,40,30],N4:[25,55,35],N3:[30,70,40],N2:[105,50],N1:[110,55]};
+    assert.equal(JSON.stringify(papers.map(p => p.minutes)), JSON.stringify(expectedTimes[lv]));
+    const combined = papers.find(p => p.questions.some(q => q.section === 'reading'));
+    assert.ok(combined.questions.some(q => q.section === 'grammar'));
+    assert.equal(papers.reduce((n,p) => n + p.questions.length, 0), M.totalQuestions(t));
+  }
+});
+
+test('N4/N5 use the combined 38/120 minimum, without a reading veto', () => {
+  for (const lv of ['N4', 'N5']) {
+    const t = fakeTest(lv, 10), answers = {};
+    for (const q of M.allQuestions(t)) if (q.section !== 'reading') answers[q.id] = q.answer;
+    const result = M.score(t, answers);
+    assert.equal(result.scaled.languageReading, 80);
+    assert.equal(result.scaled.total, 140);
+    assert.equal(result.estimatedPass, true);
+    assert.equal(result.scoringSections.length, 2);
+    assert.equal(result.scoringSections[0].minimum, 38);
+  }
+});
+
+test('N1-N3 sum three equal-weight scoring sections with unequal question counts', () => {
+  for (const lv of ['N1', 'N2', 'N3']) {
+    const t = fakeTest(lv, 10), answers = {};
+    t.sections[2].questions = t.sections[2].questions.slice(0, 5);
+    for (const q of M.allQuestions(t)) if (q.section !== 'reading') answers[q.id] = q.answer;
+    const result = M.score(t, answers);
+    assert.equal(result.scaled.total, 120);
+    assert.equal(result.scaled.languageReading, 60);
+    assert.equal(result.estimatedPass, false);
+    assert.equal(result.scoringSections.length, 3);
+  }
+});
+
+test('old answer orders cannot resume into revised content', () => {
+  const t = fakeTest('N1', 2), s = M.newSession(t, 1000);
+  assert.equal(M.normalizeSession({...s, version:1}, t), null);
+  assert.equal(M.normalizeSession({...s, testVersion:999}, t), null);
+});
+
+test('spoken-choice questions validate three options and filter impossible saved choices', () => {
+  const t = fakeTest('N3', 2), q = t.sections[3].questions[0];
+  q.type = 'quick-response'; q.options = ['a','b','c']; q.answer = 2;
+  assert.equal(M.validateTest(t).length, 0);
+  const session = M.newSession(t); session.answers[q.id] = 3;
+  assert.equal(M.normalizeSession(session,t).answers[q.id], undefined);
+  q.answer = 3;
+  assert.ok(M.validateTest(t).length > 0);
+});
+
+test('beginner combined minimum accepts 38 and rejects 36 despite a high total', () => {
+  for (const lv of ['N4','N5']) {
+    const t = fakeTest(lv,20), answers = {};
+    const language = M.allQuestions(t).filter(q => q.section !== 'listening');
+    for (const q of t.sections[3].questions) answers[q.id] = q.answer;
+    language.slice(0,19).forEach(q => answers[q.id] = q.answer);
+    assert.equal(M.score(t,answers).scaled.languageReading,38);
+    assert.equal(M.score(t,answers).estimatedPass,true);
+    delete answers[language[18].id];
+    assert.equal(M.score(t,answers).scaled.languageReading,36);
+    assert.equal(M.score(t,answers).estimatedPass,false);
+  }
+});
+
+test('reviewed malformed completions cannot return', () => {
+  const byId = {};
+  for (const lv of M.LEVELS) {
+    const data = JSON.parse(fs.readFileSync(path.join(root,'data','modeltests_'+lv.toLowerCase()+'.json'),'utf8'));
+    for (const t of data) for(const q of M.allQuestions(t)) byId[q.id] = q;
+  }
+  for (const [id,expected] of Object.entries({'n2-g09':'につれて','n2-g15':'はじめ','n1t3-v09':'検証','n4-g01':'読む'})) {
+    assert.equal(byId[id].options[byId[id].answer],expected,id);
+  }
+  assert.ok(!byId['n1-v02'].explanation.includes('misreading'));
+  assert.ok(!byId['n5t2-v02'].options.includes('こんにち'));
+  assert.ok(!byId['n3t2-l09'].transcript.includes('日曜日まで'));
+  assert.ok(byId['n3t2-l09'].transcript.includes('月曜日まで'));
+});
+
+test('summary listening has four spoken alternatives', () => {
+  const t = fakeTest('N1',2), q = t.sections[3].questions[0];
+  q.type = 'summary';
+  assert.equal(M.validateTest(t).length,0);
+  q.options.pop();
+  assert.ok(M.validateTest(t).length > 0);
 });
 
 test('normalize state degrades safely and caps history', () => {

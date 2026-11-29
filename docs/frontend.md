@@ -169,3 +169,7 @@ extra navigation tabs and other controls are not added. The default theme and
 persisted theme preference are unchanged. Native system bars and browser
 chrome use the matching page background. Focus indicators, selected borders,
 answer feedback and disabled states retain their existing behavior.
+
+## Condensed JLPT-style practice
+
+`#/exam` uses `ModelTest.examSections` to present official paper groupings with upper-bound timers. Grammar and reading share navigation within a paper. Listening proceeds sequentially with a single-play control; spoken-choice item text is withheld until review. Results use level-specific scoring sections. See [model-tests](model-tests.md) for the contract.

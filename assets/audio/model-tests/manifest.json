@@ -1,0 +1,774 @@
+{
+  "assets/audio/model-tests/n1/l01.mp3": {
+    "fingerprint": "4a69f5ec8556d42a65dc94a161e1bc6dc61c45ec41d19512562facd13e8094ec",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l02.mp3": {
+    "fingerprint": "4d71561eefd1c0b7e0b694ad981b129d460e14cb809fb58886bd16ed393dffae",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/l03.mp3": {
+    "fingerprint": "dd5203c576f61924ef9d1027bd9c7d601eefac603e5f0c4bfaf3d728aa87e90b",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l04.mp3": {
+    "fingerprint": "a2caba2208410858b97d620beaaddababb2b34d07c7bb25d5f925ed03234cb47",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l05.mp3": {
+    "fingerprint": "eeb9219abe113490296381f38cf63ce300ed171a7c28e6351443cf5a481775d1",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/l06.mp3": {
+    "fingerprint": "982d405324237f47aac41277cbd8998f6592d8c757eb233664cd6bc43f0fc39d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l07.mp3": {
+    "fingerprint": "e84502ff2266c95c17494c51ad538e0a2443f234153d98e3f5ca3ac1cfdb7094",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l08.mp3": {
+    "fingerprint": "ba5ce6f1d8cb59a5df7df8672b96e5cbeef36fb4eac364d2cb3ffdbc4e2b653b",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l09.mp3": {
+    "fingerprint": "9803d1d1eeb137ffa5dd36cf2c17a0f4ea3eca998e3bef963fa835c8a99244e1",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/l10.mp3": {
+    "fingerprint": "d760ad23d1832c6f2b002f4624e282e1af3c7b7047dde0a04d61d3e3adfb603e",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l11.mp3": {
+    "fingerprint": "4d30693f7ba24f5b8d0c5daeea7e868e8d816648aa0e0be4d8b829391f3a0e69",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/l12.mp3": {
+    "fingerprint": "60cd83348eeaeede75a52d04866923e98ae77cfc02493dae6e27caf2259e4dbd",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/n1t1-integrated-listening01.mp3": {
+    "fingerprint": "aebc067d3fb4c02edeffb7f662c6b873a81629cae5584cc408e72669ab30782c",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t1-quick01.mp3": {
+    "fingerprint": "673d1e67ade8652bfa179f354b5239977fd3431f9325eb2d2ca74aec9aec5661",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t1-quick02.mp3": {
+    "fingerprint": "4e534448168a38bf32fa19d939303bfb98b2ef8ed3fecb2549bffd5d49f1ffc5",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t2-integrated-listening01.mp3": {
+    "fingerprint": "82efe4495718cacf441052c864f81645be7d604537a481a7fa094f85fe4ab2cd",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t2-quick01.mp3": {
+    "fingerprint": "3d67449df6800238e6a165797fea9c31dbd3080130598779003ea232b220b690",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t2-quick02.mp3": {
+    "fingerprint": "ff613e617432b70f49ad1bd731e65b25981b7a401e259e5a3291b98ec15ee9ce",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t3-integrated-listening01.mp3": {
+    "fingerprint": "3f7028854b5661ea035e7501f16b2ad0ff1803376d0e94a0cb7336a364084e81",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t3-quick01.mp3": {
+    "fingerprint": "3695557bc16bf78b506a4f5e698b339bea2cb8a4aef19a33874a3a9072731595",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/n1t3-quick02.mp3": {
+    "fingerprint": "758ab2a8d5b14b8faca5d5ec0c15cf90c06fef631ef323cfe4f9da8fe681f4f0",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t2-l01.mp3": {
+    "fingerprint": "05c000ea72a247d72b68d1fd07b43f53c9b268f0a4b9613054022ad87c0c955e",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l02.mp3": {
+    "fingerprint": "4c1e502cd4fa60d3a3fd2d7ebd351b9de7264ca7d936c17ff5dc13afa112e906",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t2-l03.mp3": {
+    "fingerprint": "81808e0149056acc0e0e87eccf076afb5a72a4e64241f03d55388fabdd2890d4",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l04.mp3": {
+    "fingerprint": "41cacace2646291818030acac37144f62562ca91ecce93fe31b90af141613f13",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l05.mp3": {
+    "fingerprint": "0d4ca0d30dd58f1f0463acf4ba4144f7a888c5efd8ddd92eb2b07040fee0c4b9",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t2-l06.mp3": {
+    "fingerprint": "5956f5c938d0b7c274a9df157083c86b7150d9335b0c01bcb2b00391295711bd",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l07.mp3": {
+    "fingerprint": "a8524b30af9c94bb23a3480b9890ec2e7059446d1cb4c79e2572dba764cf8aff",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t2-l08.mp3": {
+    "fingerprint": "437854189fd838007a9264ab54f277616bae837916cf03ad9f03dc4d9e252c69",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l09.mp3": {
+    "fingerprint": "903a786f8d2e1a8cdbfae30c43e260436f9e5d7870c969791213adeb846bf74c",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l10.mp3": {
+    "fingerprint": "0633eaf0146a4250d74bc5700cfca831fb1c1c422005bd7cd0966ebfa885a3d9",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t2-l11.mp3": {
+    "fingerprint": "17e808930a6f1a41702b926487eece166bddbaa16fffe853bfe6666d77ad27a9",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t2-l12.mp3": {
+    "fingerprint": "a7d219a5c67a12475c409529234e169b620de1aa76b09a06ea73ccd8d5120290",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l01.mp3": {
+    "fingerprint": "7f50dec6f54ae9fc801c275231faac20cd0eaf90b7740441c9c5eba9c5e5710a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l02.mp3": {
+    "fingerprint": "c34ebe52db7a76f8c6504aa9bbe4727e2b924b370150d70000c799f9a3b0fc14",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t3-l03.mp3": {
+    "fingerprint": "2e757ba8c040d048eda8819b7a4d7dd2657cd3578218b8a71434bf1f7691c5cf",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l04.mp3": {
+    "fingerprint": "77a467a5cfd560f61d79d3665d91d6fe9d802911913a5dd3c5cd3dbb1e88ccb3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l05.mp3": {
+    "fingerprint": "55ac71b429f32a9bebc92bf3cd1cc9236168a7520c76afbdd4d11404baab8fb5",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t3-l06.mp3": {
+    "fingerprint": "65e9546cb37f9aa296f4dadf4cd2c6008ca41903b65b0fffcb3933e7fe271d38",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l07.mp3": {
+    "fingerprint": "b5cdd9aeccc22eaa2a0c52562368cbfa2e9125d578adf93a561df9678dc2f515",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l08.mp3": {
+    "fingerprint": "9abb627b29112134205d97f79e1049805fcfc5159a2e8c377fa3189ae8df7b1d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l09.mp3": {
+    "fingerprint": "0219282b5267ce7ad3c6105479f047e646e66213a4f51877aac8aaa8d38a7db4",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n1/t3-l10.mp3": {
+    "fingerprint": "bf384eb4754d856f57601da5ba5720dd0d936c20298f17a6804dccce18457f90",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l11.mp3": {
+    "fingerprint": "738e40dcf095aa4a4326072a34ae939e730ddba8a87fe3392a83237657f8196e",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n1/t3-l12.mp3": {
+    "fingerprint": "f67854991158923b352b27811f8976fa9cc5b12d2a18aafcf2cfc572dac91fb6",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l01.mp3": {
+    "fingerprint": "81184afea1cc06223eb78b7f5eb6f36eeb7ff87ab36cc6577b726b747c98ba7c",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l02.mp3": {
+    "fingerprint": "72f573877eb08ab2fcbf9a8a3df02ddef2a7cc01b5d9d73c52a0724f682d7e57",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l03.mp3": {
+    "fingerprint": "73f1ed7b15f61acfcde0e03b35b8a07cd98a56d6d59f6f5885304aa200dea071",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l04.mp3": {
+    "fingerprint": "e0e4405273f7cc5de189d4ab4b6093a0ab2d64dcbaa3b7e81233ff3db8ce7db4",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/l05.mp3": {
+    "fingerprint": "e060fe3d73cc547a94c2180a3f17b8e9042c951235a653b13fa99d20b65e9f0b",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/l06.mp3": {
+    "fingerprint": "84aafc8d3ac30699d3e4ddf9f446ed6eec5d52dc0f03df90bcb55d96565e8106",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l07.mp3": {
+    "fingerprint": "93c2bc72ac557c34b718e5639747b0df7d65d62747a69e2fb9e0ec43e16c00b5",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l08.mp3": {
+    "fingerprint": "985cf50559301762eabcc1cd7e560461c3948895deda2badc4ebe420e510b85b",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l09.mp3": {
+    "fingerprint": "b8d7046e638775a0b4460b7186ceb6e3e38b94142ce01c9a0594135014a5f047",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l10.mp3": {
+    "fingerprint": "5c7a4be441f41fafd49b743ace7b748504cb3eacaf6e8f6df32d42edc9a14287",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/l11.mp3": {
+    "fingerprint": "291e12de962082a777e02af2b58be37ef12ece16fc77f7bf01d7665c7374aefe",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/l12.mp3": {
+    "fingerprint": "1b2646e22febd6d5c6ca1ba4ddf266db2cdcafa20851633b7113c773948e234f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/n2t1-integrated-listening01.mp3": {
+    "fingerprint": "212f363311e5b40600b8447a64ef45a8d5773db59d3a482490ce442ddbc3193a",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/n2t1-summary01.mp3": {
+    "fingerprint": "799830de7a9cd1274d203bfd3753af90706afbf7a2659cde11b415f325145816",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/n2t2-integrated-listening01.mp3": {
+    "fingerprint": "e256e7d8fb64c74ab053a4507dcdd593f349e9f032b573f13f1d3ac87b1d31f7",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/n2t2-summary01.mp3": {
+    "fingerprint": "689da39d478cfd4fbcd9c2f32059523d1a6d9b78cffb7125a7dd8cd95d12464e",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/n2t3-integrated-listening01.mp3": {
+    "fingerprint": "3b574f96fa2cf722006151c923befd95626328a9602d410992578be83fec5858",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/n2t3-summary01.mp3": {
+    "fingerprint": "1867d7a8bee21350a70931d1d3c6d08cd3416cd9429669fb3caf2b01f1ab63ad",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t2-l01.mp3": {
+    "fingerprint": "4e2f96fd738af6048f99015e29b8b4319d52193e02c86db83e51bb74f078eaf3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l02.mp3": {
+    "fingerprint": "e1041599bec6db9861d6614132ce6961ff8da8d08c9861c978b1e0ff7cd643b2",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l03.mp3": {
+    "fingerprint": "d25c36195e2806bc2b9caa6931a6a04692990956a3b6cab1fb7ecf1bf96fba65",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l04.mp3": {
+    "fingerprint": "795a393bf2da60f390bb55b9ce46c4629424be55e79e0f8ebf13e0f705cc2de1",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t2-l05.mp3": {
+    "fingerprint": "5a787ba38e41b866502b7286f9d7709f11f8c06a614ed82a36c7886a1be4087c",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t2-l06.mp3": {
+    "fingerprint": "3a7c98ff3a6ac51780aaaa3e6306f0b72550b74d79de807a8d14ab81c500a619",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l07.mp3": {
+    "fingerprint": "46d1969349f8287e27c775c8a3f9b639d339a136cba63cc6f5a0307d68ad9d7f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l08.mp3": {
+    "fingerprint": "11dcda5f7c07f8d5133a5f139f5a48bad4c1b55f2191922d195ea9357266e3ec",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l09.mp3": {
+    "fingerprint": "cc7fb047d2dda20d22abebd609e949aeb9ad8c919c9073ad5eb3e03c4dc010c6",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l10.mp3": {
+    "fingerprint": "3542e3a84dc7c02284ebdcdad347ca56a78d72b7c70d357d648fb41b5e2ef7af",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t2-l11.mp3": {
+    "fingerprint": "78f44ad0895563c53b2ef0bc6134a827790f79de28b89342879df4535c816a62",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t2-l12.mp3": {
+    "fingerprint": "7c71cae3cd89c96d3473e6affb63993a0b204bbcc2137c4f1704b22d22ca40cd",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l01.mp3": {
+    "fingerprint": "a125703bb16d8e76e02965497ae9e1825ac2c69897a69ef58786729d4f6cf43f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l02.mp3": {
+    "fingerprint": "751cd805721fcd133a9134a5ff689b1df2f470acb178ecf469bf822d95545a24",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l03.mp3": {
+    "fingerprint": "ae02f41a907aa026ebe8d3958ceea370fa21e555400da8457787a37069c6ef5e",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l04.mp3": {
+    "fingerprint": "9036d15c4abeeb3745bd0d70622f239f21ddc03fa5133cbf60b9006ade17687f",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t3-l05.mp3": {
+    "fingerprint": "4f8ae0551abd9121297a7e8840a02d1cac3fe912f83eef8528e6d892537d5d77",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t3-l06.mp3": {
+    "fingerprint": "eeb325c95eab71e49208d6e0c7d35bf2b99a6b04673e68c6a5090b21d16e6fa0",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l07.mp3": {
+    "fingerprint": "7ac0c9dabc9e781691905be376fc977885016f31add44f4f38061c3e01a7fae1",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l08.mp3": {
+    "fingerprint": "0f9a11975716781cb23db77aed6d50dbb48ea3ab69edcfa99902050fe0c9131d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l09.mp3": {
+    "fingerprint": "8dacb79b78b930576db16692f602f6843ed06d82a76ada93de4361782da13df4",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l10.mp3": {
+    "fingerprint": "69242847ab38b46e4d758139003aeca001ec93d80379996f901cdbe103573b86",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n2/t3-l11.mp3": {
+    "fingerprint": "741e939cc44bb27874034e4c11f369954adcfd4b7590689345ff567e70817053",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n2/t3-l12.mp3": {
+    "fingerprint": "18c42f42ed99a4c8c259135e0c3974c95e7f6e8811dfcd8069cc96baa722e900",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l01.mp3": {
+    "fingerprint": "3d8a135aefe64edea51d26f118cc3079d5ce45ded8c19af88c8773736ef8209a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l02.mp3": {
+    "fingerprint": "bc61796d03a4333ade1206e4e517e3a65e26b77ddf29b031f6c16b061ab4433f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l03.mp3": {
+    "fingerprint": "16e281365430fbe7f9ce3817ba900da75acad5816aeec33ef3c9af6fd2461b63",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l04.mp3": {
+    "fingerprint": "da5614a0bb5cc59a08ac5da3f0ba49771441b9c7f645cc5ce3cf658c1bc3eb1f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l05.mp3": {
+    "fingerprint": "258473374c6cc7c4a4d6cc3d415b849bfd0b43fe964940a3a7cae40a17e10037",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/l06.mp3": {
+    "fingerprint": "edfa3ac214716e495b6b05f62cd58791257c404a1a96176846c975f9b40fe8d7",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/l07.mp3": {
+    "fingerprint": "767901de351e7899c695af41d5c7402ae404cbac6fe97e5398cad5cdeac86b2d",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/l08.mp3": {
+    "fingerprint": "1c94dac02b8cf113859ae013490df617876bef2c5789fdedb3ab53546cfa49eb",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/l09.mp3": {
+    "fingerprint": "812d09f78dcb25bf85bb3be872aea8f525d745e97842e5d2eadee6a63b86ecbc",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l10.mp3": {
+    "fingerprint": "c1161ec6b07a7ebd0cb9198e9b5cc413b785d24837f90fce9deef71f7b252661",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/l11.mp3": {
+    "fingerprint": "baebd31611c34f1c998d6a54d45eec131dc1e284b9a191d2893ab669c02927e1",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/l12.mp3": {
+    "fingerprint": "832f28c14ba2ec38334b06035291d6b01c54ea30baaf2e74de8866fa3c0a1624",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/n3t1-verbal01.mp3": {
+    "fingerprint": "e9ae0b934d44970414740fd41cd3d83aa5caac2fa2ece62fe3d4ab10941086c3",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/n3t2-verbal01.mp3": {
+    "fingerprint": "17e9b02e839c52775cefb6d6a00f1cb45182fbf9262cac050371d1ed78d61b4c",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/n3t3-verbal01.mp3": {
+    "fingerprint": "ac1f36c95cff23f9c142bc780961cfa022f8b6e1feb2b95081b5e179de9ddafc",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l01.mp3": {
+    "fingerprint": "bdda3da36b1785bedf749c2aebf55e0106bc64ab37e32e6cfa3bea223d939fe8",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t2-l02.mp3": {
+    "fingerprint": "c6926ba454e9f429b29212ee187d1be4f8ba95255afc8069f5db42e0f58bce93",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t2-l03.mp3": {
+    "fingerprint": "4fd6c0a9936c24a5e7d7528afd42fe617380d3491810fa2bf0d47fe3aa925dc1",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t2-l04.mp3": {
+    "fingerprint": "789a83ceada7adba2b1c18ca574e03c7240ff486321d89aedf93a394e82def38",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t2-l05.mp3": {
+    "fingerprint": "e84223a4df433365c1938d2b1d2516e90728194544b7a634c88cb7f58c1f35c8",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l06.mp3": {
+    "fingerprint": "bb2d2aab331bf992dacf0834a4b56bcd8891f28916940c83dc7960151c12b267",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l07.mp3": {
+    "fingerprint": "6e4dd0f5dd1e549d9ad78cbbf9261dda6f409d40a861d88b08e6f399884d693f",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l08.mp3": {
+    "fingerprint": "66464e0ef15d2eeb69cfe513d402a5d0fcca79a7b75f9d75f95d85cc629d868d",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l09.mp3": {
+    "fingerprint": "69dfcd68d8d5bab4136686c690e551be743b9cc253abe220466d12ed3a9c665f",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l10.mp3": {
+    "fingerprint": "3ea8d9e14964258849184b44a5502f92f66ee5b80be6d00363ed2ea84c506cef",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t2-l11.mp3": {
+    "fingerprint": "2f47757fe83ae077c86ea277bffa4bd96409d2380e1798044d46fd99d0aaf95d",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t2-l12.mp3": {
+    "fingerprint": "143471040c813e60d52bf3ca1ae06cbd160f49682b27038c3fcbc0b630d2a81f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l01.mp3": {
+    "fingerprint": "bcda2acdc646210e270eabe7a4d336e02dab4eefb405cb8fb5d97d92210b42e3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l02.mp3": {
+    "fingerprint": "02370fab3a8ec1de0883eed3cf20e1a70da4d402da88ea3df42f70fcae59285f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l03.mp3": {
+    "fingerprint": "2fcd293552545c91562cdff15155774ccceea388505bd55ca74e40f297c1ba3d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l04.mp3": {
+    "fingerprint": "a9c784a98a4036b9d04f3b1154d513b0857f6db3d0eb117832af7384b46e15c9",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l05.mp3": {
+    "fingerprint": "48e0355b15dad1124a7f0ba0232268a348c6d50e61b0da97e63598bd37a874b3",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t3-l06.mp3": {
+    "fingerprint": "6721810d478c96c3138338aba1936112aad3e627ca91fe4d02058649e0e65dd4",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t3-l07.mp3": {
+    "fingerprint": "35287978a67b865b72ba61deafac242f030aa7a6a1849246547470d8020bf5fd",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t3-l08.mp3": {
+    "fingerprint": "4490f32a0ac4fca3988ac601724541b83937d28257063e88089398b617ec48eb",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t3-l09.mp3": {
+    "fingerprint": "2f0736deb0c93ed4d2d08b3c8548138e9b5e29b59c1d3661a0682287cb40228a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l10.mp3": {
+    "fingerprint": "f957c96c900e9475f698614d0171121864f578e83cfc4c53517602cb7e2a93b6",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n3/t3-l11.mp3": {
+    "fingerprint": "077661480dd9cf51da6687980e9ca396435f50e8aab450b118de83c920f84129",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n3/t3-l12.mp3": {
+    "fingerprint": "7e134ea9933ff2b4035945a481588067456586bd73db2f60ea6c7bf7b989f612",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l01.mp3": {
+    "fingerprint": "1f9c3036fcb1fe2d93bb6229f93fada204eba0a5d2a37f048981224c951a7230",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l02.mp3": {
+    "fingerprint": "04f588bac54cfd65421af9ceeaf07991f8fba77d831e9290beba9f288ca9f758",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l03.mp3": {
+    "fingerprint": "e699ffe582e4f05be4b43399337a3ed054c0d908c8fce7c8eb94015081188aa1",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l04.mp3": {
+    "fingerprint": "b4a6ca772c482444f85ea6ecc78774a26252221d22ad51132d45098bc104bf46",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/l05.mp3": {
+    "fingerprint": "41ef94d087531765b8b2e0bdbc5f4187d8de79a8789fc1d8c7a7b67fca2a2e64",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l06.mp3": {
+    "fingerprint": "af44c7f78d57ed4796bcf34b19e2acf76c7891545825daca7fd701a8a619c0ce",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l07.mp3": {
+    "fingerprint": "19909a847f3bd50f43226dc9403fe7b645de2a5a3f1335a7718724e5357645ed",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l08.mp3": {
+    "fingerprint": "84fcaafc093963bb69c514a89547a84815e06cfbe0d69e88dd2ce1112ee7fb35",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/l09.mp3": {
+    "fingerprint": "8cfe121753278f61e1bf700074e60e7f0e9a64cf7b8863697fe86ce5d7f4c434",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/l10.mp3": {
+    "fingerprint": "e41736733df8c5a32748dcde1a7c309422b6a6bb1d0c205f62152e182c2a5e7f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/n4t1-verbal01.mp3": {
+    "fingerprint": "e9ae0b934d44970414740fd41cd3d83aa5caac2fa2ece62fe3d4ab10941086c3",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/n4t2-verbal01.mp3": {
+    "fingerprint": "b9fd43243357ac9a49a6e1268d5324980c009e4e2e6978432d5e6dfd28470ea5",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/n4t3-verbal01.mp3": {
+    "fingerprint": "4ba73356322193ced967e6a1644bec495907e3d59e115a4eb336c8f27c6c1ce3",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/t2-l01.mp3": {
+    "fingerprint": "d0bfac4dc97ed29efe843c43c8564b9cd17fcb5c77139ac356d0754e8af4efc3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l02.mp3": {
+    "fingerprint": "5f1835fc41ff5e809a564f7fb4ca9b37adfdec8c38cd46cfd04ac5de58d9680b",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l03.mp3": {
+    "fingerprint": "af70622037f85793d19c80d23d070c16d1a80df9e19443cbb048758204f43a73",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l04.mp3": {
+    "fingerprint": "f80686e9e9422b76c1b2ddfcfee48575fecec1b497f868d8d7fa16a1778b0f8c",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/t2-l05.mp3": {
+    "fingerprint": "fbfdc0ce17d18c6b409bbc3308545b585094bc697fe9199c10cbcced67446e6f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l06.mp3": {
+    "fingerprint": "5bf2f6e7f2e421abc8488fe2cb7a0945bc307672e2d07eca82e7b39c2fe1f205",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l07.mp3": {
+    "fingerprint": "fcabd43c9619d7fb845d5d1bfdc28eba74de1d0cf9bdfc2c85e8f7f1f078e751",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l08.mp3": {
+    "fingerprint": "3ba01192651d83ea1ef314e5e809cffea727a61dabf045ef5f8e18260c801f34",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l09.mp3": {
+    "fingerprint": "9447502652f1d30171a6dc1019ce0de39d8c53bb952cae1fda5c4af64092bed6",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t2-l10.mp3": {
+    "fingerprint": "02062540fa83ddf98c8f687efc2acdb9cfd8f1fec01c6322af8f067ed4a2ad7d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l01.mp3": {
+    "fingerprint": "f25e88d04826c3f09bf4605fc989eace52007796a8584094775b4d7c77faaa50",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l02.mp3": {
+    "fingerprint": "f9e9f436bee4a7b712440283192b96f80459fbaf92dc1047c50be4d7efc58540",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l03.mp3": {
+    "fingerprint": "22e7c936248f250558458dcb295900ca56ec8266aa7b171637f80cd7d153c1cb",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l04.mp3": {
+    "fingerprint": "c6ea19b8336faec1cb016c1263cb7713c84f93a615de264e0826ecccb3cf233a",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/t3-l05.mp3": {
+    "fingerprint": "ba8b3ee8ed15aa5075f3fea29b9063832c8e756b54af60b6c8a8318eb5dfb2f6",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l06.mp3": {
+    "fingerprint": "d29091d24b59a8fc21eb4769c02f025db942fffe05df197803eebb6205d3a85c",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l07.mp3": {
+    "fingerprint": "5d78c0d2cef8aa1d8381fc44ce8ff06db7c9f19f2e17b12fdeccd5cb7a35a9eb",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l08.mp3": {
+    "fingerprint": "877f3e4dd3c776019c1d47d600422cea3cb0e45113607520cc064cbb24b63705",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n4/t3-l09.mp3": {
+    "fingerprint": "2d3448ceca13e4cb98d693b86d420171b5c213336aae785bb788683e38fe8291",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n4/t3-l10.mp3": {
+    "fingerprint": "3a8ec36e434a7e2b5e0d84ca99cb0fa2e9bad258355c44935f5a90115a9272ac",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l01.mp3": {
+    "fingerprint": "e00b12ba807a4b185b94e501bd3ede437e54ff59ffc3bc79abd3b315178c87e3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l02.mp3": {
+    "fingerprint": "ddc460c0e5eadb357cfa957fcf9a41e5cef709374b2aac69c6bad7dfbf0bb8bf",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l03.mp3": {
+    "fingerprint": "8dc9df10957c893a69bae71a4e9c50f96df07d830af7ed7ad465c8806cdbb60f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l04.mp3": {
+    "fingerprint": "8406663ee30eab39b7581248cba2720ffb063cfc1b40e243915d7bc01d6d0e90",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l05.mp3": {
+    "fingerprint": "19aa200d7fd925cfd625b11d3c93638d84d043114d3246182e253ed3669a14e0",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l06.mp3": {
+    "fingerprint": "d6c4e99eb5df99bc6870fccaabc0104ca4c3f93e30f00d5c81697bd24aa8185a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l07.mp3": {
+    "fingerprint": "bb63048c32ac487721472c89393a9dbbd3bf6392a8a7a4dec1759bd525df4e30",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l08.mp3": {
+    "fingerprint": "b6c34c4bd18c0d8e9953432f56ce9fb8f197dd1f045caed78c9f9d6f9e9d8dcd",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l09.mp3": {
+    "fingerprint": "c123d43765118b91e64b9b78c03ba21b0c76cc56da9510728a10ae45711f8e81",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/l10.mp3": {
+    "fingerprint": "ee5680de76a9412b8b8db9d8fb7769c22f9213a6b47cdb2ac89fae130484f5c4",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n5/n5t1-verbal01.mp3": {
+    "fingerprint": "d6e940f80a2fae6355268c023c6aabbb1589e2473f4b43c0c5546bc113fdb4bb",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n5/n5t2-quick01.mp3": {
+    "fingerprint": "c61b46ba3d60561f249890b9aa6cb00a818b503f8e6834c1a3239f355bb67496",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n5/n5t2-verbal01.mp3": {
+    "fingerprint": "17e9b02e839c52775cefb6d6a00f1cb45182fbf9262cac050371d1ed78d61b4c",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n5/n5t3-verbal01.mp3": {
+    "fingerprint": "f0fdb333ac125511c655183e7a3d3f2027c6c8322068e5d336dca9888b05c1c8",
+    "origin": "kokoro-v2"
+  },
+  "assets/audio/model-tests/n5/t2-l01.mp3": {
+    "fingerprint": "bec79196f287a79c1db4dd6e9c47165446f1368a89e34e17aa7d900ce1fb3f26",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l02.mp3": {
+    "fingerprint": "e2c04087cbedb5b4a6ccf4e12ea4dba15779ff18fd7a97874becb9da78fcb499",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l03.mp3": {
+    "fingerprint": "5820819f8bd1735439551eb9c8a8de840d17ff75627c1f254c9f1f7d91bace95",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l04.mp3": {
+    "fingerprint": "1cfe7a9e40c223347f63e635d75d3cd3d1a4a755ced887e15d0bb00471cb8437",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l05.mp3": {
+    "fingerprint": "ed327fb7018fa96330c690a4b865aa7dfa92c5691ed9d106a4c5852e791d40d4",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l06.mp3": {
+    "fingerprint": "3d4ca4eece3305f00c8fea85b18834ed0d791a62089c72ac9a9a714290587e85",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l07.mp3": {
+    "fingerprint": "343c908675c32249c0373530ef1525be73e2473b17548089687fb4a64c4213e3",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l08.mp3": {
+    "fingerprint": "98a68849237b2cadc21bc9cf1dc83405ad3e841a5bf838d831f5f9784b7b199f",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l09.mp3": {
+    "fingerprint": "a41d3ee01cf4ae6452a96c09dd7e736ce6c7116fe3c7561e089d5b813874cde9",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t2-l10.mp3": {
+    "fingerprint": "acf0f93d89c07c6882a0d9e2c03cd017022cd80a8eaf1d13c22cf27c1e5007cc",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l01.mp3": {
+    "fingerprint": "8bac4e5df8659c6e851bc02da934e62a4b817cc998fc467bc2072d2c5c0efd49",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l02.mp3": {
+    "fingerprint": "1d9a6d0864940ea66964ac9ff48b3f9b7fad521c131dc8a841504e413209137a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l03.mp3": {
+    "fingerprint": "ee65f5028e9c4c4c5c63140a6187f604d2e74f71cef7f759f9502ea41bf10b6a",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l04.mp3": {
+    "fingerprint": "6bc321dcb21de708f9bf752be6fadf0eef07b045be409677eb89b74abaee3b17",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l05.mp3": {
+    "fingerprint": "84ffe3c61bef6c2aa757aa657424d9a7397f16e1b89ec5eec3fea45a1c7f5b22",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l06.mp3": {
+    "fingerprint": "94284f1fce0a0d07d8a30f001be76061c3e0c4df7ef6f0d096c9125b88e740b5",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l07.mp3": {
+    "fingerprint": "19aad277884a96fab6db32df8d9a3d942988d864303db94e47174ac813bab5ea",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l08.mp3": {
+    "fingerprint": "267f2bd6cb426891d94f2cc37c9a16af0cae3517e67e24d1b2be1a424833ab4d",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l09.mp3": {
+    "fingerprint": "71740fa59a5030107bc17e05eb8184bb9d238f723fcfd3b02f763279edcf1707",
+    "origin": "original-kokoro-recording"
+  },
+  "assets/audio/model-tests/n5/t3-l10.mp3": {
+    "fingerprint": "fea9e5977848c60cb98561ca6c4ddac3b86e2ef0fdbdea9421b0a2563c9e5ba3",
+    "origin": "kokoro-v2"
+  }
+}

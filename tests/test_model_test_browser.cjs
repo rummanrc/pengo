@@ -31,7 +31,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
     check((await page.locator('.exam-option').count()) === 4, 'four options shown');
-    check((await page.locator('.exam-navcell').count()) === 14, 'navigator shows vocabulary questions');
+    check((await page.locator('.exam-navcell').count()) === 15, 'navigator shows vocabulary questions');
     await page.locator('.exam-option').first().click();
     let s = await state();
     check(s.exams.session && Object.keys(s.exams.session.answers).length === 1, 'answer saved to localStorage immediately');
@@ -55,7 +55,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
       test.sections.forEach((sec, si) => {
         sec.questions.forEach(q => { st.answers[q.id] = q.answer; });
       });
-      st.sectionIndex = test.sections.length - 1;
+      st.sectionIndex = ModelTest.examSections(test).length - 1;
       st.phase = 'sectionDone';
       store.exams.session = ModelTest.normalizeSession(st, test);
       save();
@@ -82,7 +82,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     check((await page.locator('#view').textContent()).includes('N5-2'), 'test 2 intro shows its own title');
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
-    check((await page.locator('.exam-navcell').count()) === 14, 'test 2 navigator shows its vocabulary questions');
+    check((await page.locator('.exam-navcell').count()) === 15, 'test 2 navigator shows its vocabulary questions');
     await page.locator('.exam-option').first().click();
     s = await state();
     check(s.exams.session && s.exams.session.testId === 'model-n5-2', 'test 2 session keyed by its own test id');
@@ -104,7 +104,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     check((await page.locator('#view').textContent()).includes('N3-3'), 'test 3 intro shows its own title');
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
-    check((await page.locator('.exam-navcell').count()) === 15, 'test 3 navigator shows its vocabulary questions');
+    check((await page.locator('.exam-navcell').count()) === 16, 'test 3 navigator shows its vocabulary questions');
     await page.locator('.exam-option').first().click();
     s = await state();
     check(s.exams.session && s.exams.session.testId === 'model-n3-3', 'test 3 session keyed by its own test id');
@@ -113,6 +113,79 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     await page.evaluate(() => go('#/exam'));
     await page.locator('.exam-card[data-test-id="model-n3-3"]').waitFor();
     check((await page.locator('.exam-card[data-test-id="model-n5-3"]').textContent()).includes('Not attempted yet'), 'n5 test 3 card does not inherit other tests history');
+
+    // Content section boundaries do not split a timed paper.
+    await page.evaluate(() => {
+      const test = DB.modelTests.N5[0], st = ModelTest.newSession(test);
+      st.sectionIndex = 1; st.phase = 'running'; st.sectionEndsAt = Date.now() + 2400000;
+      store.exams.session = st; save(); go('#/exam/run');
+    });
+    await page.locator('.exam-option').first().waitFor();
+    check(await page.locator('.exam-navcell').count() === 29, 'grammar and reading share the same N5 paper');
+    await page.locator('[data-nav="16"]').click();
+    check((await page.locator('.exam-passage').textContent()).length > 100, 'reading is accessible in the grammar paper');
+    await page.locator('[data-nav="0"]').click();
+    check((await page.locator('.exam-navcell.current').getAttribute('data-nav')) === '0', 'can return to grammar within the same paper');
+
+    // N1 has two papers and quick-response choices are audible, not printed.
+    await page.evaluate(() => {
+      const test = DB.modelTests.N1[0], st = ModelTest.newSession(test);
+      st.sectionIndex = 1; st.questionIndex = test.sections[3].questions.findIndex(q => q.type === 'quick-response');
+      st.phase = 'running'; st.sectionEndsAt = Date.now() + 3300000;
+      store.exams.session = st; save(); go('#/exam/run');
+    });
+    await page.locator('#examPlay').waitFor();
+    check(await page.locator('.exam-option').count() === 3, 'quick response has three alternatives');
+    check(await page.locator('.exam-option:disabled').count() === 3, 'cannot answer before listening');
+    check(await page.locator('#examPrev').isDisabled(), 'listening cannot rewind to earlier questions');
+    check(await page.locator('#examNext').isDisabled(), 'cannot skip an unplayed listening item');
+    const quick = await page.evaluate(() => {
+      const t = DB.modelTests.N1[0], st = store.exams.session;
+      return t.sections[3].questions[st.questionIndex];
+    });
+    const questionText = await page.locator('.exam-question').textContent();
+    for (const option of quick.options) check(!questionText.includes(option), 'spoken alternative is not leaked into the page');
+    await page.waitForFunction(() => document.querySelector('#examAudio').readyState >= 1);
+    check(await page.locator('#examAudio').evaluate(a => a.duration > 1 && !a.controls), 'recording loads without seek/replay controls');
+    await page.locator('#examPlay').click();
+    check(await page.locator('#examPlay').isDisabled(), 'single-play button locks during playback');
+    await page.locator('#examAudio').evaluate(a => { a.pause(); a.dispatchEvent(new Event('ended')); });
+    check(await page.locator('.exam-option:disabled').count() === 0, 'recording completion unlocks choices');
+    await page.locator('.exam-option').first().click();
+    check(await page.locator('#examPlay').isDisabled(), 'answer selection does not recreate an unlocked player');
+    await page.reload(); await page.waitForFunction(() => DB.loaded); await page.evaluate(() => go('#/exam/run'));
+    await page.locator('#examPlay').waitFor();
+    check(await page.locator('#examPlay').isDisabled(), 'completed recording stays locked after reload');
+
+    // Expired papers are submitted before a saved question can be answered.
+    await page.evaluate(() => {
+      store.exams.session.sectionEndsAt = Date.now() - 1000; save(); go('#/exam/run');
+    });
+    await page.locator('#examNextSection').waitFor();
+    check(await page.locator('.exam-option').count() === 0, 'expired paper does not expose active answer controls');
+
+    // Rendering and storage for N4 use two scoring sections, not a reading veto.
+    await page.evaluate(() => {
+      const t = DB.modelTests.N4[0], answers = {};
+      ModelTest.allQuestions(t).forEach(q => { if(q.section !== 'reading') answers[q.id] = q.answer; });
+      renderExamResults(document.querySelector('#view'), t, answers);
+    });
+    const n4Result = await page.locator('.exam-result').textContent();
+    check(n4Result.includes('Pass estimate') && n4Result.includes('minimum 38'), 'N4 reports the combined minimum and passes despite zero reading');
+    check(!n4Result.includes('Reading 0/60'), 'N4 results do not invent a standalone reading minimum');
+    await page.setViewportSize({width:1280,height:900});
+    await page.screenshot({path:'/tmp/pengo-model-results-desktop.png'});
+    await page.setViewportSize({width:390,height:844});
+    check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'mobile results do not overflow horizontally');
+    await page.screenshot({path:'/tmp/pengo-model-results-mobile.png'});
+
+    await page.evaluate(() => {
+      store.exams.history.push({testId:'model-n5-3',level:'N5',total:50,correct:50,scaledTotal:180,finishedAt:Date.now(),estimatedPass:true});
+      store.exams.session = null; save(); go('#/exam');
+    });
+    await page.locator('.exam-card[data-test-id="model-n5-3"]').waitFor();
+    check((await page.locator('.exam-card[data-test-id="model-n5-3"]').textContent()).includes('Not attempted yet'), 'earlier content scores are excluded from current best/last');
+    check((await page.locator('#view').textContent()).includes('earlier content/scoring version'), 'earlier history is preserved and labelled');
 
     check(errors.length === 0, 'no page errors: ' + errors.join('; '));
     console.log('model-test browser: ' + checks + ' checks passed');

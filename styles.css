@@ -1501,3 +1501,6 @@ input:not([type="checkbox"]):not([type="radio"]), select, textarea,
 .exam-review-options li.correct { font-weight: 700; }
 .exam-review-options li.yours { text-decoration: underline; }
 .exam-transcript { background: var(--bg-soft); border-radius: var(--radius); padding: .6rem .8rem; line-height: 1.9; }
+
+.exam-illustration { display: block; width: min(100%, 480px); height: auto; margin: 1rem auto; border-radius: 12px; }
+.exam-prompt { white-space: pre-line; }

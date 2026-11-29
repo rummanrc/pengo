@@ -154,3 +154,8 @@ Kokoro-82M (model: `hexgrad/Kokoro-82M`, voices `jf_alpha`, `jm_kumo`,
 is licensed under Apache-2.0: <https://huggingface.co/hexgrad/Kokoro-82M>.
 Generation script: `scripts/generate_model_test_audio.py`; see
 `docs/model-tests.md`.
+
+The revision-2 practice questions, expanded reading/listening scripts and
+SVG scenes in `assets/model-tests/` are original Pengo contributions under
+Apache-2.0. Recordings include spoken alternatives where the JLPT-style
+task calls for them; the audio manifest records content fingerprints.

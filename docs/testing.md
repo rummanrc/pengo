@@ -414,3 +414,7 @@ Verified on 2026-10-14: 72 search/stroke, 82 dictionary/detail, 117 exploration 
 The Home hero artwork now centers vertically beside its text instead of sitting at the bottom of the column. The saved-deck Continue learning state was checked at 320/390/480/700/768/1024/1440px in both themes: all 14 layouts keep the mascot within the card and within 1px of the text’s vertical center. Desktop/light and phone/dark screenshots were inspected. The existing Home suite passed 60 checks; `npm test` and diff checks passed.
 
 Docker debug APK assembly succeeded. All 2,514 staged web files match the APK bytes, including all 83 stroke fallback chunks and the final search/detail/credit/mascot changes. Android and iOS assets were refreshed. APK: `dist/pengo-debug.apk`, 23,690,946 bytes (22.59 MiB); SHA-256 `0720d837abd95816a8521c669c8a0e862baf497d852cff7de1fe90a5c6b23c67`. Physical Android-device interaction was not tested.
+
+## JLPT-style practice regression checks
+
+Run `node tests/test_model_test.cjs` (also in `npm test`) and `python3 scripts/validate_model_tests.py`. For full MP3 decoding, run the validator with `--decode` in an environment providing ffmpeg or imageio-ffmpeg. `tests/test_model_test_browser.cjs` checks grouped-paper navigation, listening state, reloads, expiry and scoring UI. See [model-tests](model-tests.md) for setup and content limits.
