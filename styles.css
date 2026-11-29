@@ -1461,3 +1461,16 @@ input:not([type="checkbox"]):not([type="radio"]), select, textarea,
 @media (hover: hover) {
   .learn-subjects .level-card:hover { box-shadow: var(--shadow), inset 0 0 0 1px var(--subject-accent); }
 }
+
+/* The rounded spotlight paints its own backdrop; rectangular shades only block taps. */
+.tour-shade { background: transparent; }
+.tour-ring {
+  border-radius: 14px;
+  box-shadow: 0 0 0 2px var(--card), 0 0 0 100vmax rgb(13 22 48 / 66%);
+}
+.tour-waiting .tour-shade:first-child { background: rgb(13 22 48 / 66%); }
+.card.reminder-nudge { padding-right: 52px; }
+.reminder-nudge > div { min-width: 0; }
+
+/* The spotlight supplies the focus frame for its highlighted control. */
+.tour-open .tour-target:focus-visible { outline: none; }

@@ -27,12 +27,10 @@ function pengoHeroHTML(hasPlan) {
   var stats = practiceStats(), current = practiceSession(), paused = practiceSession('pausedSession');
   var session = [current, paused].find(function (s) { return s && s.config.format === 'recall'; });
   var title = stats.goalMet ? 'Look at you go!' : stats.breakDays >= 2 ? 'Your next chapter starts here.' : hasPlan ? 'Small steps. Big adventures.' : 'Japanese is an adventure.';
-  var subtitle = stats.goalMet ? 'You’ve reached today’s goal. Ready to discover a little more?' : hasPlan ? 'A few words today. A little more confidence tomorrow.' : 'Meet Pengo, your study buddy. Let’s make a little progress together.';
   var href = session ? '#/flashcards?resume=1' : '#/flashcards?daily=1&lv=' + (hasPlan ? store.course.target : 'N5');
-  return '<section class="adventure-hero"><div class="hero-copy"><span class="eyebrow">' + (hasPlan ? esc(courseGreeting()) : 'HELLO, FUTURE YOU') + '</span>' +
-    '<h1>' + title + '</h1><p>' + subtitle + '</p><a class="btn primary hero-start" href="' + href + '">' +
+  return '<section class="adventure-hero"><div class="hero-copy"><h1>' + title + '</h1><a class="btn primary hero-start" href="' + href + '">' +
     (session ? 'Continue learning' : stats.goalMet ? 'Learn more' : 'Start learning') + pengoIcon('arrow') + '</a>' +
-    '<span class="hero-footnote">' + (session ? 'Pick up right where you left off' : stats.goalMet ? 'Another small discovery awaits' : 'Your daily cards, ready when you are') + '</span></div>' +
+    '</div>' +
     '<div class="hero-art"><span class="hero-orbit orbit-one" aria-hidden="true">あ</span><span class="hero-orbit orbit-two" aria-hidden="true">' + pengoIcon('spark') + '</span>' +
     '<img class="hero-pengo" src="assets/pengo-studying.png" width="1254" height="1254" alt="Pengo studying hard, writing in an open notebook"></div></section>';
 }

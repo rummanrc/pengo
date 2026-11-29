@@ -66,6 +66,8 @@ var OnboardingTour = (function () {
     var upper = Math.max(navigation ? 4 : top, r.top - 5), lower = Math.min(height - (navigation ? 4 : bottom), r.bottom + 5);
     if (!sideGuide && !navigation && r.top < panelTop) lower = Math.min(lower, panelTop - 10);
     else if (!sideGuide && !navigation) upper = Math.max(upper, panelTop + ph + 10);
+    var radius = parseFloat(getComputedStyle(target).borderTopLeftRadius) || 0;
+    ring.style.borderRadius = Math.min(Math.max(14, radius + 5), (right - left) / 2, (lower - upper) / 2) + 'px';
     setRect(ring, left, upper, right - left, lower - upper);
     setRect(shades[0], 0, 0, width, upper);
     setRect(shades[1], 0, lower, width, height - lower);
@@ -95,12 +97,12 @@ var OnboardingTour = (function () {
     if (!found) {
       // Route changes replace the view asynchronously. Keep the whole screen
       // covered until the next real target exists, so stray taps cannot grade.
-      ring.hidden = true;
+      ring.hidden = true; root.classList.add('tour-waiting');
       setRect(shades[0], 0, 0, innerWidth, innerHeight);
       shades.slice(1).forEach(function (shade) { setRect(shade, 0, 0, 0, 0); });
       clearTimeout(retry); retry = setTimeout(api.refresh, 80); return;
     }
-    ring.hidden = false;
+    ring.hidden = false; root.classList.remove('tour-waiting');
     if (target !== found || entering) { describe(found); draw(); }
     else position(false);
   }
