@@ -22,7 +22,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     const state = () => page.evaluate(() => JSON.parse(localStorage.getItem(STORE_KEY)));
 
     await route('#/exam');
-    check((await page.locator('.exam-card').count()) === 10, 'ten test cards render (two per level)');
+    check((await page.locator('.exam-card').count()) === 15, 'fifteen test cards render (three per level)');
     check((await page.locator('#view').textContent()).includes('unofficial estimates'), 'honesty label on list page');
 
     // Start the N5 Test 1 and answer the first question of section 1.
@@ -93,6 +93,26 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     await page.locator('.exam-card[data-test-id="model-n5-1"]').waitFor();
     check((await page.locator('.exam-card[data-test-id="model-n5-1"]').textContent()).includes('180/180'), 'test 1 card shows its own best score');
     check((await page.locator('.exam-card[data-test-id="model-n5-2"]').textContent()).includes('Not attempted yet'), 'test 2 card does not inherit test 1 history');
+
+    // Test 3 of another level (N3) starts independently, keyed by its own id.
+    // A Test 2 session is still in progress; abandon it first (the runner
+    // resumes any active session regardless of the ?test= parameter).
+    await page.locator('#examAbandon').click();
+    await page.locator('a[href="#/exam/run?test=model-n3-3"]').waitFor();
+    await page.locator('a[href="#/exam/run?test=model-n3-3"]').click();
+    await page.locator('#examStartSection').waitFor();
+    check((await page.locator('#view').textContent()).includes('N3-3'), 'test 3 intro shows its own title');
+    await page.locator('#examStartSection').click();
+    await page.locator('.exam-option').first().waitFor();
+    check((await page.locator('.exam-navcell').count()) === 15, 'test 3 navigator shows its vocabulary questions');
+    await page.locator('.exam-option').first().click();
+    s = await state();
+    check(s.exams.session && s.exams.session.testId === 'model-n3-3', 'test 3 session keyed by its own test id');
+    check(Object.keys(s.exams.session.answers)[0].startsWith('n3t3-'), 'test 3 answer recorded against a test 3 question');
+    check(s.exams.history.length === 1 && s.exams.history[0].testId === 'model-n5-1', 'starting test 3 does not disturb earlier history');
+    await page.evaluate(() => go('#/exam'));
+    await page.locator('.exam-card[data-test-id="model-n3-3"]').waitFor();
+    check((await page.locator('.exam-card[data-test-id="model-n5-3"]').textContent()).includes('Not attempted yet'), 'n5 test 3 card does not inherit other tests history');
 
     check(errors.length === 0, 'no page errors: ' + errors.join('; '));
     console.log('model-test browser: ' + checks + ' checks passed');

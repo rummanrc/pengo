@@ -2,12 +2,12 @@
 """Validate Pengo model-test data files.
 
 Checks, per level (data/modeltests_n{5..1}.json):
-  * JSON loads, exactly two tests (Test 1 and Test 2), ids
-    model-<level>-1 / model-<level>-2, ModelTest-compatible schema
+  * JSON loads, exactly EXPECTED_TEST_COUNT tests per level, ids
+    model-<level>-1 .. model-<level>-N, ModelTest-compatible schema
     (4 distinct options, answer in range, unique ids/prompts)
   * promised question counts per section, per test
-  * no duplicate prompt/passage/options across Test 1 and Test 2 of a
-    level, and no near-duplicate reading passages across the two tests
+  * no duplicate prompt/passage/options across any pair of tests of a
+    level, and no near-duplicate reading passages across any pair
     (character-bigram Jaccard similarity)
   * listening audio files exist and decode (ffprobe when available)
   * listening transcripts present and non-trivial
@@ -29,6 +29,8 @@ EXPECTED = {
     "N1": {"vocabulary": 18, "grammar": 17, "reading": 23, "listening": 12},
 }
 SECTIONS = ["vocabulary", "grammar", "reading", "listening"]
+# The single place that defines how many tests each level must ship.
+EXPECTED_TEST_COUNT = 3
 NEAR_DUP_THRESHOLD = 0.5
 
 
@@ -54,10 +56,10 @@ def main():
             problems.append("%s: missing %s" % (lv, path))
             continue
         tests = json.loads(path.read_text(encoding="utf-8"))
-        if not (isinstance(tests, list) and len(tests) == 2):
-            problems.append("%s: file must contain exactly two tests" % lv)
+        if not (isinstance(tests, list) and len(tests) == EXPECTED_TEST_COUNT):
+            problems.append("%s: file must contain exactly %d tests" % (lv, EXPECTED_TEST_COUNT))
             continue
-        want_ids = {"model-%s-1" % lv.lower(), "model-%s-2" % lv.lower()}
+        want_ids = {"model-%s-%d" % (lv.lower(), n) for n in range(1, EXPECTED_TEST_COUNT + 1)}
         got_ids = {t.get("id") for t in tests if isinstance(t, dict)}
         if got_ids != want_ids:
             problems.append("%s: test ids %s != %s" % (lv, sorted(got_ids), sorted(want_ids)))
@@ -126,7 +128,7 @@ def main():
             for sid in SECTIONS:
                 if sid not in [s.get("id") for s in test.get("sections", [])]:
                     problems.append("%s/%s: missing section %s" % (lv, tid, sid))
-        # Near-duplicate reading passages across the two tests of a level.
+        # Near-duplicate reading passages across any pair of tests of a level.
         for i in range(len(passages)):
             for j in range(i + 1, len(passages)):
                 if passages[i][0] == passages[j][0]:

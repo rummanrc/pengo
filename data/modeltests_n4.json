@@ -1760,5 +1760,886 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n4-3",
+  "level": "N4",
+  "title": "Pengo Model Test N4-3",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 25,
+    "questions": [
+     {
+      "id": "n4t3-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "「特別」の読み方はどれですか。",
+      "passage": null,
+      "options": [
+       "とくべつ",
+       "とくべち",
+       "どくべつ",
+       "とくぺつ"
+      ],
+      "answer": 0,
+      "explanation": "特別 is read とくべつ (tokubetsu), 'special'."
+     },
+     {
+      "id": "n4t3-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "「失敗」の読み方はどれですか。",
+      "passage": null,
+      "options": [
+       "しつぱい",
+       "しっぱい",
+       "しっばい",
+       "しはい"
+      ],
+      "answer": 1,
+      "explanation": "失敗 is read しっぱい (shippai), 'failure / mistake'."
+     },
+     {
+      "id": "n4t3-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "「意見」の読み方はどれですか。",
+      "passage": null,
+      "options": [
+       "いげん",
+       "いこん",
+       "いけん",
+       "いけい"
+      ],
+      "answer": 2,
+      "explanation": "意見 is read いけん (iken), 'opinion'."
+     },
+     {
+      "id": "n4t3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "「注意」の読み方はどれですか。",
+      "passage": null,
+      "options": [
+       "ちゅうい",
+       "ちゅい",
+       "じゅうい",
+       "ちゅうに"
+      ],
+      "answer": 0,
+      "explanation": "注意 is read ちゅうい (chuui), 'attention / caution'."
+     },
+     {
+      "id": "n4t3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "「必要」の読み方はどれですか。",
+      "passage": null,
+      "options": [
+       "ひちよう",
+       "ひっよう",
+       "ひつよう",
+       "ひつよ"
+      ],
+      "answer": 2,
+      "explanation": "必要 is read ひつよう (hitsuyou), 'necessary'."
+     },
+     {
+      "id": "n4t3-v06",
+      "section": "vocabulary",
+      "type": "orthography",
+      "prompt": "「ていねい」を漢字で書くと、どれですか。",
+      "passage": null,
+      "options": [
+       "低寧",
+       "丁寧",
+       "定寧",
+       "丁年"
+      ],
+      "answer": 1,
+      "explanation": "ていねい 'polite / careful' is written 丁寧."
+     },
+     {
+      "id": "n4t3-v07",
+      "section": "vocabulary",
+      "type": "orthography",
+      "prompt": "「ゆうめい」を漢字で書くと、どれですか。",
+      "passage": null,
+      "options": [
+       "有明",
+       "有名",
+       "勇名",
+       "有命"
+      ],
+      "answer": 1,
+      "explanation": "ゆうめい 'famous' is written 有名."
+     },
+     {
+      "id": "n4t3-v08",
+      "section": "vocabulary",
+      "type": "orthography",
+      "prompt": "「ふべん」を漢字で書くと、どれですか。",
+      "passage": null,
+      "options": [
+       "不変",
+       "不便",
+       "不勉",
+       "付便"
+      ],
+      "answer": 1,
+      "explanation": "ふべん 'inconvenient' is written 不便."
+     },
+     {
+      "id": "n4t3-v09",
+      "section": "vocabulary",
+      "type": "orthography",
+      "prompt": "「しんぱい」を漢字で書くと、どれですか。",
+      "passage": null,
+      "options": [
+       "心倍",
+       "新配",
+       "心敗",
+       "心配"
+      ],
+      "answer": 3,
+      "explanation": "しんぱい 'worry' is written 心配."
+     },
+     {
+      "id": "n4t3-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "お客さんが来る前に、部屋をきれいに（　）。",
+      "passage": null,
+      "options": [
+       "比べました",
+       "片付けました",
+       "調べました",
+       "集めました"
+      ],
+      "answer": 1,
+      "explanation": "片付ける means 'to tidy up'; before guests come, you tidy the room."
+     },
+     {
+      "id": "n4t3-v11",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "最近、この店に来るお客さんが（　）ので、店長は喜んでいます。",
+      "passage": null,
+      "options": [
+       "終わりました",
+       "なくなりました",
+       "増えました",
+       "帰りました"
+      ],
+      "answer": 2,
+      "explanation": "増える means 'to increase'; the manager is happy because customers have increased."
+     },
+     {
+      "id": "n4t3-v12",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "母の誕生日に、花を（　）。",
+      "passage": null,
+      "options": [
+       "送りました",
+       "習いました",
+       "覚えました",
+       "届きました"
+      ],
+      "answer": 0,
+      "explanation": "送る means 'to send'; the speaker sent flowers for Mother's birthday. (届く is intransitive and cannot take 花を.)"
+     },
+     {
+      "id": "n4t3-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「彼は一生懸命働いています。」とだいたい同じ意味の文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼は働くのが嫌いです。",
+       "彼は時々働いています。",
+       "彼はできるだけ頑張って働いています。",
+       "彼は働きながら遊んでいます。"
+      ],
+      "answer": 2,
+      "explanation": "一生懸命 means working as hard as one can, the same as できるだけ頑張って働く."
+     },
+     {
+      "id": "n4t3-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「朝の電車はいつも込んでいます。」とだいたい同じ意味の文はどれですか。",
+      "passage": null,
+      "options": [
+       "朝の電車にはいつも人が多く乗っています。",
+       "朝の電車はいつも速いです。",
+       "朝の電車には誰も乗っていません。",
+       "朝の電車はいつも遅れます。"
+      ],
+      "answer": 0,
+      "explanation": "込む means 'to be crowded'; the morning train always has many people on it."
+     },
+     {
+      "id": "n4t3-v15",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "「試験の前に復習をしました。」とだいたい同じ意味の文はどれですか。",
+      "passage": null,
+      "options": [
+       "試験の前に、新しいことを勉強しました。",
+       "試験の前に、何も勉強しませんでした。",
+       "試験の前に、試験を受けました。",
+       "試験の前に、習ったことをもう一度勉強しました。"
+      ],
+      "answer": 3,
+      "explanation": "復習 means reviewing what you have already learned, i.e. studying learned material once more."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 25,
+    "questions": [
+     {
+      "id": "n4t3-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "このボタンを押す（　）、ドアが開きます。",
+      "passage": null,
+      "options": [
+       "を",
+       "と",
+       "に",
+       "へ"
+      ],
+      "answer": 1,
+      "explanation": "Dictionary form + と expresses an automatic result: 'when you press this button, the door opens'."
+     },
+     {
+      "id": "n4t3-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "日本へ留学する（　）、今からお金を貯めたほうがいいです。",
+      "passage": null,
+      "options": [
+       "ても",
+       "ながら",
+       "なら",
+       "のに"
+      ],
+      "answer": 2,
+      "explanation": "Plain form + なら gives advice for a hypothetical case: if you are going to study in Japan, start saving now. ながら (while) would contradict saving before you go."
+     },
+     {
+      "id": "n4t3-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "さあ、みんなで（　）。",
+      "passage": null,
+      "options": [
+       "食べた",
+       "食べる",
+       "食べて",
+       "食べよう"
+      ],
+      "answer": 3,
+      "explanation": "食べよう is the volitional form, used here as an invitation: 'let's eat'."
+     },
+     {
+      "id": "n4t3-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "私は来年、運転免許を取ろう（　）。",
+      "passage": null,
+      "options": [
+       "と思っています",
+       "と聞きました",
+       "と書きました",
+       "と読みました"
+      ],
+      "answer": 0,
+      "explanation": "Volitional form + と思う expresses an intention the speaker is considering: 取ろうと思っています."
+     },
+     {
+      "id": "n4t3-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "先生：この書類は明日でもいいですよ。今日は出さ（　）。",
+      "passage": null,
+      "options": [
+       "なければなりません",
+       "なくてもいいです",
+       "てはいけません",
+       "なければいけません"
+      ],
+      "answer": 1,
+      "explanation": "Verb-なく + てもいい means 'do not have to'; since tomorrow is fine, the student need not hand it in today."
+     },
+     {
+      "id": "n4t3-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "学生：ここに荷物を置いて（　）。先生：はい、どうぞ。",
+      "passage": null,
+      "options": [
+       "はいけませんか",
+       "なければなりませんか",
+       "もいいですか",
+       "たことがありますか"
+      ],
+      "answer": 2,
+      "explanation": "Verb-て + もいいですか asks permission: 'may I leave my luggage here?', which the teacher grants."
+     },
+     {
+      "id": "n4t3-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "辞書で調べて（　）、意味が分かりませんでした。",
+      "passage": null,
+      "options": [
+       "は",
+       "に",
+       "も",
+       "を"
+      ],
+      "answer": 2,
+      "explanation": "Verb-て + も expresses concession: 'even though I looked it up in the dictionary, I still did not understand'."
+     },
+     {
+      "id": "n4t3-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "急に空が暗くなって、雨が降り（　）。まだ止みません。",
+      "passage": null,
+      "options": [
+       "すぎました",
+       "にくかったです",
+       "終わりました",
+       "始めました"
+      ],
+      "answer": 3,
+      "explanation": "Verb stem + 始める means 'start to do': it started raining and has not stopped yet."
+     },
+     {
+      "id": "n4t3-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "3週間かかって、この長い本をやっと読み（　）。",
+      "passage": null,
+      "options": [
+       "終わりました",
+       "始めました",
+       "かけました",
+       "なさいました"
+      ],
+      "answer": 0,
+      "explanation": "Verb stem + 終わる means 'finish doing': after three weeks the speaker finally finished reading the long book (やっと)."
+     },
+     {
+      "id": "n4t3-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "私は妹に誕生日のプレゼントを（　）。妹は「ありがとう」と言いました。",
+      "passage": null,
+      "options": [
+       "くれました",
+       "もらいました",
+       "あげました",
+       "くださいました"
+      ],
+      "answer": 2,
+      "explanation": "When the speaker gives something to someone else, あげる is used: 私は妹にプレゼントをあげました."
+     },
+     {
+      "id": "n4t3-g11",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "急いでいて、大切な書類を家に忘れて（　）。",
+      "passage": null,
+      "options": [
+       "くれました",
+       "しまいました",
+       "もらいました",
+       "あげました"
+      ],
+      "answer": 1,
+      "explanation": "Verb-て + しまう expresses a regrettable completion: the speaker unfortunately left the important documents at home."
+     },
+     {
+      "id": "n4t3-g12",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "試験に遅れた（　）、試験は受けられません。",
+      "passage": null,
+      "options": [
+       "前は",
+       "中は",
+       "あいだは",
+       "場合は"
+      ],
+      "answer": 3,
+      "explanation": "Plain form + 場合は means in the case that...: if you are late for the exam, you cannot take it."
+     },
+     {
+      "id": "n4t3-g13",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この店ではカードは使えません。現金（　）使えません。",
+      "passage": null,
+      "options": [
+       "だけ",
+       "ほど",
+       "しか",
+       "まで"
+      ],
+      "answer": 2,
+      "explanation": "しか + negative means 'only': at this shop you can use only cash (and cards cannot be used)."
+     },
+     {
+      "id": "n4t3-g14",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「とか」を使った正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "週末はとか買い物、映画とかを見に行きます。",
+       "週末は買い物とか映画とかを見に行きます。",
+       "週末は買い物を見に行きますとか映画とか。",
+       "週末はとか映画、買い物とかを見に行きますかとか。"
+      ],
+      "answer": 1,
+      "explanation": "Noun + とか + noun + とか lists examples: 週末は買い物とか映画とかを見に行きます."
+     },
+     {
+      "id": "n4t3-g15",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「ずつ」を使った正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "学生が教室に一人入りましたずつ。",
+       "学生がずつ一人教室に入りました。",
+       "学生が一人ずつ教室に入りました。",
+       "学生が教室にずつ一人入りました。"
+      ],
+      "answer": 2,
+      "explanation": "Number + counter + ずつ means 'each / one by one': 学生が一人ずつ教室に入りました."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n4t3-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "文化祭はいつありますか。",
+      "passage": "みなさんへ\nひまわり高校の文化祭のお知らせです。今年の文化祭は11月3日の日曜日、午前9時から午後3時までです。体育館では、午前10時から学生の合唱とダンスがあります。3階の教室では、学生が作った絵を見ることができます。食べ物の店は校庭にあります。食べ物を買う時は、入り口で売っている200円の券が必要です。文化祭は無料で、誰でも入ることができます。雨の時は、食べ物の店は1階の食堂に移ります。車では来ないでください。学校の近くに車を止める場所がありません。",
+      "options": [
+       "11月3日の土曜日、午前9時から午後3時まで",
+       "11月3日の日曜日、午前9時から午後3時まで",
+       "11月3日の日曜日、午前10時から午後3時まで",
+       "11月13日の日曜日、午前9時から午後3時まで"
+      ],
+      "answer": 1,
+      "explanation": "The notice says the festival is on Sunday, November 3, from 9 a.m. to 3 p.m."
+     },
+     {
+      "id": "n4t3-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "合唱とダンスはどこでありますか。",
+      "passage": "みなさんへ\nひまわり高校の文化祭のお知らせです。今年の文化祭は11月3日の日曜日、午前9時から午後3時までです。体育館では、午前10時から学生の合唱とダンスがあります。3階の教室では、学生が作った絵を見ることができます。食べ物の店は校庭にあります。食べ物を買う時は、入り口で売っている200円の券が必要です。文化祭は無料で、誰でも入ることができます。雨の時は、食べ物の店は1階の食堂に移ります。車では来ないでください。学校の近くに車を止める場所がありません。",
+      "options": [
+       "校庭",
+       "3階の教室",
+       "体育館",
+       "1階の食堂"
+      ],
+      "answer": 2,
+      "explanation": "The singing and dancing take place in the gymnasium from 10 a.m."
+     },
+     {
+      "id": "n4t3-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "食べ物を買いたい人は、まず何をしなければなりませんか。",
+      "passage": "みなさんへ\nひまわり高校の文化祭のお知らせです。今年の文化祭は11月3日の日曜日、午前9時から午後3時までです。体育館では、午前10時から学生の合唱とダンスがあります。3階の教室では、学生が作った絵を見ることができます。食べ物の店は校庭にあります。食べ物を買う時は、入り口で売っている200円の券が必要です。文化祭は無料で、誰でも入ることができます。雨の時は、食べ物の店は1階の食堂に移ります。車では来ないでください。学校の近くに車を止める場所がありません。",
+      "options": [
+       "入り口で200円の券を買わなければなりません",
+       "校庭で店を探さなければなりません",
+       "体育館で名前を書かなければなりません",
+       "食堂で席を予約しなければなりません"
+      ],
+      "answer": 0,
+      "explanation": "To buy food you first need a 200-yen ticket, sold at the entrance."
+     },
+     {
+      "id": "n4t3-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "雨の時、食べ物の店はどうなりますか。",
+      "passage": "みなさんへ\nひまわり高校の文化祭のお知らせです。今年の文化祭は11月3日の日曜日、午前9時から午後3時までです。体育館では、午前10時から学生の合唱とダンスがあります。3階の教室では、学生が作った絵を見ることができます。食べ物の店は校庭にあります。食べ物を買う時は、入り口で売っている200円の券が必要です。文化祭は無料で、誰でも入ることができます。雨の時は、食べ物の店は1階の食堂に移ります。車では来ないでください。学校の近くに車を止める場所がありません。",
+      "options": [
+       "文化祭は中止になります",
+       "店は校庭に残ります",
+       "店の値段が高くなります",
+       "店は1階の食堂に移ります"
+      ],
+      "answer": 3,
+      "explanation": "If it rains, the food stalls move to the first-floor cafeteria."
+     },
+     {
+      "id": "n4t3-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "文化祭について、正しいものはどれですか。",
+      "passage": "みなさんへ\nひまわり高校の文化祭のお知らせです。今年の文化祭は11月3日の日曜日、午前9時から午後3時までです。体育館では、午前10時から学生の合唱とダンスがあります。3階の教室では、学生が作った絵を見ることができます。食べ物の店は校庭にあります。食べ物を買う時は、入り口で売っている200円の券が必要です。文化祭は無料で、誰でも入ることができます。雨の時は、食べ物の店は1階の食堂に移ります。車では来ないでください。学校の近くに車を止める場所がありません。",
+      "options": [
+       "車で行くのが便利です",
+       "入るのにお金がかかります",
+       "誰でも入ることができます",
+       "絵は校庭で見ます"
+      ],
+      "answer": 2,
+      "explanation": "The festival is free and anyone may enter; cars are discouraged because there is no parking."
+     },
+     {
+      "id": "n4t3-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ポチは毎朝何時にこの人を起こしますか。",
+      "passage": "私は今年から犬を飼い始めました。名前はポチで、まだ生まれて8か月です。ポチはとても元気で、毎朝私を5時に起こします。朝と夕方、近くの公園へ散歩に連れて行きます。散歩は1回20分ぐらいです。ご飯は朝と夜の2回あげます。ポチはボールで遊ぶのが大好きで、私がボールを投げると、すぐ持って来ます。世話は少し大変ですが、ポチは家族のようです。来月、初めて動物の病院へ連れて行って、体の具合を見てもらう予定です。",
+      "options": [
+       "6時",
+       "5時",
+       "8時",
+       "7時"
+      ],
+      "answer": 1,
+      "explanation": "Pochi wakes the writer at 5 a.m. every morning."
+     },
+     {
+      "id": "n4t3-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ポチの散歩について、正しいものはどれですか。",
+      "passage": "私は今年から犬を飼い始めました。名前はポチで、まだ生まれて8か月です。ポチはとても元気で、毎朝私を5時に起こします。朝と夕方、近くの公園へ散歩に連れて行きます。散歩は1回20分ぐらいです。ご飯は朝と夜の2回あげます。ポチはボールで遊ぶのが大好きで、私がボールを投げると、すぐ持って来ます。世話は少し大変ですが、ポチは家族のようです。来月、初めて動物の病院へ連れて行って、体の具合を見てもらう予定です。",
+      "options": [
+       "朝だけ、公園へ行きます",
+       "1回1時間ぐらいです",
+       "朝と夕方、公園へ行き、1回20分ぐらいです",
+       "夜だけ、川のそばへ行きます"
+      ],
+      "answer": 2,
+      "explanation": "Pochi is taken to the nearby park in the morning and evening, about 20 minutes each time."
+     },
+     {
+      "id": "n4t3-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ポチはご飯をいつ食べますか。",
+      "passage": "私は今年から犬を飼い始めました。名前はポチで、まだ生まれて8か月です。ポチはとても元気で、毎朝私を5時に起こします。朝と夕方、近くの公園へ散歩に連れて行きます。散歩は1回20分ぐらいです。ご飯は朝と夜の2回あげます。ポチはボールで遊ぶのが大好きで、私がボールを投げると、すぐ持って来ます。世話は少し大変ですが、ポチは家族のようです。来月、初めて動物の病院へ連れて行って、体の具合を見てもらう予定です。",
+      "options": [
+       "朝に1回だけ",
+       "朝と夜の2回",
+       "昼と夜の2回",
+       "夕方に1回だけ"
+      ],
+      "answer": 1,
+      "explanation": "Pochi is fed twice a day, in the morning and at night."
+     },
+     {
+      "id": "n4t3-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "来月、この人はポチをどうする予定ですか。",
+      "passage": "私は今年から犬を飼い始めました。名前はポチで、まだ生まれて8か月です。ポチはとても元気で、毎朝私を5時に起こします。朝と夕方、近くの公園へ散歩に連れて行きます。散歩は1回20分ぐらいです。ご飯は朝と夜の2回あげます。ポチはボールで遊ぶのが大好きで、私がボールを投げると、すぐ持って来ます。世話は少し大変ですが、ポチは家族のようです。来月、初めて動物の病院へ連れて行って、体の具合を見てもらう予定です。",
+      "options": [
+       "友達にあげる予定です",
+       "公園に連れて行く予定です",
+       "ボールで遊ぶ予定です",
+       "動物の病院へ連れて行く予定です"
+      ],
+      "answer": 3,
+      "explanation": "Next month the writer plans to take Pochi to an animal hospital for the first time to have his health checked."
+     },
+     {
+      "id": "n4t3-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この人の町まで、家からどのくらいかかりますか。",
+      "passage": "先週の土曜日、私は家族と温泉へ行きました。家から電車で2時間ぐらいの山の中の町です。町に着いた時は、雪が降っていました。旅館の温泉は外にもあって、私は雪を見ながら入りました。夜ご飯は町の魚や野菜を使った料理で、とてもおいしかったです。次の日の朝、父と町の小さな市場へ行きました。母へのお土産に、地元の甘いお菓子を買いました。帰りの電車ではみんな疲れて寝てしまいましたが、楽しい旅行でした。",
+      "options": [
+       "電車で1時間ぐらい",
+       "車で2時間ぐらい",
+       "電車で2時間ぐらい",
+       "バスで3時間ぐらい"
+      ],
+      "answer": 2,
+      "explanation": "The onsen town is about two hours from home by train."
+     },
+     {
+      "id": "n4t3-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "町に着いた時、天気はどうでしたか。",
+      "passage": "先週の土曜日、私は家族と温泉へ行きました。家から電車で2時間ぐらいの山の中の町です。町に着いた時は、雪が降っていました。旅館の温泉は外にもあって、私は雪を見ながら入りました。夜ご飯は町の魚や野菜を使った料理で、とてもおいしかったです。次の日の朝、父と町の小さな市場へ行きました。母へのお土産に、地元の甘いお菓子を買いました。帰りの電車ではみんな疲れて寝てしまいましたが、楽しい旅行でした。",
+      "options": [
+       "晴れていました",
+       "雨が降っていました",
+       "風が強かったです",
+       "雪が降っていました"
+      ],
+      "answer": 3,
+      "explanation": "When they arrived in the town, snow was falling."
+     },
+     {
+      "id": "n4t3-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この人について、正しいものはどれですか。",
+      "passage": "先週の土曜日、私は家族と温泉へ行きました。家から電車で2時間ぐらいの山の中の町です。町に着いた時は、雪が降っていました。旅館の温泉は外にもあって、私は雪を見ながら入りました。夜ご飯は町の魚や野菜を使った料理で、とてもおいしかったです。次の日の朝、父と町の小さな市場へ行きました。母へのお土産に、地元の甘いお菓子を買いました。帰りの電車ではみんな疲れて寝てしまいましたが、楽しい旅行でした。",
+      "options": [
+       "外の温泉で雪を見ながら入りました",
+       "夜ご飯は食べませんでした",
+       "一人で旅行しました",
+       "お土産は買わなかったです"
+      ],
+      "answer": 0,
+      "explanation": "The writer bathed in the outdoor onsen while watching the snow."
+     },
+     {
+      "id": "n4t3-r13",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "公園を掃除する活動は、いつありますか。",
+      "passage": "私たちの学校では、毎月第一日曜日に、近くの公園を掃除する活動があります。朝8時に公園の入り口に集まって、1時間ぐらいごみを集めたり、花に水をやったりします。参加したい人は、手袋とごみを入れる袋を持って来てください。先月は学生と先生と地域の人を合わせて、30人ぐらい集まりました。この活動は3年前に始まりました。公園がきれいになると、地域の人に「ありがとう」と言ってもらえるので、うれしいです。誰でも参加できますから、興味がある人は学校の事務所に知らせてください。",
+      "options": [
+       "毎週日曜日の朝8時",
+       "毎月第一日曜日の朝8時",
+       "毎月第一土曜日の朝9時",
+       "毎週土曜日の朝8時"
+      ],
+      "answer": 1,
+      "explanation": "The park-cleaning activity is held on the first Sunday of every month, gathering at 8 a.m."
+     },
+     {
+      "id": "n4t3-r14",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "参加したい人は何を持って来なければなりませんか。",
+      "passage": "私たちの学校では、毎月第一日曜日に、近くの公園を掃除する活動があります。朝8時に公園の入り口に集まって、1時間ぐらいごみを集めたり、花に水をやったりします。参加したい人は、手袋とごみを入れる袋を持って来てください。先月は学生と先生と地域の人を合わせて、30人ぐらい集まりました。この活動は3年前に始まりました。公園がきれいになると、地域の人に「ありがとう」と言ってもらえるので、うれしいです。誰でも参加できますから、興味がある人は学校の事務所に知らせてください。",
+      "options": [
+       "手袋と水筒",
+       "ごみと袋",
+       "手袋と、ごみを入れる袋",
+       "花と水"
+      ],
+      "answer": 2,
+      "explanation": "Participants must bring gloves and a bag for rubbish."
+     },
+     {
+      "id": "n4t3-r15",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "この活動について、正しいものはどれですか。",
+      "passage": "私たちの学校では、毎月第一日曜日に、近くの公園を掃除する活動があります。朝8時に公園の入り口に集まって、1時間ぐらいごみを集めたり、花に水をやったりします。参加したい人は、手袋とごみを入れる袋を持って来てください。先月は学生と先生と地域の人を合わせて、30人ぐらい集まりました。この活動は3年前に始まりました。公園がきれいになると、地域の人に「ありがとう」と言ってもらえるので、うれしいです。誰でも参加できますから、興味がある人は学校の事務所に知らせてください。",
+      "options": [
+       "3年前に始まって、誰でも参加できます",
+       "学生だけが参加できます",
+       "先月は10人ぐらい集まりました",
+       "地域の人は来ません"
+      ],
+      "answer": 0,
+      "explanation": "The activity began three years ago and anyone can join; about 30 people came last month."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n4t3-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は荷物をどうやって送ることにしましたか。",
+      "passage": null,
+      "options": [
+       "飛行機便で送ります",
+       "速達で送ります",
+       "送らないことにします",
+       "船便で送ります"
+      ],
+      "answer": 3,
+      "explanation": "The woman chooses the cheaper boat mail, which takes about two weeks.",
+      "transcript": "女：すみません、この荷物をアメリカへ送りたいんですが。\n郵便局の人：はい。飛行機便なら5日ぐらいで届きますが、3,000円かかります。船便は2週間ぐらいかかりますが、1,500円です。\n女：急ぎませんから、安い船便でお願いします。",
+      "audio": "assets/audio/model-tests/n4/t3-l01.mp3"
+     },
+     {
+      "id": "n4t3-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "バス停はどうなりますか。",
+      "passage": null,
+      "options": [
+       "今日から使えません",
+       "100メートル先へ移ります",
+       "駅の前に移ります",
+       "来月なくなります"
+      ],
+      "answer": 1,
+      "explanation": "Because of roadworks, the bus stop moves 100 metres ahead from tomorrow.",
+      "transcript": "アナウンス：バスをご利用のみなさんにお知らせします。明日から、道路の工事のため、このバス停は100メートル先へ移ります。バスの時間は変わりません。",
+      "audio": "assets/audio/model-tests/n4/t3-l02.mp3"
+     },
+     {
+      "id": "n4t3-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は母に何をあげることにしましたか。",
+      "passage": null,
+      "options": [
+       "お菓子",
+       "ケーキ",
+       "花",
+       "本"
+      ],
+      "answer": 2,
+      "explanation": "Since their mother cannot eat many sweet things, they decide on flowers.",
+      "transcript": "男：母の誕生日、何をあげようか。ケーキはどう。\n女：お母さんは甘い物をあまり食べられないから、花がいいと思うよ。\n男：そうだね。じゃあ、花にしよう。",
+      "audio": "assets/audio/model-tests/n4/t3-l03.mp3"
+     },
+     {
+      "id": "n4t3-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は何と答えますか。一番いい答えを選んでください。",
+      "passage": null,
+      "options": [
+       "はい、重いです。",
+       "重そうですね。",
+       "ありがとうございます。お願いします。",
+       "荷物はあちらです。"
+      ],
+      "answer": 2,
+      "explanation": "ありがとうございます。お願いします is the natural reply accepting the offer to carry the bag; はい、重いです only confirms it is heavy and does not answer the offer.",
+      "transcript": "男：荷物、重そうですね。持ちましょうか。",
+      "audio": "assets/audio/model-tests/n4/t3-l04.mp3"
+     },
+     {
+      "id": "n4t3-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は病院の予約をいつに変えましたか。",
+      "passage": null,
+      "options": [
+       "木曜日の午前10時",
+       "水曜日の午前10時",
+       "木曜日の午後2時",
+       "金曜日の午前10時"
+      ],
+      "answer": 0,
+      "explanation": "Wednesday is full, so the woman changes her check-up appointment to Thursday at 10 a.m.",
+      "transcript": "女：すみません、来週の水曜日の健診の予約を変えたいんですが。\n受付：水曜日は午前中がいっぱいです。木曜日の午前10時はいかがですか。\n女：木曜日なら大丈夫です。午前10時にお願いします。",
+      "audio": "assets/audio/model-tests/n4/t3-l05.mp3"
+     },
+     {
+      "id": "n4t3-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "運動会が雨の時はどうなりますか。",
+      "passage": null,
+      "options": [
+       "体育館でします",
+       "中止になります",
+       "学校で勉強します",
+       "月曜日にします"
+      ],
+      "answer": 3,
+      "explanation": "The teacher says that if it rains, the sports day will be held on Monday instead.",
+      "transcript": "先生：土曜日は運動会です。帽子と水筒を忘れないでください。雨の時は、月曜日に運動会をしますから、土曜日は普通の授業です。",
+      "audio": "assets/audio/model-tests/n4/t3-l06.mp3"
+     },
+     {
+      "id": "n4t3-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は荷物をいつ受け取ることにしましたか。",
+      "passage": null,
+      "options": [
+       "今日の夜7時から9時の間",
+       "明日の朝",
+       "今日の昼12時",
+       "明日の夜"
+      ],
+      "answer": 0,
+      "explanation": "The man was out, so he asks for redelivery this evening between 7 and 9.",
+      "transcript": "男：すみません、今日、荷物が届く予定でしたが、出かけていて受け取れませんでした。\n配達の人：では、今夜もう一度お持ちします。何時ごろがよろしいですか。\n男：夜7時から9時の間なら家にいます。その時間にお願いします。",
+      "audio": "assets/audio/model-tests/n4/t3-l07.mp3"
+     },
+     {
+      "id": "n4t3-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の言葉に、男の人は何と言いますか。一番いい答えを選んでください。",
+      "passage": null,
+      "options": [
+       "お先に失礼します。",
+       "大丈夫ですよ。私も今来たところです。",
+       "いってらっしゃい。",
+       "お帰りなさい。"
+      ],
+      "answer": 1,
+      "explanation": "大丈夫ですよ。私も今来たところです is the natural reassuring reply to an apology for being late.",
+      "transcript": "女：ごめんなさい、遅くなりました。長く待ちましたか。",
+      "audio": "assets/audio/model-tests/n4/t3-l08.mp3"
+     },
+     {
+      "id": "n4t3-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は週末、どうやって京都へ行きますか。",
+      "passage": null,
+      "options": [
+       "バスで土曜日の夜に行きます",
+       "車で日曜日に行きます",
+       "新幹線で土曜日の朝に行きます",
+       "飛行機で土曜日の朝に行きます"
+      ],
+      "answer": 2,
+      "explanation": "The woman will take the shinkansen to Kyoto on Saturday morning to visit her grandmother.",
+      "transcript": "女：週末、京都の祖母の家へ行くんです。\n男：車で行くんですか。\n女：いいえ、土曜日の朝、新幹線で行きます。日曜日の夜に帰ります。",
+      "audio": "assets/audio/model-tests/n4/t3-l09.mp3"
+     },
+     {
+      "id": "n4t3-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "冬のコートはどのくらい安くなりますか。",
+      "passage": null,
+      "options": [
+       "半額になります",
+       "10パーセント安くなります",
+       "1,000円安くなります",
+       "30パーセント安くなります"
+      ],
+      "answer": 3,
+      "explanation": "The store announcement says winter coats are 30 percent cheaper today.",
+      "transcript": "アナウンス：本日はセールの日です。3階では、冬のコートが30パーセント安くなっています。地下では食べ物も安く売っています。お店は夜8時まで開いています。",
+      "audio": "assets/audio/model-tests/n4/t3-l10.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]

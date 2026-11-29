@@ -1610,5 +1610,811 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n5-3",
+  "level": "N5",
+  "title": "Pengo Model Test N5-3",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 20,
+    "questions": [
+     {
+      "id": "n5t3-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "病院 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "びょういん",
+       "びょいん",
+       "へいきん",
+       "びょうえん"
+      ],
+      "answer": 0,
+      "explanation": "病院 is read びょういん (byouin), meaning hospital."
+     },
+     {
+      "id": "n5t3-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "銀行 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "ぎんごう",
+       "ぎんこう",
+       "きんこう",
+       "ぎんきょう"
+      ],
+      "answer": 1,
+      "explanation": "銀行 is read ぎんこう (ginkou), meaning bank."
+     },
+     {
+      "id": "n5t3-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "映画 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "えいか",
+       "えいがく",
+       "えいが",
+       "えが"
+      ],
+      "answer": 2,
+      "explanation": "映画 is read えいが (eiga), meaning movie."
+     },
+     {
+      "id": "n5t3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "会社 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "かいさ",
+       "がいしゃ",
+       "かいしょ",
+       "かいしゃ"
+      ],
+      "answer": 3,
+      "explanation": "会社 is read かいしゃ (kaisha), meaning company."
+     },
+     {
+      "id": "n5t3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "自転車 の よみかたは どれですか。",
+      "passage": null,
+      "options": [
+       "じてんしゃ",
+       "じでんしゃ",
+       "じてんちゃ",
+       "しでんしゃ"
+      ],
+      "answer": 0,
+      "explanation": "自転車 is read じてんしゃ (jitensha), meaning bicycle."
+     },
+     {
+      "id": "n5t3-v06",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "友達から ＿＿＿を もらいました。部屋に かざると、いい 匂いが します。",
+      "passage": null,
+      "options": [
+       "時計",
+       "花",
+       "切符",
+       "傘"
+      ],
+      "answer": 1,
+      "explanation": "Flowers (花) are displayed in a room and smell nice; a clock, ticket and umbrella have no scent."
+     },
+     {
+      "id": "n5t3-v07",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "机の 上に ノートと ＿＿＿が あります。字を 書く ときに 使います。",
+      "passage": null,
+      "options": [
+       "時計",
+       "椅子",
+       "鉛筆",
+       "鞄"
+      ],
+      "answer": 2,
+      "explanation": "You use a pencil (鉛筆, えんぴつ) to write characters."
+     },
+     {
+      "id": "n5t3-v08",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "コーヒーに ＿＿＿を 入れます。甘く なります。",
+      "passage": null,
+      "options": [
+       "塩",
+       "水",
+       "お茶",
+       "砂糖"
+      ],
+      "answer": 3,
+      "explanation": "Sugar (砂糖) makes coffee sweet; salt would make it salty and water/tea would not sweeten it."
+     },
+     {
+      "id": "n5t3-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "朝御飯の あと、＿＿＿を みがきます。",
+      "passage": null,
+      "options": [
+       "歯",
+       "顔",
+       "手",
+       "髪"
+      ],
+      "answer": 0,
+      "explanation": "After a meal you brush your teeth: 歯 (は) を みがきます. 顔/手 are washed (洗う) and 髪 is not 磨く."
+     },
+     {
+      "id": "n5t3-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "＿＿＿に 乗ります。運転手さんが 運転しますから、自分で 運転しません。町の中を 走ります。",
+      "passage": null,
+      "options": [
+       "自転車",
+       "タクシー",
+       "船",
+       "飛行機"
+      ],
+      "answer": 1,
+      "explanation": "A taxi (タクシー) has a driver (運転手) who drives for you; you ride a bicycle yourself."
+     },
+     {
+      "id": "n5t3-v11",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "この 公園は 広いです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "狭いです",
+       "狭くないです",
+       "新しいです",
+       "遠いです"
+      ],
+      "answer": 1,
+      "explanation": "広い (ひろい, wide/spacious) is closest to 狭くない, 'not narrow'."
+     },
+     {
+      "id": "n5t3-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "今日は とても 暑いです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "寒いです",
+       "気温が とても 高いです",
+       "冷たいです",
+       "涼しいです"
+      ],
+      "answer": 1,
+      "explanation": "とても暑い means the temperature is very high: 気温がとても高いです."
+     },
+     {
+      "id": "n5t3-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "今日は 涼しいです。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "暑いです",
+       "寒いです",
+       "暑くなくて 気持ちいいです",
+       "冷たいです"
+      ],
+      "answer": 2,
+      "explanation": "涼しい is pleasantly cool: not hot and comfortable (暑くなくて気持ちいい)."
+     },
+     {
+      "id": "n5t3-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "祖父は とても 元気です。いちばん 近い 意味は どれですか。",
+      "passage": null,
+      "options": [
+       "病気です",
+       "疲れています",
+       "眠いです",
+       "体の 調子が とても いいです"
+      ],
+      "answer": 3,
+      "explanation": "元気 here means in very good physical condition: 体の調子がとてもいいです."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 20,
+    "questions": [
+     {
+      "id": "n5t3-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは 明日 東京 ＿＿＿ 行きます。",
+      "passage": null,
+      "options": [
+       "を",
+       "が",
+       "へ",
+       "は"
+      ],
+      "answer": 2,
+      "explanation": "へ marks direction of movement with 行きます. に is not offered, and を/が/は cannot mark the destination here."
+     },
+     {
+      "id": "n5t3-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは 図書館 ＿＿＿ 本を 読みます。",
+      "passage": null,
+      "options": [
+       "に",
+       "へ",
+       "を",
+       "で"
+      ],
+      "answer": 3,
+      "explanation": "で marks the place where an action (読む) happens: 図書館で読みます."
+     },
+     {
+      "id": "n5t3-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "かばんの 中に 本 ＿＿＿ ノートだけが あります。他の ものは ありません。",
+      "passage": null,
+      "options": [
+       "と",
+       "や",
+       "を",
+       "へ"
+      ],
+      "answer": 0,
+      "explanation": "と lists items completely; だけ and 'there is nothing else' rule out や, which implies unlisted items also exist."
+     },
+     {
+      "id": "n5t3-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは 毎朝 この 道 ＿＿＿ 歩きます。",
+      "passage": null,
+      "options": [
+       "は",
+       "と",
+       "を",
+       "も"
+      ],
+      "answer": 2,
+      "explanation": "を marks the route traversed with movement verbs: 道を歩きます."
+     },
+     {
+      "id": "n5t3-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "日曜日は 掃除を したり、洗濯を ＿＿＿ します。",
+      "passage": null,
+      "options": [
+       "して",
+       "したり",
+       "する",
+       "した"
+      ],
+      "answer": 1,
+      "explanation": "たり…たり lists sample activities in parallel: 掃除をしたり、洗濯をしたりします."
+     },
+     {
+      "id": "n5t3-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "ここで 写真を 撮って ＿＿＿ですか。",
+      "passage": null,
+      "options": [
+       "もいい",
+       "はいけません",
+       "ください",
+       "たい"
+      ],
+      "answer": 0,
+      "explanation": "て-form + もいいですか asks permission: 撮ってもいいですか."
+     },
+     {
+      "id": "n5t3-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "昨日の テストは ＿＿＿です。",
+      "passage": null,
+      "options": [
+       "易しい",
+       "易しく",
+       "易しさ",
+       "易しかった"
+      ],
+      "answer": 3,
+      "explanation": "昨日 forces the past form of the い-adjective: 易しかったです."
+     },
+     {
+      "id": "n5t3-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "昨日、わたしは 学校へ ＿＿＿。",
+      "passage": null,
+      "options": [
+       "行きます",
+       "行きません",
+       "行きませんでした",
+       "行きたいです"
+      ],
+      "answer": 2,
+      "explanation": "昨日 forces a past form, and the negative past is 行きませんでした."
+     },
+     {
+      "id": "n5t3-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは ＿＿＿ 映画を 見ます。週に 3回 見ます。",
+      "passage": null,
+      "options": [
+       "よく",
+       "あまり",
+       "全然",
+       "少し"
+      ],
+      "answer": 0,
+      "explanation": "よく means 'often' and fits 3 times a week; あまり/全然 require a negative verb, and 少し does not describe frequency here."
+     },
+     {
+      "id": "n5t3-g10",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "教室に 学生が 3 ＿＿＿ います。",
+      "passage": null,
+      "options": [
+       "本",
+       "人",
+       "冊",
+       "台"
+      ],
+      "answer": 1,
+      "explanation": "People are counted with 人: 学生が3人います."
+     },
+     {
+      "id": "n5t3-g11",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "わたしは 妹 ＿＿＿ 花を あげました。",
+      "passage": null,
+      "options": [
+       "を",
+       "が",
+       "と",
+       "に"
+      ],
+      "answer": 3,
+      "explanation": "に marks the recipient of あげます: 妹に花をあげました."
+     },
+     {
+      "id": "n5t3-g12",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "みなさん、暑いですから、少し 休み ＿＿＿。",
+      "passage": null,
+      "options": [
+       "ました",
+       "ましょう",
+       "たいです",
+       "ください"
+      ],
+      "answer": 1,
+      "explanation": "Addressing the group (みなさん), the speaker suggests a shared action: stem + ましょう (let us rest). たいです would state only the speaker’s own wish, not a suggestion to everyone."
+     },
+     {
+      "id": "n5t3-g13",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「毎晩 寝る こと」に ついて、正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "わたしは 毎晩 10時に 寝ます。",
+       "毎晩 わたしは 寝ます 10時に は。",
+       "10時に 寝ます 毎晩 わたしは は。",
+       "寝ます 10時に 毎晩 は わたし。"
+      ],
+      "answer": 0,
+      "explanation": "Correct order: topic + time expression (毎晩 10時に) + verb 寝ます."
+     },
+     {
+      "id": "n5t3-g14",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「昨日の 買い物」に ついて、正しい 文は どれですか。",
+      "passage": null,
+      "options": [
+       "スーパーで 昨日 買いました 野菜を 母と。",
+       "野菜を 母と 買いました スーパーで 昨日 は。",
+       "昨日、母と スーパーで 野菜を 買いました。",
+       "母と 野菜を 昨日 買いました は スーパーで。"
+      ],
+      "answer": 2,
+      "explanation": "Correct order: time + companion (母と) + place of action (スーパーで) + object (野菜を) + verb."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n5t3-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "新しい クラスは いつ 始まりますか。",
+      "passage": "日本語教室の おしらせです。新しい クラスは 10月7日の 火曜日に 始まります。授業は 毎週 火曜日と 金曜日の 午後7時から 8時半までです。場所は 駅前の 学校の 2階です。お金は いりません。0円です。",
+      "options": [
+       "10月7日の 金曜日",
+       "10月7日の 火曜日",
+       "9月7日の 火曜日",
+       "10月17日の 火曜日"
+      ],
+      "answer": 1,
+      "explanation": "The notice says the new class starts on Tuesday, October 7."
+     },
+     {
+      "id": "n5t3-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "授業は 何時から 何時までですか。",
+      "passage": "日本語教室の おしらせです。新しい クラスは 10月7日の 火曜日に 始まります。授業は 毎週 火曜日と 金曜日の 午後7時から 8時半までです。場所は 駅前の 学校の 2階です。お金は いりません。0円です。",
+      "options": [
+       "午後7時から 9時まで",
+       "午後6時から 8時半まで",
+       "午後7時から 8時半まで",
+       "午後7時半から 8時まで"
+      ],
+      "answer": 2,
+      "explanation": "Classes run from 7 p.m. to 8:30 p.m."
+     },
+     {
+      "id": "n5t3-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "授業は 週に 何回ですか。",
+      "passage": "日本語教室の おしらせです。新しい クラスは 10月7日の 火曜日に 始まります。授業は 毎週 火曜日と 金曜日の 午後7時から 8時半までです。場所は 駅前の 学校の 2階です。お金は いりません。0円です。",
+      "options": [
+       "2回",
+       "1回",
+       "3回",
+       "7回"
+      ],
+      "answer": 0,
+      "explanation": "Classes meet on Tuesdays and Fridays — twice a week."
+     },
+     {
+      "id": "n5t3-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "授業の お金は いくらですか。",
+      "passage": "日本語教室の おしらせです。新しい クラスは 10月7日の 火曜日に 始まります。授業は 毎週 火曜日と 金曜日の 午後7時から 8時半までです。場所は 駅前の 学校の 2階です。お金は いりません。0円です。",
+      "options": [
+       "500円",
+       "1,000円",
+       "300円",
+       "0円"
+      ],
+      "answer": 3,
+      "explanation": "The notice says no money is needed — the class costs 0 yen (0円です)."
+     },
+     {
+      "id": "n5t3-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "佐藤さんは いつ 引っ越しましたか。",
+      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤",
+      "options": [
+       "今週",
+       "来週",
+       "先月",
+       "先週"
+      ],
+      "answer": 3,
+      "explanation": "Sato writes that she moved last week (先週)."
+     },
+     {
+      "id": "n5t3-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "新しい 家は 駅から 歩いて 何分ですか。",
+      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤",
+      "options": [
+       "5分",
+       "10分",
+       "15分",
+       "6分"
+      ],
+      "answer": 0,
+      "explanation": "The house is a 5-minute walk from the station (歩いて5分)."
+     },
+     {
+      "id": "n5t3-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "家賃は 1か月 いくらですか。",
+      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤",
+      "options": [
+       "5万円",
+       "6万円",
+       "7万円",
+       "15万円"
+      ],
+      "answer": 1,
+      "explanation": "The rent is 60,000 yen a month (1か月6万円)."
+     },
+     {
+      "id": "n5t3-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "佐藤さんは 日曜日に 鈴木さんに 何を して ほしいですか。",
+      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤",
+      "options": [
+       "駅を 教えて ほしいです",
+       "家賃を 払って ほしいです",
+       "家に 遊びに 来て ほしいです",
+       "引っ越しを 手伝って ほしいです"
+      ],
+      "answer": 2,
+      "explanation": "Sato invites Suzuki to come and visit the new house on Sunday (遊びに来ませんか)."
+     },
+     {
+      "id": "n5t3-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "土曜日、わたしは どこへ 行きましたか。",
+      "passage": "わたしの 週末です。土曜日、わたしは 電車で 祖母の 家へ 行きました。祖母と 一緒に カレーを 作りました。とても 美味しかったです。日曜日は 家で 部屋を 掃除しました。それから、妹と テレビで サッカーを 見ました。楽しい 週末でした。",
+      "options": [
+       "学校",
+       "祖母の 家",
+       "友達の 家",
+       "会社"
+      ],
+      "answer": 1,
+      "explanation": "On Saturday the writer went to her grandmother's house."
+     },
+     {
+      "id": "n5t3-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "土曜日、わたしは 祖母と 何を しましたか。",
+      "passage": "わたしの 週末です。土曜日、わたしは 電車で 祖母の 家へ 行きました。祖母と 一緒に カレーを 作りました。とても 美味しかったです。日曜日は 家で 部屋を 掃除しました。それから、妹と テレビで サッカーを 見ました。楽しい 週末でした。",
+      "options": [
+       "カレーを 作りました",
+       "買い物を しました",
+       "映画を 見ました",
+       "散歩を しました"
+      ],
+      "answer": 0,
+      "explanation": "The writer made curry together with her grandmother."
+     },
+     {
+      "id": "n5t3-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "日曜日、わたしは 掃除の あと、何を しましたか。",
+      "passage": "わたしの 週末です。土曜日、わたしは 電車で 祖母の 家へ 行きました。祖母と 一緒に カレーを 作りました。とても 美味しかったです。日曜日は 家で 部屋を 掃除しました。それから、妹と テレビで サッカーを 見ました。楽しい 週末でした。",
+      "options": [
+       "祖母の 家へ 行きました",
+       "カレーを 食べました",
+       "妹と テレビで サッカーを 見ました",
+       "部屋で 寝ました"
+      ],
+      "answer": 2,
+      "explanation": "After cleaning on Sunday, she watched soccer on TV with her younger sister."
+     },
+     {
+      "id": "n5t3-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "わたしは どうやって 祖母の 家へ 行きましたか。",
+      "passage": "わたしの 週末です。土曜日、わたしは 電車で 祖母の 家へ 行きました。祖母と 一緒に カレーを 作りました。とても 美味しかったです。日曜日は 家で 部屋を 掃除しました。それから、妹と テレビで サッカーを 見ました。楽しい 週末でした。",
+      "options": [
+       "バスで",
+       "歩いて",
+       "自転車で",
+       "電車で"
+      ],
+      "answer": 3,
+      "explanation": "The writer went by train (電車で祖母の家へ)."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 25,
+    "questions": [
+     {
+      "id": "n5t3-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は どの かばんを 買いますか。",
+      "passage": null,
+      "options": [
+       "赤い かばん",
+       "黒い かばん",
+       "青い かばん",
+       "白い かばん"
+      ],
+      "answer": 1,
+      "explanation": "The man chooses the black bag because the red one is expensive.",
+      "transcript": "店員：いらっしゃいませ。\n男：その 赤い かばんは いくらですか。\n店員：8,000円です。\n男：高いですね。黒い かばんを ください。",
+      "audio": "assets/audio/model-tests/n5/t3-l01.mp3"
+     },
+     {
+      "id": "n5t3-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の 歯医者の 予約は いつですか。",
+      "passage": null,
+      "options": [
+       "木曜日の 午前10時",
+       "金曜日の 午前10時",
+       "金曜日の 午後2時",
+       "木曜日の 午後2時"
+      ],
+      "answer": 1,
+      "explanation": "The woman books the dentist for Friday at 10 a.m.",
+      "transcript": "女：もしもし、予約を お願いします。金曜日の 午前は 空いて いますか。\n受付：はい、10時が 空いて います。\n女：じゃ、金曜日の 10時に お願いします。",
+      "audio": "assets/audio/model-tests/n5/t3-l02.mp3"
+     },
+     {
+      "id": "n5t3-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "銀行は どこですか。",
+      "passage": null,
+      "options": [
+       "郵便局の 中",
+       "駅の 後ろ",
+       "コンビニの 隣",
+       "公園の 前"
+      ],
+      "answer": 2,
+      "explanation": "The bank is next to the convenience store.",
+      "transcript": "男：すみません、銀行は どこですか。\n女：あの コンビニの 隣です。\n男：ありがとうございます。",
+      "audio": "assets/audio/model-tests/n5/t3-l03.mp3"
+     },
+     {
+      "id": "n5t3-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "学生は まず 何を しますか。",
+      "passage": null,
+      "options": [
+       "教科書の 12ページを 開けます",
+       "ノートに 名前を 書きます",
+       "窓を 閉めます",
+       "辞書を 出します"
+      ],
+      "answer": 0,
+      "explanation": "The teacher first tells the students to open the textbook to page 12.",
+      "transcript": "先生：みなさん、教科書の 12ページを 開けて ください。\n先生：それから、問題を 読んで ください。",
+      "audio": "assets/audio/model-tests/n5/t3-l04.mp3"
+     },
+     {
+      "id": "n5t3-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "今夜、誰が 晩御飯を 作りますか。",
+      "passage": null,
+      "options": [
+       "お母さん",
+       "お父さん",
+       "娘",
+       "息子"
+      ],
+      "answer": 1,
+      "explanation": "The father will cook dinner tonight because the mother will be late.",
+      "transcript": "母：今日は 仕事で 遅くなります。\n父：じゃ、今夜は わたしが 晩御飯を 作ります。\n母：ありがとう。",
+      "audio": "assets/audio/model-tests/n5/t3-l05.mp3"
+     },
+     {
+      "id": "n5t3-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は 帽子を いくらで 買いますか。",
+      "passage": null,
+      "options": [
+       "1,000円",
+       "2,000円",
+       "1,500円",
+       "2,500円"
+      ],
+      "answer": 2,
+      "explanation": "The hat costs 1,500 yen.",
+      "transcript": "女：すみません、この 帽子は いくらですか。\n店員：1,500円です。\n女：じゃ、これを ください。",
+      "audio": "assets/audio/model-tests/n5/t3-l06.mp3"
+     },
+     {
+      "id": "n5t3-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "バスは 駅まで 何分 かかりますか。",
+      "passage": null,
+      "options": [
+       "5分",
+       "10分",
+       "20分",
+       "15分"
+      ],
+      "answer": 3,
+      "explanation": "The announcement says the bus takes 15 minutes to the station.",
+      "transcript": "アナウンス：この バスは 駅へ 行きます。\nアナウンス：駅まで 15分 かかります。",
+      "audio": "assets/audio/model-tests/n5/t3-l07.mp3"
+     },
+     {
+      "id": "n5t3-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は 日曜日、どこへ 行きますか。",
+      "passage": null,
+      "options": [
+       "公園",
+       "海",
+       "山",
+       "学校"
+      ],
+      "answer": 0,
+      "explanation": "They decide to go to the park on Sunday with the children.",
+      "transcript": "男：日曜日、子供と 公園へ 行きませんか。\n女：いいですね。サッカーを しましょう。\n男：じゃ、10時に 出かけましょう。",
+      "audio": "assets/audio/model-tests/n5/t3-l08.mp3"
+     },
+     {
+      "id": "n5t3-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は これから 何を しますか。",
+      "passage": null,
+      "options": [
+       "病院へ 行きます",
+       "家へ 帰って 休みます",
+       "薬を 買います",
+       "仕事を 続けます"
+      ],
+      "answer": 1,
+      "explanation": "The man has a stomachache, so he will go home and rest.",
+      "transcript": "女：顔色が 悪いですね。大丈夫ですか。\n男：おなかが 痛いです。今日は 家へ 帰って 休みます。\n女：お大事に。",
+      "audio": "assets/audio/model-tests/n5/t3-l09.mp3"
+     },
+     {
+      "id": "n5t3-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の 答えは どれですか。—「明日、一緒に 昼御飯を 食べませんか。」",
+      "passage": null,
+      "options": [
+       "すみません、明日は 忙しいです。",
+       "いいですよ。何時に 会いますか。",
+       "昼御飯は もう 食べました。",
+       "わたしは 御飯が 好きじゃ ありません。"
+      ],
+      "answer": 1,
+      "explanation": "The woman accepts the lunch invitation and asks what time to meet.",
+      "transcript": "男：明日、一緒に 昼御飯を 食べませんか。\n女：いいですよ。何時に 会いますか。\n男：12時に 駅前で 会いましょう。",
+      "audio": "assets/audio/model-tests/n5/t3-l10.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]

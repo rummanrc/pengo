@@ -56,7 +56,7 @@ function renderExamHome(view) {
   var active = examSession();
   var activeTest = active ? examTestById(active.testId) : null;
   view.innerHTML = "<h1>Model Tests</h1>" +
-    "<p class=\"explain\">Full, timed JLPT-style model tests — two per level, with brand-new questions written for Pengo. " +
+    "<p class=\"explain\">Full, timed JLPT-style model tests — three per level, with brand-new questions written for Pengo. " +
     "Scores are <strong>unofficial estimates</strong>: Pengo's scaled score is a simple mapping of your raw score and is not a JLPT pass prediction.</p>" +
     (active ? "<section class=\"card exam-resume\"><h2>Test in progress</h2><p>" + esc(activeTest ? activeTest.title : active.level) +
       " — section " + (active.sectionIndex + 1) + " of " + (activeTest ? activeTest.sections.length : 4) +

@@ -2218,5 +2218,1115 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n1-3",
+  "level": "N1",
+  "title": "Pengo Model Test N1-3",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 40,
+    "questions": [
+     {
+      "id": "n1t3-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "二つの損失は互いに相殺され、差し引きゼロになった。「相殺」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "そうさつ",
+       "そうさい",
+       "あいさつ",
+       "そうしょう"
+      ],
+      "answer": 1,
+      "explanation": "相殺 is read そうさい (offsetting, cancelling out)."
+     },
+     {
+      "id": "n1t3-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼の文章は拙いながらも、誠実さが伝わってくる。「拙い」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "せつない",
+       "つたわい",
+       "つたない",
+       "つたい"
+      ],
+      "answer": 2,
+      "explanation": "拙い is read つたない (clumsy, poor in skill)."
+     },
+     {
+      "id": "n1t3-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "甚だしい騒音に、住民から苦情が相次いだ。「甚だしい」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "はなはだしい",
+       "じんだしい",
+       "はなだしい",
+       "きわだしい"
+      ],
+      "answer": 0,
+      "explanation": "甚だしい is read はなはだしい (extreme, excessive); 甚だ itself is in the repo N1 vocab list with reading はなはだ."
+     },
+     {
+      "id": "n1t3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "朽ちた木橋は、通行止めになっていた。「朽ちた」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "くうちた",
+       "ふちた",
+       "くちた",
+       "こうちた"
+      ],
+      "answer": 2,
+      "explanation": "朽ちる is read くちる (to rot, decay) — listed in the repo N1 vocab data."
+     },
+     {
+      "id": "n1t3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "長旅で疲れた体を労り、彼は早めに宿に入った。「労り」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "ろうり",
+       "いたわり",
+       "ねぎらい",
+       "つとめり"
+      ],
+      "answer": 1,
+      "explanation": "労る is read いたわる (to take good care of, to console) — listed in the repo N1 vocab data."
+     },
+     {
+      "id": "n1t3-v06",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼の成功は決して強ち運だけではない。「強ち」の読み方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "あながち",
+       "つよち",
+       "きょうち",
+       "がち"
+      ],
+      "answer": 0,
+      "explanation": "強ち is read あながち, used in the negative pattern 決して〜あながち…ではない (not necessarily)."
+     },
+     {
+      "id": "n1t3-v07",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "会議では結論が出ず、審議は次回に（　　）ことになった。",
+      "passage": null,
+      "options": [
+       "持ち込まれる",
+       "持ち出される",
+       "持ち上がる",
+       "持ち越される"
+      ],
+      "answer": 3,
+      "explanation": "審議が次回に持ち越される (be carried over / postponed to the next session) is the correct collocation; the others cannot take 次回に with a deliberation as subject."
+     },
+     {
+      "id": "n1t3-v08",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "彼女の歌声は、会場にいた聴衆をすっかり（　　）。",
+      "passage": null,
+      "options": [
+       "魅了した",
+       "魅惑だった",
+       "魅力した",
+       "魅入した"
+      ],
+      "answer": 0,
+      "explanation": "聴衆を魅了する (to captivate an audience) is the correct verb; 魅力 is a noun, 魅惑だった is an adjectival predicate that cannot take を, and the other forms are not used this way."
+     },
+     {
+      "id": "n1t3-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "新薬の安全性を（　　）するため、長期にわたる臨床試験が行われた。",
+      "passage": null,
+      "options": [
+       "検問する",
+       "検証する",
+       "検察する",
+       "検挙する"
+      ],
+      "answer": 1,
+      "explanation": "安全性を検証する (to verify safety) is the correct collocation; 検問・検察・検挙 belong to police/legal contexts."
+     },
+     {
+      "id": "n1t3-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "予算の削減を受けて、事業の規模は大幅に（　　）された。",
+      "passage": null,
+      "options": [
+       "短縮",
+       "圧迫",
+       "縮小",
+       "減額"
+      ],
+      "answer": 2,
+      "explanation": "規模が縮小される (the scale is reduced) is correct; 短縮 is for time/length, 圧迫 means pressure/oppression and does not describe scale, and 減額 is for amounts of money."
+     },
+     {
+      "id": "n1t3-v11",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "両派の主張は真っ向から（　　）し、歩み寄りの余地はなかった。",
+      "passage": null,
+      "options": [
+       "対面",
+       "対処",
+       "対抗",
+       "対立"
+      ],
+      "answer": 3,
+      "explanation": "主張が対立する (positions conflict head-on) is correct — 対立 is in the repo N2 vocab data; 対抗 requires a rival party as object, not clashing claims."
+     },
+     {
+      "id": "n1t3-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "結果はともあれ、まずは最後までやり遂げたことを評価したい。「ともあれ」と意味が最も近いものを選びなさい。",
+      "passage": null,
+      "options": [
+       "いずれにせよ",
+       "そのうえさらに",
+       "たとえば",
+       "それなのに"
+      ],
+      "answer": 0,
+      "explanation": "ともあれ means 'in any case, be that as it may' — setting the result aside for now."
+     },
+     {
+      "id": "n1t3-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "彼はひたすら走り続け、ついにゴールのテープを切った。「ひたすら」と意味が最も近いものを選びなさい。",
+      "passage": null,
+      "options": [
+       "ときどき思い出したように",
+       "できるだけ人目を避けて",
+       "ゆっくりと時間をかけて",
+       "一つのことに集中して、ほかのことを見ずに"
+      ],
+      "answer": 3,
+      "explanation": "ひたすら means single-mindedly: concentrating on one thing without looking aside."
+     },
+     {
+      "id": "n1t3-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "反対されると分かっていたが、あえて新方式を提案した。「あえて」と意味が最も近いものを選びなさい。",
+      "passage": null,
+      "options": [
+       "偶然にも",
+       "無理にでも押し切って、思い切って",
+       "ためらいながらも少しずつ",
+       "誰にも知られないように"
+      ],
+      "answer": 1,
+      "explanation": "あえて means daringly / deliberately doing something despite the difficulty or opposition."
+     },
+     {
+      "id": "n1t3-v15",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "練習を重ねるうちに、おのずと体が動くようになった。「おのずと」と意味が最も近いものを選びなさい。",
+      "passage": null,
+      "options": [
+       "人から教えられて",
+       "自然に、ひとりでに",
+       "無理やり力ずくで",
+       "急に思い立って"
+      ],
+      "answer": 1,
+      "explanation": "おのずと (自ずと) means naturally, of itself, without deliberate effort."
+     },
+     {
+      "id": "n1t3-v16",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「手際」の使い方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "彼は手際のよい笑顔で客を迎えた。",
+       "手際のよい天気に恵まれ、遠足は成功した。",
+       "彼女は手際よく大量の注文をさばいていった。",
+       "手際を込めて歌った曲に、皆が感動した。"
+      ],
+      "answer": 2,
+      "explanation": "手際 (repo N1 vocab: performance/handling) describes how skilfully work is handled; only the sentence about processing orders uses it correctly — it cannot modify 笑顔/天気 and 手際を込める is not a collocation."
+     },
+     {
+      "id": "n1t3-v17",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「唐突」の使い方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "唐突な質問に、彼は一瞬答えに詰まった。",
+       "唐突な努力が実を結び、優勝できた。",
+       "この地方は唐突な気候で、四季がはっきりしている。",
+       "彼女は唐突な性格で、いつも几帳面だ。"
+      ],
+      "answer": 0,
+      "explanation": "唐突 means abrupt/sudden, of speech or actions that come without preamble; sustained 努力, weather clearing, and a personality trait cannot be 唐突."
+     },
+     {
+      "id": "n1t3-v18",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「丹念」の使い方として最もよいものを選びなさい。",
+      "passage": null,
+      "options": [
+       "丹念な笑顔で客を迎えた。",
+       "彼は資料を丹念に調べ上げ、報告書を完成させた。",
+       "丹念な天気のおかげで、作物が育った。",
+       "丹念に晴れた空の下で試合が行われた。"
+      ],
+      "answer": 1,
+      "explanation": "丹念 means painstaking/careful, of work done attentively; only examining materials fits — it cannot describe a smile, the weather, or a clear sky."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n1t3-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "東京公演を（　　）、バンドは全国ツアーに出発した。",
+      "passage": null,
+      "options": [
+       "皮切って",
+       "皮切ら",
+       "皮切りに",
+       "皮切ろう"
+      ],
+      "answer": 2,
+      "explanation": "Noun + を皮切りに (starting with…) is in the repo N1 grammar data; only the noun form 皮切り + に fits the blank."
+     },
+     {
+      "id": "n1t3-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この先は関係者以外、入る（　　）区域とされている。",
+      "passage": null,
+      "options": [
+       "べからざる",
+       "べく",
+       "べし",
+       "べからずに"
+      ],
+      "answer": 0,
+      "explanation": "入るべからざる区域 uses the attributive form べからざる before a noun (repo N1 grammar: べからず/べからざる); べからず alone cannot modify 区域."
+     },
+     {
+      "id": "n1t3-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は漢字は（　　）、ひらがなさえ満足に書けない。",
+      "passage": null,
+      "options": [
+       "おろか",
+       "おいて",
+       "おけば",
+       "おらず"
+      ],
+      "answer": 0,
+      "explanation": "Noun + はおろか (let alone…, not to mention) is in the repo N1 grammar data and is the only form that pairs with the following さえ〜ない."
+     },
+     {
+      "id": "n1t3-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼の迫真の演技に、観客は感動を（　　）。",
+      "passage": null,
+      "options": [
+       "禁じ得るなかった",
+       "禁じ得てなかった",
+       "禁じ得なかった",
+       "禁じな得なかった"
+      ],
+      "answer": 2,
+      "explanation": "感動を禁じ得なかった uses 〜を禁じ得ない (cannot suppress a feeling); the other options are morphologically ill-formed, and no attested synonym pattern is offered as a distractor."
+     },
+     {
+      "id": "n1t3-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は、相手が社長であっても、間違いだと思えば異議を唱え（　　）。",
+      "passage": null,
+      "options": [
+       "てはばからない",
+       "ではばからない",
+       "てはばからなかったら",
+       "てはばかれない"
+      ],
+      "answer": 0,
+      "explanation": "V-て + はばからない (to say without hesitation/reserve) is in the repo N1 grammar data; only this option is a well-formed sentence-final form here."
+     },
+     {
+      "id": "n1t3-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は朝の散歩（　　）、近くのパン屋で焼きたてのパンを買ってきた。",
+      "passage": null,
+      "options": [
+       "がてって",
+       "がてら",
+       "がてる",
+       "がてらに"
+      ],
+      "answer": 1,
+      "explanation": "Noun + がてら (while doing…, on the occasion of) is in the repo N1 grammar data; 散歩がてら is the only well-formed option."
+     },
+     {
+      "id": "n1t3-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "ベテランの職人（　　）、時には判断を誤ることもある。",
+      "passage": null,
+      "options": [
+       "といえば",
+       "というとも",
+       "といえども",
+       "といえどに"
+      ],
+      "answer": 2,
+      "explanation": "Plain form + といえども (even though…, literary concessive) is in the repo N1 grammar data; a noun attaches directly, as here."
+     },
+     {
+      "id": "n1t3-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "周囲の心配を（　　）、彼は一人で危険な山道へ入っていった。",
+      "passage": null,
+      "options": [
+       "よそへ",
+       "よそで",
+       "よそと",
+       "よそに"
+      ],
+      "answer": 3,
+      "explanation": "Noun + をよそに (paying no attention to…) is in the repo N1 grammar data; をよそに is the fixed form."
+     },
+     {
+      "id": "n1t3-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "いくら忙しいからといって、食事もとらずに働き続けるなんて、無理（　　）。",
+      "passage": null,
+      "options": [
+       "にもほどがする",
+       "にもほどがある",
+       "にもほどをある",
+       "にもほどであろう"
+      ],
+      "answer": 1,
+      "explanation": "〜にもほどがある (there is a limit to…) is in the repo N1 grammar data and is the only well-formed option."
+     },
+     {
+      "id": "n1t3-g10",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "文の組み立てとして最も正しいものを選びなさい。（「〜かねる」を使う文）",
+      "passage": null,
+      "options": [
+       "この件については、私では判断しかねます。",
+       "この件については、私では判断かねします。",
+       "この件については、私では判断しかねるます。",
+       "この件については、私では判断かねかねます。"
+      ],
+      "answer": 0,
+      "explanation": "V-ます stem + かねる (判断しかねる, 'cannot bring myself to judge') is in the repo N1 grammar data; only the first option is well-formed."
+     },
+     {
+      "id": "n1t3-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "文の組み立てとして最も正しいものを選びなさい。（「〜が早いか」を使う文）",
+      "passage": null,
+      "options": [
+       "彼はベルが鳴ったが早いか、教室を飛び出すだろう。",
+       "彼はベルが鳴るが早いかに、教室を飛び出した。",
+       "彼はベルが鳴らが早いか、教室を飛び出した。",
+       "彼はベルが鳴るが早いか、教室を飛び出した。"
+      ],
+      "answer": 3,
+      "explanation": "V dict-form + が早いか (as soon as…) is in the repo N1 grammar data and takes the dictionary form 鳴る; only the first option is well-formed."
+     },
+     {
+      "id": "n1t3-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "文の組み立てとして最も正しいものを選びなさい。（「〜て以来」を使う文）",
+      "passage": null,
+      "options": [
+       "一人暮らしを始めるて以来、彼は自炊を続けている。",
+       "一人暮らしを始めて以来、彼は自炊を続けている。",
+       "一人暮らしを始めたて以来、彼は自炊を続けている。",
+       "一人暮らしを始めて以来に、彼は自炊を続けている。"
+      ],
+      "answer": 1,
+      "explanation": "〜て以来 (ever since…) attaches to the te-form; only the second option is well-formed."
+     },
+     {
+      "id": "n1t3-g13",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "文の組み立てとして最も正しいものを選びなさい。（「〜ようものなら」を使う文）",
+      "passage": null,
+      "options": [
+       "彼にこの秘密を知られるようものなら、大変なことになる。",
+       "彼にこの秘密を知られようものなら、大変なことになる。",
+       "彼にこの秘密を知るようものなら、大変なことになる。",
+       "彼にこの秘密を知られようものならばに、大変なことになる。"
+      ],
+      "answer": 1,
+      "explanation": "〜ようものなら (if … were to happen) is formed from the volitional form 知られよう; only the second option is well-formed."
+     },
+     {
+      "id": "n1t3-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 １ 】に入る最もよいものを選びなさい。",
+      "passage": "市立文化ホールが、来年三月で閉館するという。築五十年を超え、老朽化が進んだことが理由だという。【 １ 】、このホールは、単なる建物ではなかった。市民合唱団の発表会、子どもたちの初めてのピアノの舞台、地域の演劇祭。数え切れない思い出が、この舞台の上に積み重なってきたのである。閉館の知らせを受け、市民の間には存続を求める署名運動が広がった。署名は一万筆を超え、市議会でも取り上げられた。【 ２ 】、市は財政難を理由に、方針を変えることはなかった。惜しまれ【 ３ 】、ホールは予定通り閉館することになった。最後の公演の日、客席は超満員となった。出演者も観客も、誰もがこの場所への感謝を口にした。建物は失われても、ここで育まれた文化の種は、人々の心の中で生き続ける【 ４ 】。",
+      "options": [
+       "そのため",
+       "しかしながら",
+       "たとえば",
+       "それゆえに"
+      ],
+      "answer": 1,
+      "explanation": "The following sentences explain the hall was more than a building, contrasting with the closure notice — しかしながら ('nevertheless') fits; no example, consequence, or topic change follows."
+     },
+     {
+      "id": "n1t3-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 ２ 】に入る最もよいものを選びなさい。",
+      "passage": "市立文化ホールが、来年三月で閉館するという。築五十年を超え、老朽化が進んだことが理由だという。【 １ 】、このホールは、単なる建物ではなかった。市民合唱団の発表会、子どもたちの初めてのピアノの舞台、地域の演劇祭。数え切れない思い出が、この舞台の上に積み重なってきたのである。閉館の知らせを受け、市民の間には存続を求める署名運動が広がった。署名は一万筆を超え、市議会でも取り上げられた。【 ２ 】、市は財政難を理由に、方針を変えることはなかった。惜しまれ【 ３ 】、ホールは予定通り閉館することになった。最後の公演の日、客席は超満員となった。出演者も観客も、誰もがこの場所への感謝を口にした。建物は失われても、ここで育まれた文化の種は、人々の心の中で生き続ける【 ４ 】。",
+      "options": [
+       "それでもなお",
+       "それに加えて",
+       "ちなみに",
+       "言い換えれば"
+      ],
+      "answer": 0,
+      "explanation": "Despite the petition and council debate, the city did not change its policy — それでもなお ('even so, nevertheless') is the only concessive connector offered."
+     },
+     {
+      "id": "n1t3-g16",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 ３ 】に入る最もよいものを選びなさい。",
+      "passage": "市立文化ホールが、来年三月で閉館するという。築五十年を超え、老朽化が進んだことが理由だという。【 １ 】、このホールは、単なる建物ではなかった。市民合唱団の発表会、子どもたちの初めてのピアノの舞台、地域の演劇祭。数え切れない思い出が、この舞台の上に積み重なってきたのである。閉館の知らせを受け、市民の間には存続を求める署名運動が広がった。署名は一万筆を超え、市議会でも取り上げられた。【 ２ 】、市は財政難を理由に、方針を変えることはなかった。惜しまれ【 ３ 】、ホールは予定通り閉館することになった。最後の公演の日、客席は超満員となった。出演者も観客も、誰もがこの場所への感謝を口にした。建物は失われても、ここで育まれた文化の種は、人々の心の中で生き続ける【 ４ 】。",
+      "options": [
+       "ながらに",
+       "がらも",
+       "にしては",
+       "ながらも"
+      ],
+      "answer": 3,
+      "explanation": "惜しまれながらも (although regretted by many) is the fixed concessive form that fits 惜しまれ__、ホールは…閉館することになった. ながらに does not follow a verb stem this way."
+     },
+     {
+      "id": "n1t3-g17",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 ４ 】に入る最もよいものを選びなさい。",
+      "passage": "市立文化ホールが、来年三月で閉館するという。築五十年を超え、老朽化が進んだことが理由だという。【 １ 】、このホールは、単なる建物ではなかった。市民合唱団の発表会、子どもたちの初めてのピアノの舞台、地域の演劇祭。数え切れない思い出が、この舞台の上に積み重なってきたのである。閉館の知らせを受け、市民の間には存続を求める署名運動が広がった。署名は一万筆を超え、市議会でも取り上げられた。【 ２ 】、市は財政難を理由に、方針を変えることはなかった。惜しまれ【 ３ 】、ホールは予定通り閉館することになった。最後の公演の日、客席は超満員となった。出演者も観客も、誰もがこの場所への感謝を口にした。建物は失われても、ここで育まれた文化の種は、人々の心の中で生き続ける【 ４ 】。",
+      "options": [
+       "に相違なかった",
+       "と言えよう",
+       "ざるを得ない",
+       "にすぎない"
+      ],
+      "answer": 1,
+      "explanation": "と言えよう (it may be said that) gives the hedged closing assertion about the future; に相違なかった is past-tense certainty and cannot conclude a claim about what will live on."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 55,
+    "questions": [
+     {
+      "id": "n1t3-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ベテランの看護師が患者の変化に早く気づけるのはなぜだと述べられているか。",
+      "passage": "ベテランの看護師は、検査の数値に異常が現れる前に、患者の容体の変化に気づくことがある。顔色がわずかに悪い、返事の声が昨日より弱い。そうした小さな兆しを捉えて医師に報告し、重症化を未然に防いだ例は少なくない。この「違和感に気づく力」は、どこから来るのだろうか。ある研究チームは、勤続十五年以上の看護師三十人にインタビューを行い、その語りを詳しく分析した。その結果、明らかになったのは、経験の長さそのものではない。三十人の中でも特に早期に変化へ気づいた看護師たちには、共通する習慣があった。勤務の終わりに、その日の患者の様子と自分の判断を短いメモに残し、後日、結果と照らし合わせて振り返る習慣である。メモには、判断が当たった場合だけでなく、外れた場合も正直に記録されていた。研究チームは、この振り返りの蓄積こそが、兆しと結果を結びつける知識を育て、違和感の精度を高めていると結論づけた。逆に、経験年数が長くても振り返りの習慣がない看護師は、変化への気づきが必ずしも早くはなかったという。筆者は、この知見が看護の現場以外にも通じると考える。熟練とは、経験した時間の量ではなく、経験を振り返り、次に生かす仕組みを持つことだからである。教育や製造の現場でも、失敗を含めて記録し、定期的に振り返る時間を組織の中に設けること。それが、個人の勘に頼らず、現場全体の判断力を底上げする道だと筆者は述べている。",
+      "options": [
+       "勤続年数が十五年以上だから",
+       "患者の家族と親しくしているから",
+       "勤務後に患者の様子と自分の判断をメモに残し、後で振り返る習慣があるから",
+       "医師よりも検査の数値を詳しく分析するから"
+      ],
+      "answer": 2,
+      "explanation": "The study found that the nurses who noticed changes earliest shared a habit of writing short memos and reviewing them against outcomes."
+     },
+     {
+      "id": "n1t3-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "研究チームの調査について、正しいものはどれか。",
+      "passage": "ベテランの看護師は、検査の数値に異常が現れる前に、患者の容体の変化に気づくことがある。顔色がわずかに悪い、返事の声が昨日より弱い。そうした小さな兆しを捉えて医師に報告し、重症化を未然に防いだ例は少なくない。この「違和感に気づく力」は、どこから来るのだろうか。ある研究チームは、勤続十五年以上の看護師三十人にインタビューを行い、その語りを詳しく分析した。その結果、明らかになったのは、経験の長さそのものではない。三十人の中でも特に早期に変化へ気づいた看護師たちには、共通する習慣があった。勤務の終わりに、その日の患者の様子と自分の判断を短いメモに残し、後日、結果と照らし合わせて振り返る習慣である。メモには、判断が当たった場合だけでなく、外れた場合も正直に記録されていた。研究チームは、この振り返りの蓄積こそが、兆しと結果を結びつける知識を育て、違和感の精度を高めていると結論づけた。逆に、経験年数が長くても振り返りの習慣がない看護師は、変化への気づきが必ずしも早くはなかったという。筆者は、この知見が看護の現場以外にも通じると考える。熟練とは、経験した時間の量ではなく、経験を振り返り、次に生かす仕組みを持つことだからである。教育や製造の現場でも、失敗を含めて記録し、定期的に振り返る時間を組織の中に設けること。それが、個人の勘に頼らず、現場全体の判断力を底上げする道だと筆者は述べている。",
+      "options": [
+       "患者四千人を対象にアンケートを行った",
+       "看護師の判断力をテストで数値化した",
+       "経験の長さが気づきの早さを決めると結論づけた",
+       "勤続十五年以上の看護師三十人にインタビューを行った"
+      ],
+      "answer": 3,
+      "explanation": "The text explicitly states the team interviewed thirty nurses with fifteen or more years of service."
+     },
+     {
+      "id": "n1t3-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "振り返りのメモについて、本文の記述と合っているものはどれか。",
+      "passage": "ベテランの看護師は、検査の数値に異常が現れる前に、患者の容体の変化に気づくことがある。顔色がわずかに悪い、返事の声が昨日より弱い。そうした小さな兆しを捉えて医師に報告し、重症化を未然に防いだ例は少なくない。この「違和感に気づく力」は、どこから来るのだろうか。ある研究チームは、勤続十五年以上の看護師三十人にインタビューを行い、その語りを詳しく分析した。その結果、明らかになったのは、経験の長さそのものではない。三十人の中でも特に早期に変化へ気づいた看護師たちには、共通する習慣があった。勤務の終わりに、その日の患者の様子と自分の判断を短いメモに残し、後日、結果と照らし合わせて振り返る習慣である。メモには、判断が当たった場合だけでなく、外れた場合も正直に記録されていた。研究チームは、この振り返りの蓄積こそが、兆しと結果を結びつける知識を育て、違和感の精度を高めていると結論づけた。逆に、経験年数が長くても振り返りの習慣がない看護師は、変化への気づきが必ずしも早くはなかったという。筆者は、この知見が看護の現場以外にも通じると考える。熟練とは、経験した時間の量ではなく、経験を振り返り、次に生かす仕組みを持つことだからである。教育や製造の現場でも、失敗を含めて記録し、定期的に振り返る時間を組織の中に設けること。それが、個人の勘に頼らず、現場全体の判断力を底上げする道だと筆者は述べている。",
+      "options": [
+       "判断が当たった場合だけを記録していた",
+       "判断が外れた場合も正直に記録されていた",
+       "メモは医師に見せるために書かれていた",
+       "メモは勤務の始めに書く決まりだった"
+      ],
+      "answer": 1,
+      "explanation": "The passage explicitly says the memos honestly recorded cases where the nurse's judgement was wrong, not only correct ones."
+     },
+     {
+      "id": "n1t3-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "経験年数と変化への気づきについて、述べられていることは何か。",
+      "passage": "ベテランの看護師は、検査の数値に異常が現れる前に、患者の容体の変化に気づくことがある。顔色がわずかに悪い、返事の声が昨日より弱い。そうした小さな兆しを捉えて医師に報告し、重症化を未然に防いだ例は少なくない。この「違和感に気づく力」は、どこから来るのだろうか。ある研究チームは、勤続十五年以上の看護師三十人にインタビューを行い、その語りを詳しく分析した。その結果、明らかになったのは、経験の長さそのものではない。三十人の中でも特に早期に変化へ気づいた看護師たちには、共通する習慣があった。勤務の終わりに、その日の患者の様子と自分の判断を短いメモに残し、後日、結果と照らし合わせて振り返る習慣である。メモには、判断が当たった場合だけでなく、外れた場合も正直に記録されていた。研究チームは、この振り返りの蓄積こそが、兆しと結果を結びつける知識を育て、違和感の精度を高めていると結論づけた。逆に、経験年数が長くても振り返りの習慣がない看護師は、変化への気づきが必ずしも早くはなかったという。筆者は、この知見が看護の現場以外にも通じると考える。熟練とは、経験した時間の量ではなく、経験を振り返り、次に生かす仕組みを持つことだからである。教育や製造の現場でも、失敗を含めて記録し、定期的に振り返る時間を組織の中に設けること。それが、個人の勘に頼らず、現場全体の判断力を底上げする道だと筆者は述べている。",
+      "options": [
+       "経験年数が長ければ、必ず気づきも早くなる",
+       "経験年数が短い看護師のほうが気づきが早い",
+       "経験年数が長くても、振り返りの習慣がなければ気づきが必ずしも早くはなかった",
+       "経験年数は気づきと一切関係がないと断定されている"
+      ],
+      "answer": 2,
+      "explanation": "The passage explicitly states that long-serving nurses without the reflection habit were not necessarily quick to notice changes."
+     },
+     {
+      "id": "n1t3-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "熟練について、筆者の主張として最も適切なものはどれか。",
+      "passage": "ベテランの看護師は、検査の数値に異常が現れる前に、患者の容体の変化に気づくことがある。顔色がわずかに悪い、返事の声が昨日より弱い。そうした小さな兆しを捉えて医師に報告し、重症化を未然に防いだ例は少なくない。この「違和感に気づく力」は、どこから来るのだろうか。ある研究チームは、勤続十五年以上の看護師三十人にインタビューを行い、その語りを詳しく分析した。その結果、明らかになったのは、経験の長さそのものではない。三十人の中でも特に早期に変化へ気づいた看護師たちには、共通する習慣があった。勤務の終わりに、その日の患者の様子と自分の判断を短いメモに残し、後日、結果と照らし合わせて振り返る習慣である。メモには、判断が当たった場合だけでなく、外れた場合も正直に記録されていた。研究チームは、この振り返りの蓄積こそが、兆しと結果を結びつける知識を育て、違和感の精度を高めていると結論づけた。逆に、経験年数が長くても振り返りの習慣がない看護師は、変化への気づきが必ずしも早くはなかったという。筆者は、この知見が看護の現場以外にも通じると考える。熟練とは、経験した時間の量ではなく、経験を振り返り、次に生かす仕組みを持つことだからである。教育や製造の現場でも、失敗を含めて記録し、定期的に振り返る時間を組織の中に設けること。それが、個人の勘に頼らず、現場全体の判断力を底上げする道だと筆者は述べている。",
+      "options": [
+       "熟練は個人の勘を磨くことでしか得られない",
+       "熟練とは経験した時間の量のことである",
+       "経験を記録し振り返る仕組みを組織に設けることが、現場全体の判断力を高める",
+       "振り返りのメモは看護の現場でのみ有効である"
+      ],
+      "answer": 2,
+      "explanation": "The author argues expertise is having a system for reflecting on experience, and organisations should build in time and records for review."
+     },
+     {
+      "id": "n1t3-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "藤原健二が山小屋の管理人になったきっかけは何か。",
+      "passage": "北アルプスの山小屋「雲上小屋」で管理人を務める藤原健二は、六十二歳。今シーズン限りで、二十五年間続けた管理人の仕事を終えることにした。健二が管理人になったきっかけは、二十五年前、登山中にこの小屋で命を救われたことだった。当時、吹雪で動けなくなった健二を、当時の管理人が背負って小屋まで運んでくれた。その恩返しがしたいと、健二は会社を辞め、資格を取り、管理人になったのである。今年八月、台風の接近で天候が急変し、下山できなくなった親子三人が小屋に駆け込んできた。小学三年生の男の子は、寒さと恐怖で震えていた。健二は、まず温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた。その夜、男の子は健二に言った。「おじちゃんがいてくれて、よかった」。その言葉を聞いて、健二は二十五年前の自分を思い出した。助けられる側から助ける側へ。自分が受け取ったものを、次の誰かに手渡すことができたのだと、健二は静かに実感したという。引退を決めた理由は、体力の衰えではない。健二は、若い後任の夫婦が決まり、小屋の仕事を安心して任せられると分かったから引退を決めたのだと語る。最終日の朝、健二はいつも通り小屋の前を掃除し、登山者名簿に最後の署名をした。「山は変わらない。変わるのは、ここで出会う人たちだ」。そう言って、健二は小屋を後にした。",
+      "options": [
+       "娘に勧められたから",
+       "会社が倒産したから",
+       "若い後任の夫婦に頼まれたから",
+       "二十五年前、登山中にこの小屋で命を救われたから"
+      ],
+      "answer": 3,
+      "explanation": "The passage explicitly says he became manager because the previous manager had saved his life at this hut twenty-five years earlier."
+     },
+     {
+      "id": "n1t3-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "台風の夜、健二がまずしたことは何か。",
+      "passage": "北アルプスの山小屋「雲上小屋」で管理人を務める藤原健二は、六十二歳。今シーズン限りで、二十五年間続けた管理人の仕事を終えることにした。健二が管理人になったきっかけは、二十五年前、登山中にこの小屋で命を救われたことだった。当時、吹雪で動けなくなった健二を、当時の管理人が背負って小屋まで運んでくれた。その恩返しがしたいと、健二は会社を辞め、資格を取り、管理人になったのである。今年八月、台風の接近で天候が急変し、下山できなくなった親子三人が小屋に駆け込んできた。小学三年生の男の子は、寒さと恐怖で震えていた。健二は、まず温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた。その夜、男の子は健二に言った。「おじちゃんがいてくれて、よかった」。その言葉を聞いて、健二は二十五年前の自分を思い出した。助けられる側から助ける側へ。自分が受け取ったものを、次の誰かに手渡すことができたのだと、健二は静かに実感したという。引退を決めた理由は、体力の衰えではない。健二は、若い後任の夫婦が決まり、小屋の仕事を安心して任せられると分かったから引退を決めたのだと語る。最終日の朝、健二はいつも通り小屋の前を掃除し、登山者名簿に最後の署名をした。「山は変わらない。変わるのは、ここで出会う人たちだ」。そう言って、健二は小屋を後にした。",
+      "options": [
+       "登山者名簿に署名した",
+       "小屋の前を掃除した",
+       "温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた",
+       "親子を背負ってふもとまで運んだ"
+      ],
+      "answer": 2,
+      "explanation": "The text explicitly states he first prepared warm drinks and blankets and radioed down that the family was safe."
+     },
+     {
+      "id": "n1t3-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "男の子の「おじちゃんがいてくれて、よかった」という言葉を聞いて、健二が思い出したことは何か。",
+      "passage": "北アルプスの山小屋「雲上小屋」で管理人を務める藤原健二は、六十二歳。今シーズン限りで、二十五年間続けた管理人の仕事を終えることにした。健二が管理人になったきっかけは、二十五年前、登山中にこの小屋で命を救われたことだった。当時、吹雪で動けなくなった健二を、当時の管理人が背負って小屋まで運んでくれた。その恩返しがしたいと、健二は会社を辞め、資格を取り、管理人になったのである。今年八月、台風の接近で天候が急変し、下山できなくなった親子三人が小屋に駆け込んできた。小学三年生の男の子は、寒さと恐怖で震えていた。健二は、まず温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた。その夜、男の子は健二に言った。「おじちゃんがいてくれて、よかった」。その言葉を聞いて、健二は二十五年前の自分を思い出した。助けられる側から助ける側へ。自分が受け取ったものを、次の誰かに手渡すことができたのだと、健二は静かに実感したという。引退を決めた理由は、体力の衰えではない。健二は、若い後任の夫婦が決まり、小屋の仕事を安心して任せられると分かったから引退を決めたのだと語る。最終日の朝、健二はいつも通り小屋の前を掃除し、登山者名簿に最後の署名をした。「山は変わらない。変わるのは、ここで出会う人たちだ」。そう言って、健二は小屋を後にした。",
+      "options": [
+       "引退後の生活のこと",
+       "二十五年前、助けられた自分自身のこと",
+       "後任の夫婦のこと",
+       "会社員だった頃の失敗のこと"
+      ],
+      "answer": 1,
+      "explanation": "He recalled himself twenty-five years earlier — the one who was rescued — and felt he had passed on what he received."
+     },
+     {
+      "id": "n1t3-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "健二が引退を決めた理由として、本文に述べられていることは何か。",
+      "passage": "北アルプスの山小屋「雲上小屋」で管理人を務める藤原健二は、六十二歳。今シーズン限りで、二十五年間続けた管理人の仕事を終えることにした。健二が管理人になったきっかけは、二十五年前、登山中にこの小屋で命を救われたことだった。当時、吹雪で動けなくなった健二を、当時の管理人が背負って小屋まで運んでくれた。その恩返しがしたいと、健二は会社を辞め、資格を取り、管理人になったのである。今年八月、台風の接近で天候が急変し、下山できなくなった親子三人が小屋に駆け込んできた。小学三年生の男の子は、寒さと恐怖で震えていた。健二は、まず温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた。その夜、男の子は健二に言った。「おじちゃんがいてくれて、よかった」。その言葉を聞いて、健二は二十五年前の自分を思い出した。助けられる側から助ける側へ。自分が受け取ったものを、次の誰かに手渡すことができたのだと、健二は静かに実感したという。引退を決めた理由は、体力の衰えではない。健二は、若い後任の夫婦が決まり、小屋の仕事を安心して任せられると分かったから引退を決めたのだと語る。最終日の朝、健二はいつも通り小屋の前を掃除し、登山者名簿に最後の署名をした。「山は変わらない。変わるのは、ここで出会う人たちだ」。そう言って、健二は小屋を後にした。",
+      "options": [
+       "体力が衰えたから",
+       "小屋が老朽化したから",
+       "台風で小屋が被害を受けたから",
+       "若い後任の夫婦が決まり、安心して任せられると分かったから"
+      ],
+      "answer": 3,
+      "explanation": "The passage explicitly denies declining strength as the reason and states he decided to retire because a young successor couple had been found."
+     },
+     {
+      "id": "n1t3-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "山小屋の物語の内容と合っているものはどれか。",
+      "passage": "北アルプスの山小屋「雲上小屋」で管理人を務める藤原健二は、六十二歳。今シーズン限りで、二十五年間続けた管理人の仕事を終えることにした。健二が管理人になったきっかけは、二十五年前、登山中にこの小屋で命を救われたことだった。当時、吹雪で動けなくなった健二を、当時の管理人が背負って小屋まで運んでくれた。その恩返しがしたいと、健二は会社を辞め、資格を取り、管理人になったのである。今年八月、台風の接近で天候が急変し、下山できなくなった親子三人が小屋に駆け込んできた。小学三年生の男の子は、寒さと恐怖で震えていた。健二は、まず温かい飲み物と毛布を用意し、無線で家族の無事をふもとに知らせた。その夜、男の子は健二に言った。「おじちゃんがいてくれて、よかった」。その言葉を聞いて、健二は二十五年前の自分を思い出した。助けられる側から助ける側へ。自分が受け取ったものを、次の誰かに手渡すことができたのだと、健二は静かに実感したという。引退を決めた理由は、体力の衰えではない。健二は、若い後任の夫婦が決まり、小屋の仕事を安心して任せられると分かったから引退を決めたのだと語る。最終日の朝、健二はいつも通り小屋の前を掃除し、登山者名簿に最後の署名をした。「山は変わらない。変わるのは、ここで出会う人たちだ」。そう言って、健二は小屋を後にした。",
+      "options": [
+       "健二は管理人になって二十五年になる",
+       "親子は下山に成功して小屋には来なかった",
+       "健二は最後の日も小屋の前を掃除しなかった",
+       "後任はまだ決まっていない"
+      ],
+      "answer": 0,
+      "explanation": "He has worked as manager for twenty-five years; the family sheltered at the hut, he cleaned as usual on the last morning, and the successors were decided."
+     },
+     {
+      "id": "n1t3-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が、雑談には見過ごせない役割があるとする理由の一つは何か。",
+      "passage": "職場の雑談は、無駄な時間の代名詞のように語られることがある。業務に関係のない私語は慎むべきだという考え方は、今も根強い。しかし、組織の働き方を研究する筆者から見れば、雑談には見過ごせない役割がある。第一に、雑談は、仕事の相談への心理的な敷居を下げる。普段から気軽に話している相手には、「こんな初歩的なことを聞いてもいいだろうか」というためらいが小さくなるからである。第二に、雑談の中で交わされる何気ない一言が、思わぬ情報の橋渡しになることがある。別の部署の動向や、顧客の小さな変化は、正式な会議よりも、むしろ雑談の場で早く共有される場合が少なくない。もちろん、雑談が長引いて業務を妨げては本末転倒である。筆者が問題にしたいのは、雑談そのものではなく、雑談を一律に排除しようとする姿勢のほうだ。効率だけを物差しにすれば、雑談は切り捨てるべき時間に見える。だが、信頼関係や情報の流れといった、目に見えない土台は、そうした余白の中でこそ育つ。筆者は、雑談を奨励せよと主張しているのではない。休憩時間の会話まで管理しようとするのではなく、働く人々の間に自然な会話が生まれる余白を、組織が意識して残しておくこと。それが結果として、相談しやすく、情報の巡る職場につながるのだというのが、筆者の考えである。",
+      "options": [
+       "雑談が多い職場ほど残業が減るから",
+       "普段から気軽に話している相手には、仕事の相談をしやすくなるから",
+       "雑談をすると会議を開かずに済むから",
+       "雑談によって顧客が増えるから"
+      ],
+      "answer": 1,
+      "explanation": "The first role given is that casual conversation lowers the psychological hurdle to asking work questions."
+     },
+     {
+      "id": "n1t3-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "雑談の中で共有されやすいものとして挙げられているものはどれか。",
+      "passage": "職場の雑談は、無駄な時間の代名詞のように語られることがある。業務に関係のない私語は慎むべきだという考え方は、今も根強い。しかし、組織の働き方を研究する筆者から見れば、雑談には見過ごせない役割がある。第一に、雑談は、仕事の相談への心理的な敷居を下げる。普段から気軽に話している相手には、「こんな初歩的なことを聞いてもいいだろうか」というためらいが小さくなるからである。第二に、雑談の中で交わされる何気ない一言が、思わぬ情報の橋渡しになることがある。別の部署の動向や、顧客の小さな変化は、正式な会議よりも、むしろ雑談の場で早く共有される場合が少なくない。もちろん、雑談が長引いて業務を妨げては本末転倒である。筆者が問題にしたいのは、雑談そのものではなく、雑談を一律に排除しようとする姿勢のほうだ。効率だけを物差しにすれば、雑談は切り捨てるべき時間に見える。だが、信頼関係や情報の流れといった、目に見えない土台は、そうした余白の中でこそ育つ。筆者は、雑談を奨励せよと主張しているのではない。休憩時間の会話まで管理しようとするのではなく、働く人々の間に自然な会話が生まれる余白を、組織が意識して残しておくこと。それが結果として、相談しやすく、情報の巡る職場につながるのだというのが、筆者の考えである。",
+      "options": [
+       "会社の正式な経営計画",
+       "従業員の給与の額",
+       "別の部署の動向や顧客の小さな変化",
+       "顧客の個人情報"
+      ],
+      "answer": 2,
+      "explanation": "The passage says news of other departments and small changes among customers are often shared earlier in casual talk than in formal meetings."
+     },
+     {
+      "id": "n1t3-r13",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が問題にしていることは何か。",
+      "passage": "職場の雑談は、無駄な時間の代名詞のように語られることがある。業務に関係のない私語は慎むべきだという考え方は、今も根強い。しかし、組織の働き方を研究する筆者から見れば、雑談には見過ごせない役割がある。第一に、雑談は、仕事の相談への心理的な敷居を下げる。普段から気軽に話している相手には、「こんな初歩的なことを聞いてもいいだろうか」というためらいが小さくなるからである。第二に、雑談の中で交わされる何気ない一言が、思わぬ情報の橋渡しになることがある。別の部署の動向や、顧客の小さな変化は、正式な会議よりも、むしろ雑談の場で早く共有される場合が少なくない。もちろん、雑談が長引いて業務を妨げては本末転倒である。筆者が問題にしたいのは、雑談そのものではなく、雑談を一律に排除しようとする姿勢のほうだ。効率だけを物差しにすれば、雑談は切り捨てるべき時間に見える。だが、信頼関係や情報の流れといった、目に見えない土台は、そうした余白の中でこそ育つ。筆者は、雑談を奨励せよと主張しているのではない。休憩時間の会話まで管理しようとするのではなく、働く人々の間に自然な会話が生まれる余白を、組織が意識して残しておくこと。それが結果として、相談しやすく、情報の巡る職場につながるのだというのが、筆者の考えである。",
+      "options": [
+       "雑談が長引いて業務を妨げること",
+       "雑談を奨励しすぎること",
+       "雑談を一律に排除しようとする姿勢",
+       "休憩時間を設けること"
+      ],
+      "answer": 2,
+      "explanation": "The author explicitly says the problem is not the chatting itself but the attitude of eliminating it uniformly."
+     },
+     {
+      "id": "n1t3-r14",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "雑談について、筆者の主張として最も適切なものはどれか。",
+      "passage": "職場の雑談は、無駄な時間の代名詞のように語られることがある。業務に関係のない私語は慎むべきだという考え方は、今も根強い。しかし、組織の働き方を研究する筆者から見れば、雑談には見過ごせない役割がある。第一に、雑談は、仕事の相談への心理的な敷居を下げる。普段から気軽に話している相手には、「こんな初歩的なことを聞いてもいいだろうか」というためらいが小さくなるからである。第二に、雑談の中で交わされる何気ない一言が、思わぬ情報の橋渡しになることがある。別の部署の動向や、顧客の小さな変化は、正式な会議よりも、むしろ雑談の場で早く共有される場合が少なくない。もちろん、雑談が長引いて業務を妨げては本末転倒である。筆者が問題にしたいのは、雑談そのものではなく、雑談を一律に排除しようとする姿勢のほうだ。効率だけを物差しにすれば、雑談は切り捨てるべき時間に見える。だが、信頼関係や情報の流れといった、目に見えない土台は、そうした余白の中でこそ育つ。筆者は、雑談を奨励せよと主張しているのではない。休憩時間の会話まで管理しようとするのではなく、働く人々の間に自然な会話が生まれる余白を、組織が意識して残しておくこと。それが結果として、相談しやすく、情報の巡る職場につながるのだというのが、筆者の考えである。",
+      "options": [
+       "雑談を業務として奨励すべきだ",
+       "自然な会話が生まれる余白を組織が意識して残すことが、相談しやすい職場につながる",
+       "効率を物差しにすれば雑談は残すべきだ",
+       "会議をすべて雑談に置き換えるべきだ"
+      ],
+      "answer": 1,
+      "explanation": "The author does not urge promoting chatter, but keeping room for natural conversation, which leads to a workplace where people can consult each other."
+     },
+     {
+      "id": "n1t3-r15",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "Ａが観光列車の利点として挙げているものはどれか。",
+      "passage": "Ａ：地方鉄道の存続策として、私は観光列車の充実を支持する。週末に運行する食堂車付きの観光列車は、県外から多くの観光客を呼び込み、運賃収入だけでなく、沿線の飲食店や土産物店にも売り上げをもたらしている。鉄道が「観光資源」として注目されれば、自治体の支援も得やすくなる。日常の利用が減った今、観光による収入で路線全体を支える発想が必要だと考える。\nＢ：観光列車の人気は理解できる。日常の利用が減っていることは、私も承知している。しかし、地方鉄道の本来の役割は、通学する高校生や、車を運転できない高齢者の日常の足であることだ。観光客は天候や景気に左右され、収入は安定しない。私は、利用の少ない区間はバスへ転換し、残す区間には自治体が運行費用を補助して、朝夕の通勤・通学の便を確実に守るべきだと考える。観光はあくまで補助的な手段にとどめるべきだ。",
+      "options": [
+       "朝夕の通勤・通学の便が増えること",
+       "県外から観光客を呼び込み、沿線の店にも売り上げをもたらすこと",
+       "バスへの転換費用が不要になること",
+       "天候に左右されず収入が安定すること"
+      ],
+      "answer": 1,
+      "explanation": "A states the sightseeing train draws visitors from outside the prefecture and brings sales to shops along the line."
+     },
+     {
+      "id": "n1t3-r16",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "Ｂが懸念していることは何か。",
+      "passage": "Ａ：地方鉄道の存続策として、私は観光列車の充実を支持する。週末に運行する食堂車付きの観光列車は、県外から多くの観光客を呼び込み、運賃収入だけでなく、沿線の飲食店や土産物店にも売り上げをもたらしている。鉄道が「観光資源」として注目されれば、自治体の支援も得やすくなる。日常の利用が減った今、観光による収入で路線全体を支える発想が必要だと考える。\nＢ：観光列車の人気は理解できる。日常の利用が減っていることは、私も承知している。しかし、地方鉄道の本来の役割は、通学する高校生や、車を運転できない高齢者の日常の足であることだ。観光客は天候や景気に左右され、収入は安定しない。私は、利用の少ない区間はバスへ転換し、残す区間には自治体が運行費用を補助して、朝夕の通勤・通学の便を確実に守るべきだと考える。観光はあくまで補助的な手段にとどめるべきだ。",
+      "options": [
+       "観光列車の食堂車の料理の質が低いこと",
+       "自治体が支援をやめてしまうこと",
+       "観光客は天候や景気に左右され、収入が安定しないこと",
+       "高校生が鉄道を利用しなくなること"
+      ],
+      "answer": 2,
+      "explanation": "B explicitly says tourist numbers depend on weather and the economy, so revenue is unstable."
+     },
+     {
+      "id": "n1t3-r17",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "Ｂの主張として最も適切なものはどれか。",
+      "passage": "Ａ：地方鉄道の存続策として、私は観光列車の充実を支持する。週末に運行する食堂車付きの観光列車は、県外から多くの観光客を呼び込み、運賃収入だけでなく、沿線の飲食店や土産物店にも売り上げをもたらしている。鉄道が「観光資源」として注目されれば、自治体の支援も得やすくなる。日常の利用が減った今、観光による収入で路線全体を支える発想が必要だと考える。\nＢ：観光列車の人気は理解できる。日常の利用が減っていることは、私も承知している。しかし、地方鉄道の本来の役割は、通学する高校生や、車を運転できない高齢者の日常の足であることだ。観光客は天候や景気に左右され、収入は安定しない。私は、利用の少ない区間はバスへ転換し、残す区間には自治体が運行費用を補助して、朝夕の通勤・通学の便を確実に守るべきだと考える。観光はあくまで補助的な手段にとどめるべきだ。",
+      "options": [
+       "利用の少ない区間はバスに転換し、残す区間は自治体の補助で朝夕の便を守るべきだ",
+       "観光列車を増やして路線全体を支えるべきだ",
+       "地方鉄道はすべて廃止すべきだ",
+       "観光を鉄道存続の中心に据えるべきだ"
+      ],
+      "answer": 0,
+      "explanation": "B proposes converting little-used sections to buses and subsidising the rest to protect morning/evening services."
+     },
+     {
+      "id": "n1t3-r18",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ＡとＢの立場の違いとして最も適切なものはどれか。",
+      "passage": "Ａ：地方鉄道の存続策として、私は観光列車の充実を支持する。週末に運行する食堂車付きの観光列車は、県外から多くの観光客を呼び込み、運賃収入だけでなく、沿線の飲食店や土産物店にも売り上げをもたらしている。鉄道が「観光資源」として注目されれば、自治体の支援も得やすくなる。日常の利用が減った今、観光による収入で路線全体を支える発想が必要だと考える。\nＢ：観光列車の人気は理解できる。日常の利用が減っていることは、私も承知している。しかし、地方鉄道の本来の役割は、通学する高校生や、車を運転できない高齢者の日常の足であることだ。観光客は天候や景気に左右され、収入は安定しない。私は、利用の少ない区間はバスへ転換し、残す区間には自治体が運行費用を補助して、朝夕の通勤・通学の便を確実に守るべきだと考える。観光はあくまで補助的な手段にとどめるべきだ。",
+      "options": [
+       "Ａは鉄道の廃止を、Ｂは存続を主張している",
+       "Ａは観光による収入で路線を支えようとし、Ｂは日常の足を守ることを優先している",
+       "Ａは自治体の補助を否定し、Ｂは補助を求めている",
+       "Ａはバスへの転換を、Ｂは観光列車を主張している"
+      ],
+      "answer": 1,
+      "explanation": "A would support the line through tourism revenue; B prioritises protecting residents' everyday transport, treating tourism as secondary."
+     },
+     {
+      "id": "n1t3-r19",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "ＡとＢの両方に共通している前提はどれか。",
+      "passage": "Ａ：地方鉄道の存続策として、私は観光列車の充実を支持する。週末に運行する食堂車付きの観光列車は、県外から多くの観光客を呼び込み、運賃収入だけでなく、沿線の飲食店や土産物店にも売り上げをもたらしている。鉄道が「観光資源」として注目されれば、自治体の支援も得やすくなる。日常の利用が減った今、観光による収入で路線全体を支える発想が必要だと考える。\nＢ：観光列車の人気は理解できる。日常の利用が減っていることは、私も承知している。しかし、地方鉄道の本来の役割は、通学する高校生や、車を運転できない高齢者の日常の足であることだ。観光客は天候や景気に左右され、収入は安定しない。私は、利用の少ない区間はバスへ転換し、残す区間には自治体が運行費用を補助して、朝夕の通勤・通学の便を確実に守るべきだと考える。観光はあくまで補助的な手段にとどめるべきだ。",
+      "options": [
+       "観光列車はすでに廃止された",
+       "日常の利用が減り、鉄道の存続が課題になっている",
+       "自治体はすでに運行費用を全額補助している",
+       "バスへの転換は完了している"
+      ],
+      "answer": 1,
+      "explanation": "Both texts take as given that everyday use has fallen (A) and the line's survival/role is in question (B)."
+     },
+     {
+      "id": "n1t3-r20",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "自治体の調査について、正しいものはどれか。",
+      "passage": "都市の騒音が、人々の健康に与える影響が注目されている。ある自治体が実施した調査では、市内在住の四千人を対象に、住まいの周辺の騒音の程度と、睡眠の質について尋ねた。その結果、夜間の騒音が大きい地区の住民は、静かな地区の住民に比べて、睡眠に不満を訴える割合が約二倍高かった。さらに調査では、騒音の大きい地区では、高血圧で通院している人の割合も高い傾向が確認された。調査を担当した研究者は、騒音と健康の因果関係を断定することはできないと断ったうえで、睡眠の妨げが長く続くことが、体調に影響する可能性は高いと述べている。この調査を受けて、自治体は三つの対策を決めた。第一に、幹線道路沿いに遮音壁を設置すること。第二に、夜間の工事の時間帯を制限すること。第三に、新しく建てる住宅には、防音性能の基準を設けることである。筆者は、これらの対策に加えて、騒音のデータを地図上で公開し、住民自身が住まいの環境を選ぶ際の材料にできるようにすべきだと考える。騒音は目に見えないため、問題として共有されにくい。数値を示し、見える形にすること。それが、静かな街を守る第一歩だと筆者は述べている。",
+      "options": [
+       "市内在住の四千人を対象に、騒音の程度と睡眠の質を尋ねた",
+       "全国の四万人を対象に、聴力を測定した",
+       "騒音と健康の因果関係が証明された",
+       "静かな地区のほうが睡眠への不満が多かった"
+      ],
+      "answer": 0,
+      "explanation": "The passage explicitly states the survey covered 4,000 city residents and asked about noise levels and quality of sleep."
+     },
+     {
+      "id": "n1t3-r21",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "調査の結果について、述べられていることは何か。",
+      "passage": "都市の騒音が、人々の健康に与える影響が注目されている。ある自治体が実施した調査では、市内在住の四千人を対象に、住まいの周辺の騒音の程度と、睡眠の質について尋ねた。その結果、夜間の騒音が大きい地区の住民は、静かな地区の住民に比べて、睡眠に不満を訴える割合が約二倍高かった。さらに調査では、騒音の大きい地区では、高血圧で通院している人の割合も高い傾向が確認された。調査を担当した研究者は、騒音と健康の因果関係を断定することはできないと断ったうえで、睡眠の妨げが長く続くことが、体調に影響する可能性は高いと述べている。この調査を受けて、自治体は三つの対策を決めた。第一に、幹線道路沿いに遮音壁を設置すること。第二に、夜間の工事の時間帯を制限すること。第三に、新しく建てる住宅には、防音性能の基準を設けることである。筆者は、これらの対策に加えて、騒音のデータを地図上で公開し、住民自身が住まいの環境を選ぶ際の材料にできるようにすべきだと考える。騒音は目に見えないため、問題として共有されにくい。数値を示し、見える形にすること。それが、静かな街を守る第一歩だと筆者は述べている。",
+      "options": [
+       "騒音の大きい地区では、睡眠に不満を訴える割合が静かな地区の約二倍だった",
+       "騒音の大きい地区では、高血圧の人は一人もいなかった",
+       "睡眠への不満は、すべての地区で同じ割合だった",
+       "騒音の小さい地区ほど通院する人が多かった"
+      ],
+      "answer": 0,
+      "explanation": "The result stated is that dissatisfaction with sleep was about twice as high in noisy districts as in quiet ones."
+     },
+     {
+      "id": "n1t3-r22",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "自治体が決めた対策に含まれていないものはどれか。",
+      "passage": "都市の騒音が、人々の健康に与える影響が注目されている。ある自治体が実施した調査では、市内在住の四千人を対象に、住まいの周辺の騒音の程度と、睡眠の質について尋ねた。その結果、夜間の騒音が大きい地区の住民は、静かな地区の住民に比べて、睡眠に不満を訴える割合が約二倍高かった。さらに調査では、騒音の大きい地区では、高血圧で通院している人の割合も高い傾向が確認された。調査を担当した研究者は、騒音と健康の因果関係を断定することはできないと断ったうえで、睡眠の妨げが長く続くことが、体調に影響する可能性は高いと述べている。この調査を受けて、自治体は三つの対策を決めた。第一に、幹線道路沿いに遮音壁を設置すること。第二に、夜間の工事の時間帯を制限すること。第三に、新しく建てる住宅には、防音性能の基準を設けることである。筆者は、これらの対策に加えて、騒音のデータを地図上で公開し、住民自身が住まいの環境を選ぶ際の材料にできるようにすべきだと考える。騒音は目に見えないため、問題として共有されにくい。数値を示し、見える形にすること。それが、静かな街を守る第一歩だと筆者は述べている。",
+      "options": [
+       "幹線道路沿いに遮音壁を設置すること",
+       "夜間の工事の時間帯を制限すること",
+       "騒音の大きい地区の住民に引っ越し費用を補助すること",
+       "新しい住宅に防音性能の基準を設けること"
+      ],
+      "answer": 2,
+      "explanation": "The three measures decided are sound barriers, limits on night construction hours, and soundproofing standards for new housing; relocation subsidies are not mentioned."
+     },
+     {
+      "id": "n1t3-r23",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "騒音問題について、筆者の主張として最も適切なものはどれか。",
+      "passage": "都市の騒音が、人々の健康に与える影響が注目されている。ある自治体が実施した調査では、市内在住の四千人を対象に、住まいの周辺の騒音の程度と、睡眠の質について尋ねた。その結果、夜間の騒音が大きい地区の住民は、静かな地区の住民に比べて、睡眠に不満を訴える割合が約二倍高かった。さらに調査では、騒音の大きい地区では、高血圧で通院している人の割合も高い傾向が確認された。調査を担当した研究者は、騒音と健康の因果関係を断定することはできないと断ったうえで、睡眠の妨げが長く続くことが、体調に影響する可能性は高いと述べている。この調査を受けて、自治体は三つの対策を決めた。第一に、幹線道路沿いに遮音壁を設置すること。第二に、夜間の工事の時間帯を制限すること。第三に、新しく建てる住宅には、防音性能の基準を設けることである。筆者は、これらの対策に加えて、騒音のデータを地図上で公開し、住民自身が住まいの環境を選ぶ際の材料にできるようにすべきだと考える。騒音は目に見えないため、問題として共有されにくい。数値を示し、見える形にすること。それが、静かな街を守る第一歩だと筆者は述べている。",
+      "options": [
+       "騒音のデータを地図上で公開し、住民が住まいの環境を選ぶ際の材料にできるようにすべきだ",
+       "騒音対策は遮音壁の設置だけで十分だ",
+       "騒音と健康の因果関係は断定できる",
+       "住民は騒音の大きい地区に住むべきではない"
+      ],
+      "answer": 0,
+      "explanation": "Beyond the city's three measures, the author argues noise data should be published on a map so residents can use it when choosing where to live."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n1t3-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "劇団の二人はこのあと、まず何をすることにしましたか。",
+      "passage": null,
+      "options": [
+       "事務室で体育館の空き状況を確認する",
+       "稽古の日程表を作る",
+       "台本を人数分コピーする",
+       "出演者に役を伝える"
+      ],
+      "answer": 0,
+      "explanation": "They agree to check the gym's availability at the office first, because rehearsal dates cannot be fixed until they know it.",
+      "transcript": "女：今度の卒業公演、劇の台本は決まったけど、稽古の日程がまだ決まっていないね。\n男：うん。体育館が使える日が限られているから、まず施設の空き状況を確認しないと、稽古の日は決められないよ。\n女：そうだね。じゃあ、今日の放課後、二人で事務室に行って、体育館の空き状況を聞いてこよう。その結果を見てから、稽古の日程表を作ろう。\n男：分かった。台本のコピーは、日程が決まってから人数分用意すればいいね。",
+      "audio": "assets/audio/model-tests/n1/t3-l01.mp3"
+     },
+     {
+      "id": "n1t3-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "町工場の技術について、教授の話の要点として最も適切なものはどれですか。",
+      "passage": null,
+      "options": [
+       "宇宙開発は大企業だけが担っている",
+       "町工場の技術はすでに失われつつある",
+       "衛星の部品はすべて手作業で作られている",
+       "規模ではなく、蓄積された技術を次世代へ伝えることが大切だ"
+      ],
+      "answer": 3,
+      "explanation": "The professor's point is that what matters is not the size of the firm but passing accumulated workshop skill to the next generation.",
+      "transcript": "先生：今日は、町工場の技術が宇宙開発に生かされている例をお話しします。人工衛星の部品には、ミクロン単位の精度で金属を削る技術が必要です。その加工を担っているのは、大企業だけではありません。従業員十人ほどの町工場が、長年培った職人の勘と最新の測定機器を組み合わせて、衛星の心臓部の部品を作っているのです。大切なのは、規模の大きさではなく、現場で蓄積された技術を、次の世代にどう伝えるかです。",
+      "audio": "assets/audio/model-tests/n1/t3-l02.mp3"
+     },
+     {
+      "id": "n1t3-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "陶芸家が工房を移した一番の理由は何ですか。",
+      "passage": null,
+      "options": [
+       "家賃が安かったから",
+       "静かな環境で働きたかったから",
+       "作品に使う粘土が工房の近くで採れるから",
+       "弟子が増えたから"
+      ],
+      "answer": 2,
+      "explanation": "She says the decisive reason was that clay can be dug from the hill behind the new workshop; rent and quiet were secondary.",
+      "transcript": "男：先生は去年、工房を山あいの村に移されましたね。何か理由があったのですか。\n女：はい。街の工房では、土を掘る場所から遠くて、いつも運んでもらっていました。でも、自分の作品には、その土地の土そのものの味わいが大切なんです。村では、工房の裏山から粘土が採れるでしょう。それが一番の理由です。家賃が安いこともありますし、静かな環境も気に入っていますが。\n男：土へのこだわりが、移転の決め手だったのですね。",
+      "audio": "assets/audio/model-tests/n1/t3-l03.mp3"
+     },
+     {
+      "id": "n1t3-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "商店街の祭りについて、話し合いの結果、どうすることになりましたか。",
+      "passage": null,
+      "options": [
+       "祭りを一週間早める",
+       "祭りを中止する",
+       "駐車場を新しく作る",
+       "祭りは例年通りの日程で、大学と協力して学生に出演してもらう"
+      ],
+      "answer": 3,
+      "explanation": "They keep the usual second-week date and instead cooperate with the university on student stage performances.",
+      "transcript": "女：商店街の秋祭りですが、今年は例年より一週間早めて、十月の第一週にしたいという案が出ています。\n男：ただ、その週は近くの大学の学園祭と重なります。若いお客さんは増えるかもしれませんが、駐車場の混雑が心配です。\n女：そうですね。では、日程は例年通り十月の第二週のままで、その代わり、大学と協力して、学生のステージ出演をお願いすることにしましょう。\n男：それがいいと思います。駐車場は臨時の場所を借りる方向で調整しましょう。",
+      "audio": "assets/audio/model-tests/n1/t3-l04.mp3"
+     },
+     {
+      "id": "n1t3-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "地域通貨について、話し手が最も伝えたいことは何ですか。",
+      "passage": null,
+      "options": [
+       "地域通貨で物価を下げること",
+       "大型店の出店を禁止すること",
+       "地元で買うという意識を広げることに地域通貨の価値があること",
+       "商店街の券のデザインを新しくすること"
+      ],
+      "answer": 2,
+      "explanation": "The speaker says the real value of local currency is spreading the awareness of buying locally, more than the amounts involved.",
+      "transcript": "女：地域通貨という仕組みをご存じですか。商店街でだけ使える券を発行し、地域の中でお金を循環させようという試みです。大型店に流れたお金は、そのまま地域の外へ出てしまいます。しかし、地域通貨で買えば、そのお金は地域の店から店へと巡り、地元に残り続けます。私は、金額の大きさ以上に、「地元で買う」という意識を住民の間に広げることこそ、この仕組みの本当の価値だと思っています。",
+      "audio": "assets/audio/model-tests/n1/t3-l05.mp3"
+     },
+     {
+      "id": "n1t3-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "引っ越しの準備で、男の人はこのあと、まず何をすることにしましたか。",
+      "passage": null,
+      "options": [
+       "粗大ごみを申し込む",
+       "本棚の本を箱に詰める",
+       "服を箱に詰める",
+       "引っ越し業者に電話する"
+      ],
+      "answer": 1,
+      "explanation": "The man decides to start today by packing the books from the bookshelf; the woman will apply for bulky-waste collection tomorrow.",
+      "transcript": "男：引っ越しの日まであと一週間だね。荷造り、どこから手をつけようか。\n女：まずは、本や食器みたいに、毎日使わないものから箱に詰めていくのがいいと思うよ。服や洗面用具は最後でいいんじゃない。\n男：そうだね。じゃあ、今日は本棚の本から詰めていこう。箱とガムテープは、昨日買ってきたのがあるから。\n女：うん。粗大ごみの申し込みは、私が明日、市のホームページからしておくね。",
+      "audio": "assets/audio/model-tests/n1/t3-l06.mp3"
+     },
+     {
+      "id": "n1t3-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "映画監督がデビュー作で苦労したこととして述べていることは何ですか。",
+      "passage": null,
+      "options": [
+       "出演者を集めること",
+       "予算が足りなかったこと",
+       "撮影日数が限られ、天気が崩れると撮り直せなかったこと",
+       "脚本を書く時間がなかったこと"
+      ],
+      "answer": 2,
+      "explanation": "She says the hardest part was the limited number of shooting days — bad weather meant a scene could not be reshot at all.",
+      "transcript": "男：監督のデビュー作は、低予算の作品だったそうですね。\n女：ええ。出演者もスタッフも少なくて、私自身が照明の助手まで兼ねていました。一番苦労したのは、お金の問題ではありません。撮影できる日数が限られていたので、天気が崩れると、その日の場面を丸ごと撮り直せなくなることでした。だから、雨の日でも撮れるように、脚本を何度も書き直しました。\n男：制約が、かえって工夫を生んだのですね。",
+      "audio": "assets/audio/model-tests/n1/t3-l07.mp3"
+     },
+     {
+      "id": "n1t3-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "海岸清掃について、話し合いの結果、どうすることになりましたか。",
+      "passage": null,
+      "options": [
+       "参加者の募集を続ける",
+       "募集を締め切り、道具を追加注文する",
+       "清掃の場所を変更する",
+       "清掃を来月に延期する"
+      ],
+      "answer": 1,
+      "explanation": "They decide to close applications and order extra supplies, since the tools on hand will not cover twice as many participants.",
+      "transcript": "男：来月の海岸清掃のボランティアですが、参加希望者が去年の倍の二百人を超えました。\n女：うれしいことですが、道具が足りませんね。ごみ袋と軍手は、去年の在庫では全員分に届きません。\n男：では、参加者の募集は一度締め切って、道具を追加で注文しましょう。受付の担当も増やしたほうがよさそうです。\n女：分かりました。道具の注文は私が担当します。受付の増員は、学生ボランティアの代表に相談しましょう。",
+      "audio": "assets/audio/model-tests/n1/t3-l08.mp3"
+     },
+     {
+      "id": "n1t3-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "講演者の話の主旨として最も適切なものはどれですか。",
+      "passage": null,
+      "options": [
+       "若者は方言を使うべきだ",
+       "方言は標準語に統一すべきだ",
+       "消えゆく方言を、まず記録して後世に残すことが急がれる",
+       "方言の辞典はすでに完成している"
+      ],
+      "answer": 2,
+      "explanation": "The speaker's main point is that recording disappearing dialects for posterity is urgent, whether or not they remain in daily use.",
+      "transcript": "男：本日は、消えゆく方言を記録する活動についてお話しします。方言は、その土地の暮らしや自然を表す言葉の宝庫です。例えば、雪の状態を表す言葉が十以上もある地域があります。しかし、若い世代が方言を使わなくなり、このままでは多くの言葉が、記録されないまま消えてしまいます。私たちは、各地のお年寄りの話を録音し、文字に起こして残す活動を続けています。方言を日常で使うかどうかは別として、まず記録し、後世に残すことが急務なのです。",
+      "audio": "assets/audio/model-tests/n1/t3-l09.mp3"
+     },
+     {
+      "id": "n1t3-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "予算表について、部下はこのあと、何をしなければなりませんか。",
+      "passage": null,
+      "options": [
+       "経理部に謝罪の文面を提出する",
+       "最新の単価で予算表を作り直し、課長の確認を受けてから経理部に再提出する",
+       "去年の単価のまま資料を提出する",
+       "広告会社に値下げを交渉する"
+      ],
+      "answer": 1,
+      "explanation": "The boss instructs her to redo the budget sheet with the latest unit prices, get his check tomorrow morning, and only then resubmit it to accounting.",
+      "transcript": "女：課長、先ほどの予算会議の件ですが、広告費の見積もりが、提出した資料と実際の請求額で食い違っていると指摘を受けました。\n男：そうか。原因は確認できているのかい。\n女：はい。資料に去年の単価を使ったまま更新していなかったのが原因です。\n男：分かった。では、最新の単価で予算表を作り直して、明日午前中に、私の確認を受けてから、経理部に再提出してくれ。謝罪の文面は、その後で一緒に考えよう。\n女：承知しました。まず予算表を作り直します。",
+      "audio": "assets/audio/model-tests/n1/t3-l10.mp3"
+     },
+     {
+      "id": "n1t3-l11",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "棋士が海外で学ぶことにした一番の理由は何ですか。",
+      "passage": null,
+      "options": [
+       "自分の将棋が型にはまってきたという危機感から",
+       "チェスの選手になりたいから",
+       "海外のスポンサーに招かれたから",
+       "将棋の対局が減ったから"
+      ],
+      "answer": 0,
+      "explanation": "He says the main reason is his sense of crisis that his shogi had settled into a fixed pattern and his growth would stop.",
+      "transcript": "女：将棋の佐伯八段は、来月から半年間、海外に滞在されるそうですね。\n男：はい。向こうのチェスのトップ選手たちと交流しながら、異なる思考法を学びたいんです。将棋とは全く違うゲームですが、先を読む力の鍛え方には、共通する部分もあるはずです。一番の理由は、自分の将棋が型にはまってきたと感じたことです。このままでは成長が止まってしまう。その危機感が、海外行きを決めさせました。\n女：帰国後の棋風の変化が楽しみですね。",
+      "audio": "assets/audio/model-tests/n1/t3-l11.mp3"
+     },
+     {
+      "id": "n1t3-l12",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "飼育員によると、この水族館の夜間公開の特徴は何ですか。",
+      "passage": null,
+      "options": [
+       "水槽の数を増やしていること",
+       "照明を落とし、夜行性の生き物の活発な様子を見られること",
+       "昼間より入館料が安いこと",
+       "餌やりを中止していること"
+      ],
+      "answer": 1,
+      "explanation": "The keeper explains that lighting is lowered so visitors can watch nocturnal animals become active — the feature of the night opening.",
+      "transcript": "アナウンス：飼育員の高野さんに、夏の夜間公開について伺います。\n飼育員：当館の夜間公開では、昼間とは照明を大きく変えています。多くの水槽は明かりを落とし、夜行性の生き物が活発に動く様子を見ていただけるようにしています。例えば、昼間は岩陰に隠れているタコが、夜になると水槽の中を泳ぎ回るんです。餌やりの見学も、夜は夜行性の魚を中心に行います。暗さに目が慣れるまで、少し時間はかかりますが、それも含めて、夜の海の世界を楽しんでいただければと思います。",
+      "audio": "assets/audio/model-tests/n1/t3-l12.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -24,9 +24,9 @@ test('bundled model tests validate and match promised counts', () => {
   const expected = { N5: 50, N4: 55, N3: 60, N2: 65, N1: 70 };
   for (const lv of M.LEVELS) {
     const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'modeltests_' + lv.toLowerCase() + '.json'), 'utf8'));
-    assert.equal(data.length, 2, lv + ': two tests per level');
+    assert.equal(data.length, 3, lv + ': three tests per level');
     assert.deepEqual(data.map(t => t.id).sort(),
-      ['model-' + lv.toLowerCase() + '-1', 'model-' + lv.toLowerCase() + '-2'], lv + ' test ids');
+      ['model-' + lv.toLowerCase() + '-1', 'model-' + lv.toLowerCase() + '-2', 'model-' + lv.toLowerCase() + '-3'], lv + ' test ids');
     const prompts = new Set();
     for (const t of data) {
       assert.equal(M.validateTest(t).length, 0, lv + '/' + t.id + ': ' + M.validateTest(t).join('; '));
@@ -50,6 +50,12 @@ test('sessions are keyed per test, not per level', () => {
   assert.equal(s.testId, 'model-n5-1');
   assert.ok(M.normalizeSession(JSON.parse(JSON.stringify(s)), a), 'session resumes against its own test');
   assert.equal(M.normalizeSession(JSON.parse(JSON.stringify(s)), b), null, 'session for test 1 must not resume against test 2');
+  const c = fakeTest('N5', 2); c.id = 'model-n5-3';
+  assert.equal(M.normalizeSession(JSON.parse(JSON.stringify(s)), c), null, 'session for test 1 must not resume against test 3');
+  const s3 = M.newSession(c, 1000);
+  assert.equal(s3.testId, 'model-n5-3');
+  assert.ok(M.normalizeSession(JSON.parse(JSON.stringify(s3)), c), 'test 3 session resumes against test 3');
+  assert.equal(M.normalizeSession(JSON.parse(JSON.stringify(s3)), a), null, 'session for test 3 must not resume against test 1');
   // Scoring is independent per test object.
   const answers = {};
   for (const q of M.allQuestions(b)) answers[q.id] = q.answer;

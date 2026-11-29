@@ -2068,5 +2068,1040 @@
     ]
    }
   ]
+ },
+ {
+  "id": "model-n2-3",
+  "level": "N2",
+  "title": "Pengo Model Test N2-3",
+  "version": 1,
+  "sections": [
+   {
+    "id": "vocabulary",
+    "label": "Language Knowledge (Vocabulary)",
+    "minutes": 35,
+    "questions": [
+     {
+      "id": "n2t3-v01",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "庭の木々が茂って、夏は涼しい影を作る。「茂って」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "しげって",
+       "もって",
+       "しげて",
+       "もげって"
+      ],
+      "answer": 0,
+      "explanation": "茂る is read しげる (shigeru), 'to grow thick/luxuriant'; 茂って is its te-form, しげって."
+     },
+     {
+      "id": "n2t3-v02",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "ご注文は確かに承りました。「承りました」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "しょうりました",
+       "うけとりました",
+       "しょうにんしました",
+       "うけたまわりました"
+      ],
+      "answer": 3,
+      "explanation": "承る is the humble verb うけたまわる (uketamawaru), 'to accept/hear (a request)'; 承りました is its polite past form."
+     },
+     {
+      "id": "n2t3-v03",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "不足分は、来月の予算で補うことになった。「補う」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "おぎなう",
+       "ほじゅうう",
+       "つぐなう",
+       "たすう"
+      ],
+      "answer": 0,
+      "explanation": "補う is read おぎなう (oginau), 'to make up for / compensate'. つぐなう (償う) is a different verb, 'to atone for'."
+     },
+     {
+      "id": "n2t3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "彼は子どものころから宇宙飛行士に憧れていた。「憧れていた」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "どうけていた",
+       "しょうれていた",
+       "あこがれていた",
+       "あこがっていた"
+      ],
+      "answer": 2,
+      "explanation": "憧れる is read あこがれる (akogareru), 'to long for / admire'."
+     },
+     {
+      "id": "n2t3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "隣の家には広い庭があって羨ましい。「羨ましい」の読み方として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "せんましい",
+       "うらやばしい",
+       "うらやましい",
+       "せんやましい"
+      ],
+      "answer": 2,
+      "explanation": "羨ましい is read うらやましい (urayamashii), 'enviable'."
+     },
+     {
+      "id": "n2t3-v06",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "サービスの質を（　かいぜん　）するため、会社は研修を行った。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "改善",
+       "改膳",
+       "海善",
+       "解善"
+      ],
+      "answer": 0,
+      "explanation": "改善 (kaizen) means 'improvement'; the other three are not words for かいぜん in this sense."
+     },
+     {
+      "id": "n2t3-v07",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "台風のため、明日の試合は来週に（　えんき　）された。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "演期",
+       "遠期",
+       "塩期",
+       "延期"
+      ],
+      "answer": 3,
+      "explanation": "延期 (enki) means 'postponement'; a match put off because of a typhoon is 延期される."
+     },
+     {
+      "id": "n2t3-v08",
+      "section": "vocabulary",
+      "type": "word-formation",
+      "prompt": "大事な発表の前で、彼は（　きんちょう　）して声が震えた。（　　）に入る漢字として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "謹張",
+       "緊張",
+       "金張",
+       "緊帳"
+      ],
+      "answer": 1,
+      "explanation": "緊張 (kinchou) means 'nervousness/tension'; the other combinations are not the word きんちょう."
+     },
+     {
+      "id": "n2t3-v09",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "彼は忙しいときでも、約束の時間をきちんと（　　）。",
+      "passage": null,
+      "options": [
+       "守られた",
+       "守った",
+       "守らせた",
+       "守る"
+      ],
+      "answer": 3,
+      "explanation": "The stem states a general habit (忙しいときでも), so the dictionary form 守る fits: he always keeps the promised time. 守られた is passive, 守らせた causative, and 守った is a one-off past event."
+     },
+     {
+      "id": "n2t3-v10",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "指示が（　　）でなかったため、作業員が間違った手順で進めてしまった。",
+      "passage": null,
+      "options": [
+       "明白",
+       "明快",
+       "明朗",
+       "明確"
+      ],
+      "answer": 3,
+      "explanation": "明確 (clear/definite) is the standard collocation for 指示が明確でない. 明白 describes facts being obvious, 明快 a clear-cut explanation style, and 明朗 a cheerful personality or transparent pricing — none describes work instructions."
+     },
+     {
+      "id": "n2t3-v11",
+      "section": "vocabulary",
+      "type": "context",
+      "prompt": "店員は客の質問に（　　）答え、好感を持たれた。",
+      "passage": null,
+      "options": [
+       "丁寧に",
+       "乱暴に",
+       "適当に",
+       "丁寧く"
+      ],
+      "answer": 0,
+      "explanation": "丁寧に答える (answer politely and carefully) is why the clerk made a good impression. 乱暴に (roughly) and 適当に (carelessly) would contradict 好感を持たれた, and 丁寧く is not a word."
+     },
+     {
+      "id": "n2t3-v12",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "窓の外を見ると、いつのまにか雪が積もっていた。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "急に",
+       "わざわざ",
+       "知らないうちに",
+       "相変わらず"
+      ],
+      "answer": 2,
+      "explanation": "いつのまにか means 'before one knows it / without noticing', i.e. 知らないうちに."
+     },
+     {
+      "id": "n2t3-v13",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "難しいと思っていた試験は、案外簡単だった。下線の言葉に意味が最も近いものはどれですか。",
+      "passage": null,
+      "options": [
+       "思った通り",
+       "非常に",
+       "予想に反して",
+       "いつものように"
+      ],
+      "answer": 2,
+      "explanation": "案外 means 'contrary to expectations / unexpectedly', i.e. 予想に反して."
+     },
+     {
+      "id": "n2t3-v14",
+      "section": "vocabulary",
+      "type": "paraphrase",
+      "prompt": "あいにく今日は店が休みで、買い物ができなかった。意味が最も近い文はどれですか。",
+      "passage": null,
+      "options": [
+       "今日は店が休みで、残念ながら買い物ができなかった。",
+       "今日は店が休みで、運良く買い物ができた。",
+       "今日は店が休みで、当然買い物ができなかった。",
+       "今日は店が休みで、買い物をする気がなかった。"
+      ],
+      "answer": 0,
+      "explanation": "あいにく expresses regret: 'unfortunately'. Only the second sentence keeps both the regret and the fact that shopping was impossible."
+     },
+     {
+      "id": "n2t3-v15",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「預かる」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "駅のロッカーに荷物を預かることができる。",
+       "彼は試験を預かって合格した。",
+       "彼女は歌を預かるのが上手だ。",
+       "友人の子どもを一日預かることになった。"
+      ],
+      "answer": 3,
+      "explanation": "預かる means 'to take (something/someone) into one's care'. Looking after a friend's child fits; a locker takes the intransitive-side 預ける for the depositor, and exams/songs cannot be 預かる."
+     },
+     {
+      "id": "n2t3-v16",
+      "section": "vocabulary",
+      "type": "usage",
+      "prompt": "「味わう」の使い方として正しい文はどれですか。",
+      "passage": null,
+      "options": [
+       "彼は料理の味を味わうために目をつぶった。",
+       "旅行先で、地元の料理をゆっくり味わった。",
+       "電車が人を味わって運ぶ。",
+       "彼女はドアを味わって開けた。"
+      ],
+      "answer": 1,
+      "explanation": "味わう means 'to taste/savour (food, or an experience)'. Only savouring local food on a trip is a correct use."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "label": "Language Knowledge (Grammar)",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2t3-g01",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "大事な取引先との約束があるので、体調が悪くても会社に行か（　　）。",
+      "passage": null,
+      "options": [
+       "ざるをいられない",
+       "ざるを得ない",
+       "ないざるを得ない",
+       "ざるが得ない"
+      ],
+      "answer": 1,
+      "explanation": "〜ざるを得ない means 'have no choice but to': 行かざるを得ない. The other three are not grammatical forms."
+     },
+     {
+      "id": "n2t3-g02",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "申し訳ございません。そのご要望には、規定によりお応えし（　　）。何卒ご了承ください。",
+      "passage": null,
+      "options": [
+       "かねないです",
+       "すぎます",
+       "かねてください",
+       "かねます"
+      ],
+      "answer": 3,
+      "explanation": "〜かねます is the formal I am unable to... used in refusals: お応えしかねます. かねない would mean might respond (the opposite), and すぎます does not form this pattern."
+     },
+     {
+      "id": "n2t3-g03",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この薬は副作用が強いので、医師の指示なしに子どもへ飲ませ（　　）。",
+      "passage": null,
+      "options": [
+       "得ない",
+       "得る",
+       "すぎる",
+       "にくい"
+      ],
+      "answer": 0,
+      "explanation": "〜得ない (えない) means cannot possibly: with strong side effects, the medicine cannot be given without a doctor’s instruction. 得る would state the opposite possibility, and すぎる/にくい do not express this impossibility."
+     },
+     {
+      "id": "n2t3-g04",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この奨学金は、国籍や年齢を（　　）、誰でも応募できます。",
+      "passage": null,
+      "options": [
+       "問いて",
+       "問うほど",
+       "問わず",
+       "問えば"
+      ],
+      "answer": 2,
+      "explanation": "Noun + を問わず means 'regardless of': regardless of nationality or age, anyone may apply."
+     },
+     {
+      "id": "n2t3-g05",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "彼は日本に来たばかりで、漢字（　　）、ひらがなもまだ十分に読めない。",
+      "passage": null,
+      "options": [
+       "をおろか",
+       "はおろかも",
+       "はおろか",
+       "におろか"
+      ],
+      "answer": 2,
+      "explanation": "Noun + はおろか means 'let alone / not to mention': let alone kanji, he cannot yet read even hiragana well. Only はおろか is grammatical here."
+     },
+     {
+      "id": "n2t3-g06",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "新しい自転車を買った（　　）、忙しくて一度も乗っていない。",
+      "passage": null,
+      "options": [
+       "ものの",
+       "ものだから",
+       "ものなら",
+       "ものか"
+      ],
+      "answer": 0,
+      "explanation": "Plain form + ものの is concessive: 'although I bought a new bicycle, I have not ridden it even once'."
+     },
+     {
+      "id": "n2t3-g07",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この町の人口は、少子化の影響で少しずつ減り（　　）。",
+      "passage": null,
+      "options": [
+       "つついる",
+       "つつあった",
+       "つつする",
+       "つつある"
+      ],
+      "answer": 3,
+      "explanation": "Verb stem + つつある shows an ongoing change: the population is gradually decreasing."
+     },
+     {
+      "id": "n2t3-g08",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "進学するか就職するか、長く悩んだ（　　）、彼は地元で就職することにした。",
+      "passage": null,
+      "options": [
+       "あげくも",
+       "あげく",
+       "あげくさえ",
+       "あげくまで"
+      ],
+      "answer": 1,
+      "explanation": "V-た form + あげく(に) means 'after much (worrying/deliberation), in the end...'."
+     },
+     {
+      "id": "n2t3-g09",
+      "section": "grammar",
+      "type": "sentence-grammar",
+      "prompt": "この公園は、子ども（　　）、大人も楽しめる施設がそろっている。",
+      "passage": null,
+      "options": [
+       "に限って",
+       "に限らず",
+       "に限り",
+       "に限るほど"
+      ],
+      "answer": 1,
+      "explanation": "Noun + に限らず means 'not limited to': not only children but adults too can enjoy the facilities."
+     },
+     {
+      "id": "n2t3-g10",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼は雨が降り始めたにもかかわらず、傘もささずに歩き続けた」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "彼は、傘も雨が降り始めたにもかかわらず、ささずに歩き続けた。",
+       "彼は、歩き続けた、雨が降り始めたにもかかわらず傘もささずに。",
+       "彼は、ささずに雨が降り始めたにもかかわらず、傘も歩き続けた。",
+       "彼は、雨が降り始めたにもかかわらず、傘もささずに歩き続けた。"
+      ],
+      "answer": 3,
+      "explanation": "The concessive clause 雨が降り始めたにもかかわらず comes first, then 傘もささずに, then the main predicate 歩き続けた."
+     },
+     {
+      "id": "n2t3-g11",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「この店は、安いだけでなく、味も良いことで評判になっている」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "この店は、安いだけでなく、味も良いことで評判になっている。",
+       "この店は、味も安いだけでなく、良いことで評判になっている。",
+       "この店は、評判になっている、安いだけでなく味も良いことで。",
+       "この店は、良いことで安いだけでなく、味も評判になっている。"
+      ],
+      "answer": 0,
+      "explanation": "安いだけでなく (not only cheap) must precede 味も良いことで, and 評判になっている is the main predicate."
+     },
+     {
+      "id": "n2t3-g12",
+      "section": "grammar",
+      "type": "sentence-composition",
+      "prompt": "「彼女は将来のために、働きながら夜の学校で資格の勉強をしている」という内容を表す文として、正しい組み立てはどれですか。",
+      "passage": null,
+      "options": [
+       "彼女は、勉強を将来のために、働きながら夜の学校で資格のしている。",
+       "彼女は、夜の学校で働きながら将来のために、資格の勉強をしている。",
+       "彼女は、将来のために、働きながら夜の学校で資格の勉強をしている。",
+       "彼女は、している、将来のために働きながら夜の学校で資格の勉強を。"
+      ],
+      "answer": 2,
+      "explanation": "Purpose 将来のために → manner 働きながら → place 夜の学校で → object and predicate 資格の勉強をしている, in that order."
+     },
+     {
+      "id": "n2t3-g13",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 1 】に入る最もよいものはどれですか。",
+      "passage": "社員各位\n人事部からのお知らせ\n今年度の社内研修について\n今年度は、業務に必要な知識を広く学べるよう、オンライン研修を実施いたします。受講の申し込みは、社内ホームページ【 1 】受け付けます。研修は来月から再来月に【 2 】、全６回行われます。\n今回の研修では、経験の浅い社員でも、実務に役立つ新しいスキルを身につけ【 3 】よう、演習を多く取り入れています。なお、各回とも定員が決まっておりますので、定員に達した場合、希望しても受講できなくなる【 4 】。お早めにお申し込みください。\n研修に関するお問い合わせは、人事部研修担当までお願いいたします。",
+      "options": [
+       "を通しての",
+       "を通じる",
+       "を通じて",
+       "が通じて"
+      ],
+      "answer": 2,
+      "explanation": "Noun + を通じて means 'through/via': applications are accepted via the internal homepage."
+     },
+     {
+      "id": "n2t3-g14",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 2 】に入る最もよいものはどれですか。",
+      "passage": "社員各位\n人事部からのお知らせ\n今年度の社内研修について\n今年度は、業務に必要な知識を広く学べるよう、オンライン研修を実施いたします。受講の申し込みは、社内ホームページ【 1 】受け付けます。研修は来月から再来月に【 2 】、全６回行われます。\n今回の研修では、経験の浅い社員でも、実務に役立つ新しいスキルを身につけ【 3 】よう、演習を多く取り入れています。なお、各回とも定員が決まっておりますので、定員に達した場合、希望しても受講できなくなる【 4 】。お早めにお申し込みください。\n研修に関するお問い合わせは、人事部研修担当までお願いいたします。",
+      "options": [
+       "にわたって",
+       "にわたりたい",
+       "にわたるほど",
+       "にわたれば"
+      ],
+      "answer": 0,
+      "explanation": "Noun/time + にわたって expresses a span: the training runs over the period from next month to the month after, six sessions in total."
+     },
+     {
+      "id": "n2t3-g15",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 3 】に入る最もよいものはどれですか。",
+      "passage": "社員各位\n人事部からのお知らせ\n今年度の社内研修について\n今年度は、業務に必要な知識を広く学べるよう、オンライン研修を実施いたします。受講の申し込みは、社内ホームページ【 1 】受け付けます。研修は来月から再来月に【 2 】、全６回行われます。\n今回の研修では、経験の浅い社員でも、実務に役立つ新しいスキルを身につけ【 3 】よう、演習を多く取り入れています。なお、各回とも定員が決まっておりますので、定員に達した場合、希望しても受講できなくなる【 4 】。お早めにお申し込みください。\n研修に関するお問い合わせは、人事部研修担当までお願いいたします。",
+      "options": [
+       "得ない",
+       "かねる",
+       "がたい",
+       "得る"
+      ],
+      "answer": 3,
+      "explanation": "Verb stem + 得る means 'can / it is possible to': the course is designed so that even inexperienced staff can acquire new skills."
+     },
+     {
+      "id": "n2t3-g16",
+      "section": "grammar",
+      "type": "text-grammar",
+      "prompt": "【 4 】に入る最もよいものはどれですか。",
+      "passage": "社員各位\n人事部からのお知らせ\n今年度の社内研修について\n今年度は、業務に必要な知識を広く学べるよう、オンライン研修を実施いたします。受講の申し込みは、社内ホームページ【 1 】受け付けます。研修は来月から再来月に【 2 】、全６回行われます。\n今回の研修では、経験の浅い社員でも、実務に役立つ新しいスキルを身につけ【 3 】よう、演習を多く取り入れています。なお、各回とも定員が決まっておりますので、定員に達した場合、希望しても受講できなくなる【 4 】。お早めにお申し込みください。\n研修に関するお問い合わせは、人事部研修担当までお願いいたします。",
+      "options": [
+       "わけです",
+       "恐れがあります",
+       "つもりです",
+       "はずでした"
+      ],
+      "answer": 1,
+      "explanation": "〜恐れがある warns of a possible undesirable outcome: if a session fills up, you may become unable to take it."
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "label": "Reading",
+    "minutes": 45,
+    "questions": [
+     {
+      "id": "n2t3-r01",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が電子書籍を利用するのは、主にどのようなときか。",
+      "passage": "最近、紙の本ではなく、スマートフォンやタブレットで本を読む人が増えている。電子書籍は、重い本を何冊も持ち歩かなくて済むし、文字の大きさを変えられるという便利さがある。筆者も旅行のときは電子書籍を利用することが多い。\nしかし、紙の本には紙の本の良さがある。ページをめくる感覚や、本の厚さで残りの量が分かる安心感は、電子書籍では得にくい。また、読み終わった本を本棚に並べておくと、自分が何を読んできたかが目に見える形で残る。筆者にとって、本棚は自分の考えの変化を振り返るための記録でもある。\nもちろん、どちらが優れているという話ではない。大切なのは、読む目的に合わせて選ぶことだ。情報を速く探したいときは電子書籍が向いているし、じっくり考えながら読みたいときは紙の本が向いている。形が変わっても、本を読むことで考えが深まるという点は変わらないはずだ。",
+      "options": [
+       "文字を大きくしたいとき",
+       "旅行のとき",
+       "本棚を整理したいとき",
+       "じっくり考えたいとき"
+      ],
+      "answer": 1,
+      "explanation": "The author says he often uses e-books when travelling."
+     },
+     {
+      "id": "n2t3-r02",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "紙の本の良さとして、本文で述べられていないものはどれか。",
+      "passage": "最近、紙の本ではなく、スマートフォンやタブレットで本を読む人が増えている。電子書籍は、重い本を何冊も持ち歩かなくて済むし、文字の大きさを変えられるという便利さがある。筆者も旅行のときは電子書籍を利用することが多い。\nしかし、紙の本には紙の本の良さがある。ページをめくる感覚や、本の厚さで残りの量が分かる安心感は、電子書籍では得にくい。また、読み終わった本を本棚に並べておくと、自分が何を読んできたかが目に見える形で残る。筆者にとって、本棚は自分の考えの変化を振り返るための記録でもある。\nもちろん、どちらが優れているという話ではない。大切なのは、読む目的に合わせて選ぶことだ。情報を速く探したいときは電子書籍が向いているし、じっくり考えながら読みたいときは紙の本が向いている。形が変わっても、本を読むことで考えが深まるという点は変わらないはずだ。",
+      "options": [
+       "ページをめくる感覚があること",
+       "本の厚さで残りの量が分かること",
+       "読み終わった本を本棚に並べられること",
+       "文字の大きさを変えられること"
+      ],
+      "answer": 3,
+      "explanation": "Changing the font size is given as a merit of e-books, not of paper books."
+     },
+     {
+      "id": "n2t3-r03",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者にとって「本棚」とはどのようなものか。",
+      "passage": "最近、紙の本ではなく、スマートフォンやタブレットで本を読む人が増えている。電子書籍は、重い本を何冊も持ち歩かなくて済むし、文字の大きさを変えられるという便利さがある。筆者も旅行のときは電子書籍を利用することが多い。\nしかし、紙の本には紙の本の良さがある。ページをめくる感覚や、本の厚さで残りの量が分かる安心感は、電子書籍では得にくい。また、読み終わった本を本棚に並べておくと、自分が何を読んできたかが目に見える形で残る。筆者にとって、本棚は自分の考えの変化を振り返るための記録でもある。\nもちろん、どちらが優れているという話ではない。大切なのは、読む目的に合わせて選ぶことだ。情報を速く探したいときは電子書籍が向いているし、じっくり考えながら読みたいときは紙の本が向いている。形が変わっても、本を読むことで考えが深まるという点は変わらないはずだ。",
+      "options": [
+       "自分の考えの変化を振り返るための記録",
+       "旅行の計画を立てるためのもの",
+       "本を売るための場所",
+       "情報を速く探すための道具"
+      ],
+      "answer": 0,
+      "explanation": "The author calls his bookshelf a record for looking back on how his thinking has changed."
+     },
+     {
+      "id": "n2t3-r04",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者がこの文章を通して最も伝えたいことは何か。",
+      "passage": "最近、紙の本ではなく、スマートフォンやタブレットで本を読む人が増えている。電子書籍は、重い本を何冊も持ち歩かなくて済むし、文字の大きさを変えられるという便利さがある。筆者も旅行のときは電子書籍を利用することが多い。\nしかし、紙の本には紙の本の良さがある。ページをめくる感覚や、本の厚さで残りの量が分かる安心感は、電子書籍では得にくい。また、読み終わった本を本棚に並べておくと、自分が何を読んできたかが目に見える形で残る。筆者にとって、本棚は自分の考えの変化を振り返るための記録でもある。\nもちろん、どちらが優れているという話ではない。大切なのは、読む目的に合わせて選ぶことだ。情報を速く探したいときは電子書籍が向いているし、じっくり考えながら読みたいときは紙の本が向いている。形が変わっても、本を読むことで考えが深まるという点は変わらないはずだ。",
+      "options": [
+       "電子書籍だけを使うべきだ",
+       "紙の本は完全になくなるだろう",
+       "読む目的に合わせて、紙の本と電子書籍を選ぶことが大切だ",
+       "本を読むことで考えは深まらない"
+      ],
+      "answer": 2,
+      "explanation": "Author's intent: neither is simply superior; choose according to the purpose of reading."
+     },
+     {
+      "id": "n2t3-r05",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "健康診断の対象者として正しいものはどれか。",
+      "passage": "社員各位\n健康管理室からのお知らせ\n定期健康診断の実施について\n今年度の定期健康診断を、下記の通り実施します。対象者は、正社員および週20時間以上勤務する契約社員です。パート社員は対象外ですので、ご注意ください。\n日時：10月14日（火）から17日（金）まで　午前9時から午後4時まで\n場所：本社3階　大会議室\n受診を希望する日時は、9月30日までに社内システムで予約してください。予約がない場合は受診できません。\n検査前日の午後9時以降は食事をしないでください。水やお茶は飲んでもかまいません。当日は、保険証と、事前に配布した問診票に記入して持ってきてください。問診票を忘れた場合は、受付で新しいものに書き直していただきます。\nやむを得ない理由で期間中に受診できない方は、健康管理室（内線312）までご連絡ください。指定の病院で来月中に受診していただきます。",
+      "options": [
+       "パート社員も全員対象である",
+       "契約社員は全員対象外である",
+       "正社員と、週20時間以上勤務する契約社員が対象である",
+       "希望する社員だけが対象である"
+      ],
+      "answer": 2,
+      "explanation": "The notice limits eligibility to regular employees and contract staff working 20+ hours a week; part-timers are excluded."
+     },
+     {
+      "id": "n2t3-r06",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "健康診断を受けるために、9月30日までにしなければならないことは何か。",
+      "passage": "社員各位\n健康管理室からのお知らせ\n定期健康診断の実施について\n今年度の定期健康診断を、下記の通り実施します。対象者は、正社員および週20時間以上勤務する契約社員です。パート社員は対象外ですので、ご注意ください。\n日時：10月14日（火）から17日（金）まで　午前9時から午後4時まで\n場所：本社3階　大会議室\n受診を希望する日時は、9月30日までに社内システムで予約してください。予約がない場合は受診できません。\n検査前日の午後9時以降は食事をしないでください。水やお茶は飲んでもかまいません。当日は、保険証と、事前に配布した問診票に記入して持ってきてください。問診票を忘れた場合は、受付で新しいものに書き直していただきます。\nやむを得ない理由で期間中に受診できない方は、健康管理室（内線312）までご連絡ください。指定の病院で来月中に受診していただきます。",
+      "options": [
+       "社内システムで受診日時を予約すること",
+       "保険証をコピーすること",
+       "問診票を提出すること",
+       "健康管理室に電話すること"
+      ],
+      "answer": 0,
+      "explanation": "Employees must reserve their checkup date/time on the internal system by September 30; without a reservation they cannot be examined."
+     },
+     {
+      "id": "n2t3-r07",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "検査前日と当日の注意として正しいものはどれか。",
+      "passage": "社員各位\n健康管理室からのお知らせ\n定期健康診断の実施について\n今年度の定期健康診断を、下記の通り実施します。対象者は、正社員および週20時間以上勤務する契約社員です。パート社員は対象外ですので、ご注意ください。\n日時：10月14日（火）から17日（金）まで　午前9時から午後4時まで\n場所：本社3階　大会議室\n受診を希望する日時は、9月30日までに社内システムで予約してください。予約がない場合は受診できません。\n検査前日の午後9時以降は食事をしないでください。水やお茶は飲んでもかまいません。当日は、保険証と、事前に配布した問診票に記入して持ってきてください。問診票を忘れた場合は、受付で新しいものに書き直していただきます。\nやむを得ない理由で期間中に受診できない方は、健康管理室（内線312）までご連絡ください。指定の病院で来月中に受診していただきます。",
+      "options": [
+       "前日の午後9時以降は、水も飲んではいけない",
+       "当日は保険証を持ってくる必要はない",
+       "問診票は当日会場で初めて記入する",
+       "前日の午後9時以降は食事をしないが、水やお茶は飲んでもよい"
+      ],
+      "answer": 3,
+      "explanation": "No food after 9 p.m. the night before, but water and tea are allowed."
+     },
+     {
+      "id": "n2t3-r08",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "期間中に受診できない場合は、どうすることになっているか。",
+      "passage": "社員各位\n健康管理室からのお知らせ\n定期健康診断の実施について\n今年度の定期健康診断を、下記の通り実施します。対象者は、正社員および週20時間以上勤務する契約社員です。パート社員は対象外ですので、ご注意ください。\n日時：10月14日（火）から17日（金）まで　午前9時から午後4時まで\n場所：本社3階　大会議室\n受診を希望する日時は、9月30日までに社内システムで予約してください。予約がない場合は受診できません。\n検査前日の午後9時以降は食事をしないでください。水やお茶は飲んでもかまいません。当日は、保険証と、事前に配布した問診票に記入して持ってきてください。問診票を忘れた場合は、受付で新しいものに書き直していただきます。\nやむを得ない理由で期間中に受診できない方は、健康管理室（内線312）までご連絡ください。指定の病院で来月中に受診していただきます。",
+      "options": [
+       "来年度に受診する",
+       "健康管理室に連絡し、指定の病院で来月中に受診する",
+       "受診しなくてもよい",
+       "自費で好きな病院で受診する"
+      ],
+      "answer": 1,
+      "explanation": "Those who cannot attend during the period must contact the health office and be examined at a designated hospital within the next month."
+     },
+     {
+      "id": "n2t3-r09",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が散歩を始めたきっかけは何か。",
+      "passage": "私は毎朝、仕事に行く前に30分ほど散歩をすることにしている。始めたきっかけは単純で、運動不足を医者に注意されたからだった。最初は面倒に感じたが、一週間も続けると、朝の空気の気持ちよさに気づいた。\n散歩の良さは、体を動かすことだけではない。歩いている間は、スマートフォンを見ることもなく、頭の中を整理できる。一日の予定を考えたり、昨日うまくいかなかった仕事の進め方を考え直したりするのに、ちょうどいい時間なのだ。机の前に座って悩むより、歩きながら考えるほうが、良い考えが浮かぶことも多い。歩いている間はスマートフォンに邪魔されず、頭の中を整理できるからだと思う。\nまた、近所の様子にも詳しくなった。季節ごとに変わる公園の木々や、新しくできた小さな店など、車では通り過ぎてしまうものに気づくようになった。散歩は、私にとって運動であり、考える時間であり、町を知る機会でもある。忙しい人ほど、短い時間でも歩いてみることを勧めたい。",
+      "options": [
+       "近所の店を知りたかったから",
+       "運動不足を医者に注意されたから",
+       "仕事のアイデアを考えたかったから",
+       "スマートフォンを見たくなかったから"
+      ],
+      "answer": 1,
+      "explanation": "The author started walking because a doctor warned him about his lack of exercise."
+     },
+     {
+      "id": "n2t3-r10",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "散歩の良さとして筆者が挙げていることはどれか。",
+      "passage": "私は毎朝、仕事に行く前に30分ほど散歩をすることにしている。始めたきっかけは単純で、運動不足を医者に注意されたからだった。最初は面倒に感じたが、一週間も続けると、朝の空気の気持ちよさに気づいた。\n散歩の良さは、体を動かすことだけではない。歩いている間は、スマートフォンを見ることもなく、頭の中を整理できる。一日の予定を考えたり、昨日うまくいかなかった仕事の進め方を考え直したりするのに、ちょうどいい時間なのだ。机の前に座って悩むより、歩きながら考えるほうが、良い考えが浮かぶことも多い。歩いている間はスマートフォンに邪魔されず、頭の中を整理できるからだと思う。\nまた、近所の様子にも詳しくなった。季節ごとに変わる公園の木々や、新しくできた小さな店など、車では通り過ぎてしまうものに気づくようになった。散歩は、私にとって運動であり、考える時間であり、町を知る機会でもある。忙しい人ほど、短い時間でも歩いてみることを勧めたい。",
+      "options": [
+       "スマートフォンで仕事のメールを確認すること",
+       "机の前に座って悩むこと",
+       "公園で本を読むこと",
+       "車では気づかない近所の変化に気づくこと"
+      ],
+      "answer": 3,
+      "explanation": "Walking, the author notices small neighbourhood changes - park trees and new shops - that he would pass by in a car. He explicitly does not look at his phone while walking."
+     },
+     {
+      "id": "n2t3-r11",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者が「歩きながら考えるほうが、良い考えが浮かぶことも多い」と言っているのはなぜか。",
+      "passage": "私は毎朝、仕事に行く前に30分ほど散歩をすることにしている。始めたきっかけは単純で、運動不足を医者に注意されたからだった。最初は面倒に感じたが、一週間も続けると、朝の空気の気持ちよさに気づいた。\n散歩の良さは、体を動かすことだけではない。歩いている間は、スマートフォンを見ることもなく、頭の中を整理できる。一日の予定を考えたり、昨日うまくいかなかった仕事の進め方を考え直したりするのに、ちょうどいい時間なのだ。机の前に座って悩むより、歩きながら考えるほうが、良い考えが浮かぶことも多い。歩いている間はスマートフォンに邪魔されず、頭の中を整理できるからだと思う。\nまた、近所の様子にも詳しくなった。季節ごとに変わる公園の木々や、新しくできた小さな店など、車では通り過ぎてしまうものに気づくようになった。散歩は、私にとって運動であり、考える時間であり、町を知る機会でもある。忙しい人ほど、短い時間でも歩いてみることを勧めたい。",
+      "options": [
+       "歩いている間は頭の中を整理できるから",
+       "散歩の時間が長いから",
+       "医者に勧められたから",
+       "近所の人と話せるから"
+      ],
+      "answer": 0,
+      "explanation": "While walking he can organise his thoughts without looking at his phone, so better ideas often come."
+     },
+     {
+      "id": "n2t3-r12",
+      "section": "reading",
+      "type": "reading-comprehension",
+      "prompt": "筆者の考え方として、本文の内容に合うものはどれか。",
+      "passage": "私は毎朝、仕事に行く前に30分ほど散歩をすることにしている。始めたきっかけは単純で、運動不足を医者に注意されたからだった。最初は面倒に感じたが、一週間も続けると、朝の空気の気持ちよさに気づいた。\n散歩の良さは、体を動かすことだけではない。歩いている間は、スマートフォンを見ることもなく、頭の中を整理できる。一日の予定を考えたり、昨日うまくいかなかった仕事の進め方を考え直したりするのに、ちょうどいい時間なのだ。机の前に座って悩むより、歩きながら考えるほうが、良い考えが浮かぶことも多い。歩いている間はスマートフォンに邪魔されず、頭の中を整理できるからだと思う。\nまた、近所の様子にも詳しくなった。季節ごとに変わる公園の木々や、新しくできた小さな店など、車では通り過ぎてしまうものに気づくようになった。散歩は、私にとって運動であり、考える時間であり、町を知る機会でもある。忙しい人ほど、短い時間でも歩いてみることを勧めたい。",
+      "options": [
+       "散歩は運動のためだけのものだ",
+       "忙しい人には散歩は勧められない",
+       "散歩は運動だけでなく、考える時間や町を知る機会にもなる",
+       "散歩は毎日1時間以上しなければならない"
+      ],
+      "answer": 2,
+      "explanation": "Author's intent: a walk is exercise, thinking time, and a chance to know the town; he recommends even a short walk to busy people."
+     },
+     {
+      "id": "n2t3-r13",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "平日の昼間に利用できて、一番安いプランはどれか。",
+      "passage": "フィットネスクラブ「ウェルネス」会員プランのご案内\n当クラブでは、生活スタイルに合わせて選べる、次の会員プランをご用意しています。料金はすべて税込みの月額です。\n平日会員：月額6,000円　平日の午前9時から午後5時まで利用できます。プールは利用できません。\n全日会員：月額9,500円　毎日午前9時から午後10時まで、プールも含めて全ての施設が利用できます。\n学生会員：月額4,500円　学生証の提示が必要です。毎日午後5時から午後10時まで利用できます。プールは利用できません。\n家族会員：月額14,000円　ご家族3名まで登録でき、毎日午前9時から午後10時まで、プールも含めて利用できます。追加1名につき月額3,000円がかかります。\n入会金は全プランとも5,000円ですが、3月中はキャンペーンで入会金が無料です。入会の申し込みは、受付またはホームページでお願いします。退会を希望する場合は、前月の15日までに受付で手続きをしてください。",
+      "options": [
+       "学生会員",
+       "全日会員",
+       "平日会員",
+       "家族会員"
+      ],
+      "answer": 2,
+      "explanation": "平日会員 (6,000 yen) allows weekday 9:00–17:00 use and is the cheapest plan usable on weekday daytime; the student plan is evenings only."
+     },
+     {
+      "id": "n2t3-r14",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "プールを利用できるプランはどれか。",
+      "passage": "フィットネスクラブ「ウェルネス」会員プランのご案内\n当クラブでは、生活スタイルに合わせて選べる、次の会員プランをご用意しています。料金はすべて税込みの月額です。\n平日会員：月額6,000円　平日の午前9時から午後5時まで利用できます。プールは利用できません。\n全日会員：月額9,500円　毎日午前9時から午後10時まで、プールも含めて全ての施設が利用できます。\n学生会員：月額4,500円　学生証の提示が必要です。毎日午後5時から午後10時まで利用できます。プールは利用できません。\n家族会員：月額14,000円　ご家族3名まで登録でき、毎日午前9時から午後10時まで、プールも含めて利用できます。追加1名につき月額3,000円がかかります。\n入会金は全プランとも5,000円ですが、3月中はキャンペーンで入会金が無料です。入会の申し込みは、受付またはホームページでお願いします。退会を希望する場合は、前月の15日までに受付で手続きをしてください。",
+      "options": [
+       "全日会員と家族会員",
+       "平日会員と学生会員",
+       "学生会員と家族会員",
+       "平日会員と全日会員"
+      ],
+      "answer": 0,
+      "explanation": "Only 全日会員 and 家族会員 include pool use; the weekday and student plans exclude the pool."
+     },
+     {
+      "id": "n2t3-r15",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "学生会員について正しいものはどれか。",
+      "passage": "フィットネスクラブ「ウェルネス」会員プランのご案内\n当クラブでは、生活スタイルに合わせて選べる、次の会員プランをご用意しています。料金はすべて税込みの月額です。\n平日会員：月額6,000円　平日の午前9時から午後5時まで利用できます。プールは利用できません。\n全日会員：月額9,500円　毎日午前9時から午後10時まで、プールも含めて全ての施設が利用できます。\n学生会員：月額4,500円　学生証の提示が必要です。毎日午後5時から午後10時まで利用できます。プールは利用できません。\n家族会員：月額14,000円　ご家族3名まで登録でき、毎日午前9時から午後10時まで、プールも含めて利用できます。追加1名につき月額3,000円がかかります。\n入会金は全プランとも5,000円ですが、3月中はキャンペーンで入会金が無料です。入会の申し込みは、受付またはホームページでお願いします。退会を希望する場合は、前月の15日までに受付で手続きをしてください。",
+      "options": [
+       "プールも利用できる",
+       "月額は6,000円である",
+       "平日の午前中も利用できる",
+       "学生証の提示が必要で、利用できるのは毎日午後5時から午後10時までである"
+      ],
+      "answer": 3,
+      "explanation": "The student plan costs 4,500 yen, requires a student ID, runs 17:00–22:00 daily, and excludes the pool."
+     },
+     {
+      "id": "n2t3-r16",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "家族会員について正しいものはどれか。",
+      "passage": "フィットネスクラブ「ウェルネス」会員プランのご案内\n当クラブでは、生活スタイルに合わせて選べる、次の会員プランをご用意しています。料金はすべて税込みの月額です。\n平日会員：月額6,000円　平日の午前9時から午後5時まで利用できます。プールは利用できません。\n全日会員：月額9,500円　毎日午前9時から午後10時まで、プールも含めて全ての施設が利用できます。\n学生会員：月額4,500円　学生証の提示が必要です。毎日午後5時から午後10時まで利用できます。プールは利用できません。\n家族会員：月額14,000円　ご家族3名まで登録でき、毎日午前9時から午後10時まで、プールも含めて利用できます。追加1名につき月額3,000円がかかります。\n入会金は全プランとも5,000円ですが、3月中はキャンペーンで入会金が無料です。入会の申し込みは、受付またはホームページでお願いします。退会を希望する場合は、前月の15日までに受付で手続きをしてください。",
+      "options": [
+       "家族全員が追加料金なしで登録できる",
+       "登録は3名までで、追加1名につき月額3,000円がかかる",
+       "プールは利用できない",
+       "利用できるのは平日だけである"
+      ],
+      "answer": 1,
+      "explanation": "The family plan covers up to 3 members for 14,000 yen; each additional member costs 3,000 yen per month."
+     },
+     {
+      "id": "n2t3-r17",
+      "section": "reading",
+      "type": "information-search",
+      "prompt": "入会金と退会について正しいものはどれか。",
+      "passage": "フィットネスクラブ「ウェルネス」会員プランのご案内\n当クラブでは、生活スタイルに合わせて選べる、次の会員プランをご用意しています。料金はすべて税込みの月額です。\n平日会員：月額6,000円　平日の午前9時から午後5時まで利用できます。プールは利用できません。\n全日会員：月額9,500円　毎日午前9時から午後10時まで、プールも含めて全ての施設が利用できます。\n学生会員：月額4,500円　学生証の提示が必要です。毎日午後5時から午後10時まで利用できます。プールは利用できません。\n家族会員：月額14,000円　ご家族3名まで登録でき、毎日午前9時から午後10時まで、プールも含めて利用できます。追加1名につき月額3,000円がかかります。\n入会金は全プランとも5,000円ですが、3月中はキャンペーンで入会金が無料です。入会の申し込みは、受付またはホームページでお願いします。退会を希望する場合は、前月の15日までに受付で手続きをしてください。",
+      "options": [
+       "入会金はプランによって違う",
+       "3月中は入会金が無料で、退会は前月の15日までに手続きをする",
+       "退会は当月末までいつでもできる",
+       "入会の申し込みは電話でだけできる"
+      ],
+      "answer": 1,
+      "explanation": "The joining fee (5,000 yen for all plans) is free during the March campaign, and cancellation must be processed by the 15th of the previous month."
+     },
+     {
+      "id": "n2t3-r18",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "Ａの筆者の主張は何か。",
+      "passage": "Ａ：学校の制服は必要だと思う。制服があれば、毎朝何を着るか悩まなくて済むし、家庭の経済的な差が服装に表れにくい。制服は、生徒が勉強に集中しやすい環境を作る助けになる。また、学校の外でも、どの学校の生徒か分かるため、安全面でも役立つ面がある。\nＢ：制服に良い面があることは認めるし、制服自体をなくせと言っているわけではないが、制服を義務づけることには疑問がある。夏の暑い日や冬の寒い日に、決められた服装しか選べないのはつらい。また、制服代は決して安くなく、成長期には買い替えの負担も大きい。服装の決まりは、気候や体調に合わせて調整できるよう、もっと柔軟にすべきではないだろうか。制服を着るかどうかは、生徒や保護者の意見を聞いた上で決めるべきだ。",
+      "options": [
+       "制服を義務づけるべきではない",
+       "制服代の負担を減らすべきだ",
+       "服装は生徒が自由に選ぶべきだ",
+       "制服は必要で、勉強に集中しやすい環境を作る助けになる"
+      ],
+      "answer": 3,
+      "explanation": "A argues uniforms are necessary: they remove morning clothing worries, hide economic differences, and help students concentrate."
+     },
+     {
+      "id": "n2t3-r19",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "Ｂの筆者が疑問を持っているのは、どのような点か。",
+      "passage": "Ａ：学校の制服は必要だと思う。制服があれば、毎朝何を着るか悩まなくて済むし、家庭の経済的な差が服装に表れにくい。制服は、生徒が勉強に集中しやすい環境を作る助けになる。また、学校の外でも、どの学校の生徒か分かるため、安全面でも役立つ面がある。\nＢ：制服に良い面があることは認めるし、制服自体をなくせと言っているわけではないが、制服を義務づけることには疑問がある。夏の暑い日や冬の寒い日に、決められた服装しか選べないのはつらい。また、制服代は決して安くなく、成長期には買い替えの負担も大きい。服装の決まりは、気候や体調に合わせて調整できるよう、もっと柔軟にすべきではないだろうか。制服を着るかどうかは、生徒や保護者の意見を聞いた上で決めるべきだ。",
+      "options": [
+       "気候や体調に合わせられないことや、買い替えの負担など、制服を義務づけること",
+       "制服があること自体",
+       "学校の安全対策",
+       "生徒が勉強に集中すること"
+      ],
+      "answer": 0,
+      "explanation": "B does not reject uniforms themselves, but questions making them compulsory: no adjustment for weather/health and the cost of replacements."
+     },
+     {
+      "id": "n2t3-r20",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "ＡとＢに共通している考えはどれか。",
+      "passage": "Ａ：学校の制服は必要だと思う。制服があれば、毎朝何を着るか悩まなくて済むし、家庭の経済的な差が服装に表れにくい。制服は、生徒が勉強に集中しやすい環境を作る助けになる。また、学校の外でも、どの学校の生徒か分かるため、安全面でも役立つ面がある。\nＢ：制服に良い面があることは認めるし、制服自体をなくせと言っているわけではないが、制服を義務づけることには疑問がある。夏の暑い日や冬の寒い日に、決められた服装しか選べないのはつらい。また、制服代は決して安くなく、成長期には買い替えの負担も大きい。服装の決まりは、気候や体調に合わせて調整できるよう、もっと柔軟にすべきではないだろうか。制服を着るかどうかは、生徒や保護者の意見を聞いた上で決めるべきだ。",
+      "options": [
+       "制服を今すぐ廃止すべきだ",
+       "生徒の意見は聞く必要がない",
+       "制服には良い面もある",
+       "制服代は安い"
+      ],
+      "answer": 2,
+      "explanation": "Both accept uniforms have merits: A lists them, and B explicitly says he does not deny uniforms themselves."
+     },
+     {
+      "id": "n2t3-r21",
+      "section": "reading",
+      "type": "integrated-reading",
+      "prompt": "Ｂの筆者が大切だと言っている決め方はどれか。",
+      "passage": "Ａ：学校の制服は必要だと思う。制服があれば、毎朝何を着るか悩まなくて済むし、家庭の経済的な差が服装に表れにくい。制服は、生徒が勉強に集中しやすい環境を作る助けになる。また、学校の外でも、どの学校の生徒か分かるため、安全面でも役立つ面がある。\nＢ：制服に良い面があることは認めるし、制服自体をなくせと言っているわけではないが、制服を義務づけることには疑問がある。夏の暑い日や冬の寒い日に、決められた服装しか選べないのはつらい。また、制服代は決して安くなく、成長期には買い替えの負担も大きい。服装の決まりは、気候や体調に合わせて調整できるよう、もっと柔軟にすべきではないだろうか。制服を着るかどうかは、生徒や保護者の意見を聞いた上で決めるべきだ。",
+      "options": [
+       "学校が一方的に決めること",
+       "保護者だけで決めること",
+       "生徒や保護者の意見を聞いた上で決めること",
+       "何も決めずに様子を見ること"
+      ],
+      "answer": 2,
+      "explanation": "B says whether to wear uniforms should be decided after hearing the opinions of students and parents."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "label": "Listening",
+    "minutes": 30,
+    "questions": [
+     {
+      "id": "n2t3-l01",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は、会議室を何曜日の何時に予約しましたか。",
+      "passage": null,
+      "options": [
+       "水曜日の午後2時",
+       "月曜日の午後2時",
+       "水曜日の午前10時",
+       "金曜日の午前10時"
+      ],
+      "answer": 0,
+      "explanation": "Monday afternoon was fully booked; she reserved Wednesday at 2 p.m.",
+      "transcript": "女：すみません、来週の打ち合わせで会議室を使いたいのですが、月曜日の午後2時は空いていますか。\n受付：申し訳ございません。月曜日の午後は予約でいっぱいです。水曜日の午後2時でしたら空いておりますが、いかがですか。\n女：では、水曜日の午後2時にお願いします。\n受付：かしこまりました。水曜日の午後2時に予約いたします。",
+      "audio": "assets/audio/model-tests/n2/t3-l01.mp3"
+     },
+     {
+      "id": "n2t3-l02",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人は、荷物をいつ受け取ることにしましたか。",
+      "passage": null,
+      "options": [
+       "今日の夜7時",
+       "明日の夜7時",
+       "明後日の午前中",
+       "明日の午前中"
+      ],
+      "answer": 3,
+      "explanation": "He cannot be home tonight, so he reschedules delivery to tomorrow morning.",
+      "transcript": "男：もしもし、宅配便の再配達をお願いしたいのですが。\n配達員：かしこまりました。本日でしたら、夜7時にお届けできますが、いかがですか。\n男：今日は夜まで帰れないんです。明日の午前中は大丈夫ですか。\n配達員：はい、明日の午前中にお届けいたします。\n男：では、明日の午前中でお願いします。",
+      "audio": "assets/audio/model-tests/n2/t3-l02.mp3"
+     },
+     {
+      "id": "n2t3-l03",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "アナウンスの内容と合っているものはどれですか。",
+      "passage": null,
+      "options": [
+       "バスは通常通り運行している",
+       "大雪のため、バスは午前中運休する",
+       "電車も運休している",
+       "バスは午後も運休する"
+      ],
+      "answer": 1,
+      "explanation": "The announcement says buses are suspended in the morning due to heavy snow and will resume in the afternoon; trains run as usual.",
+      "transcript": "アナウンス：バスをご利用の皆様にお知らせします。大雪のため、本日のバスは午前中、運休いたします。運行の再開は午後からの予定です。なお、電車は通常通り運行しております。ご不便をおかけしますが、ご理解をお願いいたします。",
+      "audio": "assets/audio/model-tests/n2/t3-l03.mp3"
+     },
+     {
+      "id": "n2t3-l04",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の発言に対する返事として最もよいものはどれですか。\n女：先日は、引っ越しを手伝っていただいて、ありがとうございました。",
+      "passage": null,
+      "options": [
+       "手伝っていただいてありがとう。",
+       "いいえ、どういたしまして。また何かあれば声をかけてください。",
+       "引っ越しました。",
+       "それは大変でしたね。"
+      ],
+      "answer": 1,
+      "explanation": "The speaker is being thanked; the natural reply accepts the thanks and offers future help.",
+      "transcript": "女：先日は、引っ越しを手伝っていただいて、ありがとうございました。",
+      "audio": "assets/audio/model-tests/n2/t3-l04.mp3"
+     },
+     {
+      "id": "n2t3-l05",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "男の人の発言に対する返事として最もよいものはどれですか。\n男：この書類、コピーを20部取っておいてもらえませんか。",
+      "passage": null,
+      "options": [
+       "コピーを取ってもらえませんか。",
+       "書類は20部です。",
+       "取りましたよ、昨日。",
+       "分かりました。20部取っておきます。"
+      ],
+      "answer": 3,
+      "explanation": "The request is for 20 copies to be made; the reply confirms and promises to make them.",
+      "transcript": "男：この書類、コピーを20部取っておいてもらえませんか。",
+      "audio": "assets/audio/model-tests/n2/t3-l05.mp3"
+     },
+     {
+      "id": "n2t3-l06",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "先生の話の内容と合っているものはどれですか。",
+      "passage": null,
+      "options": [
+       "森林は二酸化炭素を吸収するが、木が古くなると吸収する力が弱くなる",
+       "森林は二酸化炭素を増やす働きがある",
+       "木を切ることは環境に影響しない",
+       "新しい木は二酸化炭素を吸収しない"
+      ],
+      "answer": 0,
+      "explanation": "The lecture explains forests absorb CO2, but older trees absorb less, so cutting and replanting in a cycle matters.",
+      "transcript": "先生：森林は、私たちが出す二酸化炭素を吸収してくれる大切な存在です。木は成長する過程で多くの二酸化炭素を取り込みます。\n先生：しかし、木が古くなると、吸収する力は少しずつ弱くなります。そのため、古い木を切って新しい木を植えるという循環を続けることが、環境を守る上で大切だと言われています。",
+      "audio": "assets/audio/model-tests/n2/t3-l06.mp3"
+     },
+     {
+      "id": "n2t3-l07",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人は、ホテルに何時までチェックインしなければなりませんか。",
+      "passage": null,
+      "options": [
+       "夜9時",
+       "夜11時",
+       "夜10時",
+       "夜12時"
+      ],
+      "answer": 2,
+      "explanation": "Check-in closes at 10 p.m.; she expects to arrive at 9 and is told that is fine.",
+      "transcript": "女：すみません、今夜予約している者ですが、電車が遅れていて、到着が夜9時ごろになりそうです。チェックインは大丈夫でしょうか。\nホテル：はい、大丈夫です。当ホテルのチェックインは夜10時までとなっておりますので、お気をつけてお越しください。\n女：ありがとうございます。では、夜9時ごろに到着する予定でお願いします。",
+      "audio": "assets/audio/model-tests/n2/t3-l07.mp3"
+     },
+     {
+      "id": "n2t3-l08",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "カレーを作るとき、まず何をしますか。",
+      "passage": null,
+      "options": [
+       "野菜を切る",
+       "肉を焼く",
+       "鍋に水と調味料を入れて火にかける",
+       "ご飯を炊く"
+      ],
+      "answer": 2,
+      "explanation": "The first step in the instructions is to put water and seasonings in the pot and turn on the heat.",
+      "transcript": "女：今日はカレーを作ります。まず、鍋に水と調味料を入れて、火にかけてください。\n男：分かりました。その間に、私は野菜を切ればいいですか。\n女：そうですね。野菜を切っておいてください。肉は野菜の後で焼きます。ご飯はもう炊いてあるので大丈夫です。",
+      "audio": "assets/audio/model-tests/n2/t3-l08.mp3"
+     },
+     {
+      "id": "n2t3-l09",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "アナウンスで伝えられている内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "地下1階では多くの食品が2割引になる",
+       "セールは今日だけである",
+       "セールは来週から始まる",
+       "全ての商品が割引になる"
+      ],
+      "answer": 0,
+      "explanation": "The sale runs for five days from today; food in the basement is 20% off, but not all products are discounted.",
+      "transcript": "アナウンス：本日はご来店いただき、誠にありがとうございます。本日より5日間、冬のセールを開催いたします。地下1階の食品売り場では、全品ではありませんが、多くの商品が2割引となっております。どうぞこの機会にお買い求めください。",
+      "audio": "assets/audio/model-tests/n2/t3-l09.mp3"
+     },
+     {
+      "id": "n2t3-l10",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "二人は、旅行の日程をどうすることにしましたか。",
+      "passage": null,
+      "options": [
+       "1泊2日にする",
+       "3泊4日にする",
+       "2日目は観光ツアーに参加する",
+       "2泊3日にして、2日目は自由行動にする"
+      ],
+      "answer": 3,
+      "explanation": "They settle on 2 nights/3 days, with day 2 as free time instead of joining a tour.",
+      "transcript": "女：夏の旅行なんだけど、1泊2日だと短くない？\n男：そうだね。でも、3泊4日だと休みが取りにくいし…。\n女：じゃあ、2泊3日にしよう。2日目はツアーに入らずに、自由に過ごすのはどう？\n男：いいね。そうしよう。2日目は自由行動にしよう。",
+      "audio": "assets/audio/model-tests/n2/t3-l10.mp3"
+     },
+     {
+      "id": "n2t3-l11",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "女の人の発言に対する返事として最もよいものはどれですか。\n女：ご結婚おめでとうございます。",
+      "passage": null,
+      "options": [
+       "おめでとうございます。",
+       "ありがとうございます。これからもよろしくお願いいたします。",
+       "結婚しました。",
+       "よろしくお願いいたしますでした。"
+      ],
+      "answer": 1,
+      "explanation": "In reply to congratulations, thanking the speaker and asking for continued goodwill is the natural response.",
+      "transcript": "女：ご結婚おめでとうございます。",
+      "audio": "assets/audio/model-tests/n2/t3-l11.mp3"
+     },
+     {
+      "id": "n2t3-l12",
+      "section": "listening",
+      "type": "listening-comprehension",
+      "prompt": "ニュースで伝えられている内容として正しいものはどれですか。",
+      "passage": null,
+      "options": [
+       "市内の公園が来月から減る",
+       "新しい公園は来月開園し、ドッグランも設けられる",
+       "公園の入園料が来月から上がる",
+       "ドッグランは作られないことになった"
+      ],
+      "answer": 1,
+      "explanation": "The news reports a new park opening next month with a dog run and a children's play area.",
+      "transcript": "女：市は、駅の近くに新しい公園を来月開園すると発表しました。公園には、子どもが遊べる広場のほか、犬を自由に遊ばせることができるドッグランも設けられます。市では、地域の人々が気軽に集まれる場所にしたいと話しています。",
+      "audio": "assets/audio/model-tests/n2/t3-l12.mp3"
+     }
+    ]
+   }
+  ]
  }
 ]
