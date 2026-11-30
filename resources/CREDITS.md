@@ -152,10 +152,12 @@ The listening audio under `assets/audio/model-tests/` was generated locally with
 Kokoro-82M (model: `hexgrad/Kokoro-82M`, voices `jf_alpha`, `jm_kumo`,
 `jf_gongitsune`) using the Misaki Japanese G2P pipeline with UniDic. Kokoro-82M
 is licensed under Apache-2.0: <https://huggingface.co/hexgrad/Kokoro-82M>.
-Generation script: `scripts/generate_model_test_audio.py`; see
+Generation scripts: `scripts/generate_model_test_audio.py` and
+`scripts/build_model_test_listening.py`. Display-only N5/N4 readings use
+Fugashi/UniDic via `scripts/add_model_test_furigana.py`; see
 `docs/model-tests.md`.
 
-The revision-2 practice questions, expanded reading/listening scripts and
+The revision-3 mock-exam questions, expanded reading/listening scripts, directions, examples and
 SVG scenes in `assets/model-tests/` are original Pengo contributions under
 Apache-2.0. Recordings include spoken alternatives where the JLPT-style
 task calls for them; the audio manifest records content fingerprints.

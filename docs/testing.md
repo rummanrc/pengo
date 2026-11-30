@@ -417,4 +417,4 @@ Docker debug APK assembly succeeded. All 2,514 staged web files match the APK by
 
 ## JLPT-style practice regression checks
 
-Run `node tests/test_model_test.cjs` (also in `npm test`) and `python3 scripts/validate_model_tests.py`. For full MP3 decoding, run the validator with `--decode` in an environment providing ffmpeg or imageio-ffmpeg. `tests/test_model_test_browser.cjs` checks grouped-paper navigation, listening state, reloads, expiry and scoring UI. See [model-tests](model-tests.md) for setup and content limits.
+Run `node tests/test_model_test.cjs` (also in `npm test`) and `python3 scripts/validate_model_tests.py`. For full MP3 decoding, run the validator with `--decode` in an environment providing ffmpeg or imageio-ffmpeg. `tests/test_model_test_browser.cjs` checks grouped-paper navigation, automatic listening progression, reload position, delayed summary questions, expiry and scoring UI. The content validator enforces full-paper counts, passage topology and listening duration bounds. See [model-tests](model-tests.md) for setup and content limits.

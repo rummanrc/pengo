@@ -54,6 +54,16 @@ function examStopTimer() {
   if (examPlayer) { examPlayer.pause(); examPlayer = null; }
 }
 
+/* Reading hints apply to non-target kanji only; raw source and keys stay intact. */
+function examJP(text, q) {
+  var readings = q && q.furigana || {};
+  var words = Object.keys(readings).sort(function (a,b) { return b.length-a.length; });
+  var safe = esc(text);
+  if (!words.length) return safe;
+  var pattern = new RegExp(words.map(function (word) { return word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|"), "g");
+  return safe.replace(pattern, function (word) { return "<ruby>"+word+"<rt>"+esc(readings[word])+"</rt></ruby>"; });
+}
+
 /* ---------- List page ---------- */
 function renderExamHome(view) {
   examStopTimer();
@@ -61,7 +71,7 @@ function renderExamHome(view) {
   var active = examSession();
   var activeTest = active ? examTestById(active.testId) : null;
   view.innerHTML = "<h1>Model Tests</h1>" +
-    "<p class=\"explain\">Condensed, timed JLPT-style practice sets — three per level, with original questions written for Pengo. These cover the main item types with fewer questions than a full exam. Official paper time limits are upper bounds, not calibrated pacing targets for these shorter sets. " +
+    "<p class=\"explain\">Full-length JLPT-style mock exams — three per level, with original questions written for Pengo. Each follows a fixed blueprint based on the JLPT’s approximate question composition and paper time limits. Listening runs as one paced paper. " +
     "Scores are <strong>unofficial estimates</strong>: Pengo's scaled score is a simple mapping of your raw score and is not a JLPT pass prediction.</p>" +
     (active ? "<section class=\"card exam-resume\"><h2>Test in progress</h2><p>" + esc(activeTest ? activeTest.title : active.level) +
       " — section " + (active.sectionIndex + 1) + " of " + (activeTest ? ModelTest.examSections(activeTest).length : 3) +
@@ -117,9 +127,10 @@ function renderExamIntro(view, test, s) {
   var answered = Object.keys(s.answers).length;
   view.innerHTML = "<h1>" + esc(test.title) + "</h1>" +
     "<section class=\"card exam-intro\"><h2>Section " + (s.sectionIndex + 1) + " of " + ModelTest.examSections(test).length + ": " + esc(sec.label) + "</h2>" +
-    "<p>" + sec.questions.length + " questions · Time limit: <strong>" + sec.minutes + " minutes</strong>. " +
-    "When the timer reaches zero the section is submitted automatically.</p>" +
-    (sec.id === "listening" ? "<p>Listen once to each recording. Spoken-choice questions show answer numbers only. Finish the recording before answering; listening items advance in order. Transcripts and replay are available after finishing.</p>" : "") +
+    "<p>" + sec.questions.length + " questions · " + (sec.id === "listening" && test.listeningAudio
+      ? "Paced paper: <strong>about " + Math.ceil(test.listeningAudio.duration / 60) + " minutes</strong> (listening allowance: " + sec.minutes + " minutes). The section ends after the final answer interval."
+      : "Time limit: <strong>" + sec.minutes + " minutes</strong>. When the timer reaches zero the section is submitted automatically.") + "</p>" +
+    (sec.id === "listening" ? "<p>Listen once to the paced paper. Directions, examples and answer intervals are included. Questions advance automatically; spoken-choice items show answer numbers only. The clock continues if you leave or reload. Transcripts and replay are available after finishing.</p>" : "") +
     (s.sectionIndex > 0 ? "<p class=\"explain\">" + answered + " question" + (answered === 1 ? "" : "s") + " answered so far. Earlier sections cannot be revisited.</p>" : "") +
     "<p><button type=\"button\" class=\"btn primary\" id=\"examStartSection\">Start section</button> " +
     "<a class=\"btn soft\" href=\"#/exam\">Save &amp; exit</a></p></section>";
@@ -144,8 +155,104 @@ function renderExamSectionDone(view, test, s) {
   });
 }
 
+/* A full listening paper follows a fixed audio playlist and answer-sheet cues.
+   Wall-clock position survives reloads/exits; the recording cannot be rewound. */
+function renderExamListening(view, test, s, sec) {
+  examStopTimer();
+  var track = test.listeningAudio;
+  var began = s.sectionEndsAt - sec.minutes * 60000;
+  var elapsed = function () { return Math.max(0, (Date.now() - began) / 1000); };
+  if (elapsed() >= track.duration) {
+    s.phase = "sectionDone"; s.sectionEndsAt = 0; examSaveSession(s);
+    renderExamSectionDone(view, test, s); return;
+  }
+  view.innerHTML = "<div class=\"exam-head\"><h1>Listening</h1><p class=\"exam-clock\" role=\"timer\" aria-label=\"Time remaining\">⏱ <span id=\"examClock\"></span></p></div>" +
+    "<section class=\"card\"><p>Listen once. The paper includes directions, examples, preview time and answer intervals. Questions advance automatically. The clock continues if you leave this page.</p>" +
+    "<audio id=\"examAudio\" preload=\"auto\" ></audio><button class=\"btn soft\" id=\"examPlay\">Continue listening</button> <span id=\"examAudioStatus\" role=\"status\"></span></section>" +
+    "<div id=\"examListeningItem\"></div><p><a class=\"btn soft\" href=\"#/exam\">Save &amp; exit</a></p>";
+  var audio = $("#examAudio", view), play = $("#examPlay", view), status = $("#examAudioStatus", view);
+  examPlayer = audio;
+  var shown = "";
+  function finish() {
+    if (examPlayer !== audio) return;
+    examStopTimer(); s.phase = "sectionDone"; s.sectionEndsAt = 0;
+    examSaveSession(s); renderExamSectionDone(view, test, s);
+  }
+  function update() {
+    if (examPlayer !== audio) return;
+    var at = elapsed();
+    $("#examClock", view).textContent = examFmtClock(Math.min(s.sectionEndsAt - Date.now(), (track.duration - at) * 1000));
+    if (at >= track.duration || Date.now() >= s.sectionEndsAt) { finish(); return; }
+    var position = ModelTest.listeningPosition(track, at);
+    var index = position.index;
+    var cue = track.cues[index];
+    var questionVisible = position.questionVisible;
+    var key = index + ":" + questionVisible;
+    if (shown === key) return;
+    shown = key;
+    var body = $("#examListeningItem", view);
+    if (!cue) { body.innerHTML = "<section class=\"card\"><p class=\"jp\" lang=\"ja\">説明と例を聞いてください。</p></section>"; return; }
+    var q = sec.questions[index];
+    s.questionIndex = index; examSaveSession(s);
+    var spoken = ["summary", "quick-response", "verbal-expression"].indexOf(q.type) >= 0;
+    var hiddenQuestion = ["summary", "integrated-listening"].indexOf(q.type) >= 0 && !questionVisible;
+    body.innerHTML = "<p class=\"explain\">Question " + (index + 1) + " of " + sec.questions.length + " · " + esc(q.type) + "</p><section class=\"card exam-question\">" +
+      (q.illustration ? "<img class=\"exam-illustration\" src=\"" + esc(q.illustration) + "\" alt=\"" + esc(q.illustrationAlt) + "\">" : "") +
+      "<p class=\"exam-prompt jp\" lang=\"ja\">" + examJP(hiddenQuestion ? "メモを取りながら、話を聞いてください。" : q.prompt, q) + "</p>" +
+      "<div class=\"exam-options\" role=\"radiogroup\" aria-label=\"Answer choices\">" + q.options.map(function (opt, i) {
+        return "<button class=\"exam-option\" data-opt=\"" + i + "\" role=\"radio\" aria-checked=\"" + (s.answers[q.id] === i) + "\"" + (hiddenQuestion ? " disabled" : "") + (s.answers[q.id] === i ? " data-selected=\"1\"" : "") + "><span class=\"exam-opt-num\">" + (i + 1) + "</span><span class=\"jp\" lang=\"ja\">" + (spoken || hiddenQuestion ? "Answer " + (i + 1) : examJP(opt, q)) + "</span></button>";
+      }).join("") + "</div></section>";
+    $$(".exam-option", body).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (examPlayer !== audio || elapsed() >= cue.end || (hiddenQuestion && elapsed() < cue.questionAt)) return;
+        s.answers[q.id] = Number(btn.dataset.opt); examSaveSession(s);
+        $$(".exam-option", body).forEach(function (option) {
+          var selected = Number(option.dataset.opt) === s.answers[q.id];
+          option.setAttribute("aria-checked", String(selected));
+          if (selected) option.dataset.selected = "1"; else delete option.dataset.selected;
+        });
+      });
+    });
+  }
+  var activeSegment = null, canPlay = false;
+  function syncAudio(force) {
+    if (examPlayer !== audio) return;
+    var at = elapsed();
+    var segment = track.segments[ModelTest.listeningPosition(track, at).segmentIndex];
+    if (!segment) { if (!audio.paused) audio.pause(); status.textContent = "Preview or answer interval"; return; }
+    if (segment !== activeSegment) {
+      activeSegment = segment; audio.src = segment.audio; audio.load();
+    }
+    if (audio.readyState >= 1) {
+      var position = Math.min(at - segment.start, Math.max(0, audio.duration - 0.05));
+      if (force || Math.abs(audio.currentTime - position) > 1.5) audio.currentTime = position;
+      if (audio.paused && canPlay) {
+        audio.play().then(function () { play.disabled = true; status.textContent = "Recording in progress"; }).catch(function () {
+          canPlay = false; play.disabled = false; status.textContent = "Select Continue listening to enable audio. The clock is running.";
+        });
+      }
+    }
+  }
+  audio.addEventListener("loadedmetadata", function () { syncAudio(true); });
+  audio.addEventListener("error", function () {
+    if (examPlayer !== audio) return;
+    canPlay = false; play.disabled = false;
+    status.textContent = "Recording could not load. Check your connection and retry. The clock is running.";
+  });
+  play.addEventListener("click", function () {
+    canPlay = true; play.disabled = true;
+    if (audio.error) { activeSegment = null; }
+    syncAudio(true);
+  });
+  canPlay = true;
+  examTimer = setInterval(function () { update(); syncAudio(false); }, 250);
+  syncAudio(true);
+  update();
+}
+
 function renderExamQuestion(view, test, s) {
   var sec = ModelTest.examSections(test)[s.sectionIndex];
+  if (sec.id === "listening" && test.listeningAudio) { renderExamListening(view, test, s, sec); return; }
   var qq = sec.questions[s.questionIndex];
   var idx = s.questionIndex;
   if (s.sectionEndsAt <= Date.now()) {
@@ -158,13 +265,13 @@ function renderExamQuestion(view, test, s) {
     "<p class=\"exam-clock\" role=\"timer\" aria-label=\"Time remaining\">⏱ <span id=\"examClock\">" + examFmtClock(s.sectionEndsAt - Date.now()) + "</span></p></div>" +
     "<p class=\"explain\">Question " + (idx + 1) + " of " + sec.questions.length + " · " + esc(qq.type) + "</p>" +
     "<section class=\"card exam-question\">" +
-    (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + esc(qq.passage).replace(/\n/g, "<br>") + "</div>" : "") +
+    (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + examJP(qq.passage, qq).replace(/\n/g, "<br>") + "</div>" : "") +
     (qq.illustration ? "<img class=\"exam-illustration\" src=\"" + esc(qq.illustration) + "\" alt=\"" + esc(qq.illustrationAlt) + "\">" : "") +
     (listening ? examAudioHTML(qq, s) : "") +
-    "<p class=\"exam-prompt jp\" lang=\"ja\">" + esc(qq.prompt) + "</p>" +
+    "<p class=\"exam-prompt jp\" lang=\"ja\">" + examJP(qq.prompt, qq) + "</p>" +
     "<div class=\"exam-options\" role=\"radiogroup\" aria-label=\"Answer choices\">" + qq.options.map(function (opt, i) {
       return "<button type=\"button\"" + (!ready ? " disabled" : "") + " class=\"exam-option\" data-opt=\"" + i + "\" role=\"radio\" aria-checked=\"" + (s.answers[qq.id] === i) + "\"" +
-        (s.answers[qq.id] === i ? " data-selected=\"1\"" : "") + "><span class=\"exam-opt-num\">" + (i + 1) + "</span><span class=\"jp\" lang=\"ja\">" + (spokenChoices ? "Answer " + (i + 1) : esc(opt)) + "</span></button>";
+        (s.answers[qq.id] === i ? " data-selected=\"1\"" : "") + "><span class=\"exam-opt-num\">" + (i + 1) + "</span><span class=\"jp\" lang=\"ja\">" + (spokenChoices ? "Answer " + (i + 1) : examJP(opt, qq)) + "</span></button>";
     }).join("") + "</div>" +
     "<p><button type=\"button\" class=\"btn soft\" id=\"examFlag\" aria-pressed=\"" + !!s.flags[qq.id] + "\">" + (s.flags[qq.id] ? "★ Flagged for review" : "☆ Flag for review") + "</button></p>" +
     "</section>" +
@@ -289,12 +396,12 @@ function renderExamResults(view, test, answers, result) {
         var yours = answers[qq.id];
         var ok = yours === qq.answer;
         return "<section class=\"card exam-review " + (ok ? "ok" : "miss") + "\"><p class=\"explain\">" + (i + 1) + ". " + esc(qq.type) + " — " + (ok ? "Correct" : yours == null ? "Not answered" : "Incorrect") + "</p>" +
-          (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + esc(qq.passage).replace(/\n/g, "<br>") + "</div>" : "") +
+          (qq.passage ? "<div class=\"exam-passage jp\" lang=\"ja\">" + examJP(qq.passage, qq).replace(/\n/g, "<br>") + "</div>" : "") +
           (qq.audio ? "<audio controls preload=\"none\" src=\"" + esc(qq.audio) + "\" aria-label=\"Replay recording\"></audio>" : "") +
           (qq.illustration ? "<img class=\"exam-illustration\" src=\"" + esc(qq.illustration) + "\" alt=\"" + esc(qq.illustrationAlt) + "\">" : "") +
           (qq.transcript ? "<p class=\"exam-transcript jp\" lang=\"ja\"><strong>Transcript:</strong><br>" + esc(qq.transcript).replace(/\n/g, "<br>") + "</p>" : "") +
-          "<p class=\"exam-prompt jp\" lang=\"ja\">" + esc(qq.prompt) + "</p><ol class=\"exam-review-options\">" + qq.options.map(function (opt, oi) {
-            return "<li" + (oi === qq.answer ? " class=\"correct\"" : oi === yours ? " class=\"yours\"" : "") + "><span class=\"jp\" lang=\"ja\">" + esc(opt) + "</span>" +
+          "<p class=\"exam-prompt jp\" lang=\"ja\">" + examJP(qq.prompt, qq) + "</p><ol class=\"exam-review-options\">" + qq.options.map(function (opt, oi) {
+            return "<li" + (oi === qq.answer ? " class=\"correct\"" : oi === yours ? " class=\"yours\"" : "") + "><span class=\"jp\" lang=\"ja\">" + examJP(opt, qq) + "</span>" +
               (oi === qq.answer ? " ✓" : oi === yours ? " (your answer)" : "") + "</li>";
           }).join("") + "</ol><p class=\"explain\">" + esc(qq.explanation) + "</p></section>";
       }).join("");

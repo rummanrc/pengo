@@ -21,7 +21,8 @@ function fakeTest(level, perSection) {
 }
 
 test('bundled model tests validate and match promised counts', () => {
-  const expected = { N5: [55,56,55], N4: [60,60,60], N3: [67,67,67], N2: [72,70,70], N1: [79,77,77] };
+  const blueprint = JSON.parse(fs.readFileSync(path.join(root, 'resources/model-tests/blueprint.json'), 'utf8'));
+  const expected = Object.fromEntries(M.LEVELS.map(lv => [lv, Array(3).fill(M.SECTIONS.reduce((n, sid) => n + Object.values(blueprint[lv][sid]).reduce((a,b) => a+b, 0), 0))]));
   for (const lv of M.LEVELS) {
     const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'modeltests_' + lv.toLowerCase() + '.json'), 'utf8'));
     assert.equal(data.length, 3, lv + ': three tests per level');
@@ -41,6 +42,19 @@ test('bundled model tests validate and match promised counts', () => {
       }
     }
   }
+});
+
+test('listening timeline handles directions, pauses, question release and exact boundaries', () => {
+  const paper = {duration:60,segments:[{start:0,end:10,audio:'intro.mp3'},{start:20,end:35,audio:'q1.mp3'},{start:40,end:55,audio:'q2.mp3'}],cues:[{start:15,audioAt:20,questionAt:30,end:40},{start:40,audioAt:40,questionAt:50,end:60}]};
+  assert.equal(M.listeningPosition(paper,5).index,-1);
+  assert.equal(M.listeningPosition(paper,15).segmentIndex,-1);
+  assert.equal(M.listeningPosition(paper,29).questionVisible,false);
+  assert.equal(M.listeningPosition(paper,30).questionVisible,true);
+  assert.equal(M.listeningPosition(paper,39.999).index,0);
+  assert.equal(M.listeningPosition(paper,40).index,1);
+  assert.equal(M.listeningPosition(paper,40).segmentIndex,2);
+  assert.equal(M.listeningPosition(paper,60).finished,true);
+  assert.equal(M.listeningPosition(paper,60).index,-1);
 });
 
 test('sessions are keyed per test, not per level', () => {
@@ -72,6 +86,8 @@ test('validation rejects bad questions', () => {
   const t3 = fakeTest('N5', 2);
   t3.sections[1].questions[0].answer = 4;
   assert.ok(M.validateTest(t3).length > 0);
+  const corrupt = fakeTest('N5',2); corrupt.level = 'N9'; corrupt.format = 'full-length';
+  assert.ok(M.validateTest(corrupt).some(e=>e.includes('level invalid')), 'bad full-paper metadata returns errors rather than throwing');
 });
 
 test('scoring: perfect score passes every level', () => {
@@ -181,13 +197,13 @@ test('beginner combined minimum accepts 38 and rejects 36 despite a high total',
   }
 });
 
-test('reviewed malformed completions cannot return', () => {
+test('retained corrections and the expanded cloze retain valid completions', () => {
   const byId = {};
   for (const lv of M.LEVELS) {
     const data = JSON.parse(fs.readFileSync(path.join(root,'data','modeltests_'+lv.toLowerCase()+'.json'),'utf8'));
     for (const t of data) for(const q of M.allQuestions(t)) byId[q.id] = q;
   }
-  for (const [id,expected] of Object.entries({'n2-g09':'につれて','n2-g15':'はじめ','n1t3-v09':'検証','n4-g01':'読む'})) {
+  for (const [id,expected] of Object.entries({'n2-g09':'につれて','n2-g15':'に応じて','n1t3-v09':'検証','n4-g01':'読む'})) {
     assert.equal(byId[id].options[byId[id].answer],expected,id);
   }
   assert.ok(!byId['n1-v02'].explanation.includes('misreading'));

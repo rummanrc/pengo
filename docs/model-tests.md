@@ -1,175 +1,161 @@
-# JLPT-style practice sets
+# Full-length JLPT-style mock exams
 
-Pengo includes three original **condensed practice sets** per level at
-`#/exam`. These are not official questions, full-length mock examinations,
-or calibrated predictions of a JLPT result. They sample the main item types
-with fewer questions and substantially less listening material than a real
-exam. Advanced reading passages now include long, short, comparative and
-information-retrieval tasks; long passages alone do not establish calibration.
+Pengo provides three original mock exams per level at `#/exam`. Revision 3
+replaces the condensed sets with complete papers: **1,398 questions**, including
+**426 listening questions**, across 15 exams. These are unofficial Pengo
+materials. Full-length composition does not establish statistical equivalence
+to the JLPT, and the score is not a prediction of an official result.
 
-## Content and coverage
+## Blueprint and content
 
-Revision 2 addresses the content review of PR #1. Existing IDs are retained;
-new tasks have new IDs. Each definition is version 2 and carries
-`format: "condensed"`. Original questions, passages and SVG illustrations
-are authored for Pengo under the project license.
+[`resources/model-tests/blueprint.json`](../resources/model-tests/blueprint.json)
+is the authoring contract. Counts are fixed mock-paper targets based on the
+JLPT's approximate composition, including the reduced N4/N5 workloads and N1
+listening section. Official question counts can vary between sittings.
 
-| Level | Questions in sets 1 / 2 / 3 | Main additions |
-| --- | --- | --- |
-| N5 | 55 / 56 / 55 | Orthography, linked text grammar, longer notices and emails, illustrated verbal expressions, genuine spoken quick responses |
-| N4 | 60 / 60 / 60 | Vocabulary usage, linked text grammar, medium reading, longer notices, illustrated verbal expressions |
-| N3 | 67 / 67 / 67 | More representative vocabulary readings, orthography, intermediate grammar contrasts, short inference and long reading, genuine summary listening and verbal expressions |
-| N2 | 72 / 70 / 70 | Separate orthography and word formation, short inference, long thematic reading, extended retrieval notices, integrated reading in set 1, summary and integrated listening |
-| N1 | 79 / 77 / 77 | Approximately 1,000-character long texts, short inference, multi-condition information retrieval, integrated reading in set 1, quick-response and integrated listening |
+| Level | Vocabulary | Grammar | Reading | Listening | Total per exam |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| N5 | 25 | 16 | 6 | 24 | 71 |
+| N4 | 28 | 20 | 9 | 28 | 85 |
+| N3 | 35 | 23 | 16 | 28 | 102 |
+| N2 | 32 | 22 | 21 | 32 | 107 |
+| N1 | 25 | 20 | 26 | 30 | 101 |
 
-Total: **992 questions and 193 recordings**. All sets contain four-fragment
-sentence-composition items with a ★ position. The data stores the canonical
-fragment order as text; the key identifies the third fragment even after
-options are reordered. Answer positions are distributed separately by set
-and content section, removing the original N1 set 1 fixed-choice shortcut.
-An answer position may occur at most 46% of the time in a content section.
+Each level has three exams with these counts. Vocabulary includes the
+level's reading, orthography, contextual meaning, paraphrase and usage tasks;
+N2 also has word formation. Grammar includes sentence grammar, four-fragment
+★ composition, and a connected cloze text with three or five blanks. Canonical
+composition order is stored separately from the shuffled answer choices.
 
-The revision fixes malformed stems and incorrect keys (N2 g09/g15 and N1
-set 3 v09), accepted alternative readings, ambiguous particles/conditionals,
-multiple grammatical word orders, duplicated paraphrase targets, missing
-course names, misleading explanations, an unidentified listening referent,
-and the Friday-to-Monday three-night hotel itinerary. Plain-text paraphrase
-prompts name their target explicitly instead of referring to an absent
-underline. Where options changed, saved answers from revision 1 cannot be
-interpreted using the revised order.
+Reading follows a passage blueprint, rather than obtaining the question count
+by repeatedly questioning one long text:
 
-## Timed papers and scoring sections
+- N5: three short texts, one medium text with two questions, one retrieval task.
+- N4: three short texts, two medium texts with two questions each, two questions
+  on an information-retrieval source.
+- N3: four short texts, two medium texts with three questions each, one longer
+  text with four questions, and two retrieval questions.
+- N2: five short texts, three medium texts with three questions each, two
+  comparative questions, a thematic text with three questions, and two retrieval
+  questions.
+- N1: four short texts, three medium texts with three questions each, a long
+  text with four questions, three comparative questions, a thematic text with
+  four questions, and two retrieval questions.
 
-Content remains organised as vocabulary, grammar, reading and listening for
-review and raw-score reporting. `ModelTest.examSections()` groups those
-questions into the official timed papers. Learners can navigate throughout
-a paper, including between grammar and reading, until submitting it.
+Original passages, dialogues, questions, examples and SVG scenes are Pengo
+contributions under Apache-2.0. They do not reproduce official exam questions.
+Answer positions are distributed across each content section. Non-target
+kanji in N5/N4 have display-only furigana; kanji-reading and orthography tasks
+receive no hints. The cumulative app kanji inventory guides these hints; it
+is not an official JLPT kanji list.
+
+The earlier fixes to malformed stems, accepted readings, ambiguous alternatives,
+incorrect keys and the Friday-to-Monday hotel itinerary remain addressed.
+Some old short items have been replaced entirely, including connected clozes
+and the simplified N2/N3 listening exchanges. Definition version 3 invalidates
+active attempts against previous question content or answer orders.
+
+## Papers, timing and scoring
 
 | Level | Timed papers (minutes) |
 | --- | --- |
-| N5 | Vocabulary 20; Grammar & Reading 40; Listening 30 |
-| N4 | Vocabulary 25; Grammar & Reading 55; Listening 35 |
-| N3 | Vocabulary 30; Grammar & Reading 70; Listening 40 |
-| N2 | Language Knowledge & Reading 105; Listening 50 |
-| N1 | Language Knowledge & Reading 110; Listening 55 |
+| N5 | Vocabulary 20; Grammar & Reading 40; Listening approximately 30 |
+| N4 | Vocabulary 25; Grammar & Reading 55; Listening approximately 35 |
+| N3 | Vocabulary 30; Grammar & Reading 70; Listening approximately 40 |
+| N2 | Language Knowledge & Reading 105; Listening approximately 50 |
+| N1 | Language Knowledge & Reading 110; Listening approximately 55 |
 
-These official time limits are **maximum allowances** for the shorter sets,
-not empirically calibrated pacing targets. The timer uses wall-clock time;
-leaving or reloading the page does not extend the deadline. An expired paper
-is submitted before answer controls are rendered.
+Written papers allow navigation throughout their content until submission.
+Timers use wall-clock deadlines; leaving or reloading does not add time.
+Listening is paced by its recordings and ends after the last answer interval.
+Its intro shows the actual approximate duration. The validator requires the
+complete listening paper to fit within 90–100% of the level's allowance.
+It rejects shorter workloads and recordings that would be cut off by the limit.
+There is no end-of-paper silence added to reach a target duration.
 
-Scores remain an explicitly labelled **unofficial linear practice estimate**.
-The true JLPT uses scaled scores; raw answers cannot reproduce them.
+Recorded paper durations for exams 1 / 2 / 3 (minutes): N5 27.19 / 27.79 /
+27.32; N4 34.99 / 33.61 / 33.03; N3 37.02 / 36.49 / 36.20; N2 47.20 /
+45.88 / 45.92; N1 50.24 / 49.81 / 49.77. These include directions, examples,
+question numbers and the declared preview/answer intervals.
 
-- N1–N3: Vocabulary + Grammar /60, Reading /60, Listening /60. Total is the
-  sum of those three separately calculated estimates. Each minimum is 19.
-- N4–N5: Vocabulary + Grammar + Reading /120, Listening /60. Minima are 38
-  and 19 respectively; there is no separate reading veto.
-- Overall thresholds: N1 100, N2 90, N3 95, N4 90, N5 80, all out of 180.
+Scores remain **unofficial linear practice estimates**. The actual JLPT uses
+scaled scores that cannot be reconstructed from these raw answers.
 
-The result page displays the appropriate scoring sections for the level,
-alongside the exact raw section counts. None of these estimates establishes
-that a learner would pass the official examination.
+- N1–N3: Vocabulary + Grammar /60, Reading /60, Listening /60; each minimum 19.
+- N4–N5: Vocabulary + Grammar + Reading /120, Listening /60; minima 38 and 19.
+- Overall practice thresholds: N1 100, N2 90, N3 95, N4 90, N5 80, out of 180.
 
-## Listening and illustrations
+Finished history is retained. Older content versions are labelled and excluded
+from current best/last scores. Session schema remains version 2, with the
+independent test-definition version recorded in every attempt.
 
-Recordings are generated using Kokoro-82M (Apache-2.0), Misaki Japanese G2P
-and UniDic, with the existing `jf_alpha`, `jm_kumo` and `jf_gongitsune`
-voices. The generator adds numbered spoken alternatives for quick-response,
-summary and verbal-expression tasks. Quick-response and verbal-expression tasks have three choices; summaries have
-four. For these spoken-choice tasks, the runner displays answer numbers rather
-than the Japanese choice text. Other listening tasks retain four printed alternatives. SVG scenes supply
-visual context for verbal-expression tasks at N5–N3.
+## Paced listening
 
-The runner offers one playback per item and sequential listening navigation.
-Answering and moving forward unlock after the recording finishes. Answer
-selection and flagging do not rebuild the player. If interrupted by a reload,
-playback can continue from the saved position. Completed items remain locked.
-The results page reveals all choices and transcripts and allows replay.
-This is still item-by-item practice, not a continuous official examination
-soundtrack; response intervals and proctor instructions are not simulated.
-Synthetic pronunciation and pitch accent have not been independently certified.
+A fixed playlist includes spoken directions, worked examples, question numbers,
+preview periods and answer intervals. It reuses individual MP3s rather than
+shipping duplicate hour-long audio files. Playback advances automatically;
+there are no manual skip, seek or replay controls during the paper. Resuming
+seeks to the elapsed wall-clock position, including within a recording.
 
-`assets/audio/model-tests/manifest.json` fingerprints the text actually sent
-to synthesis, including spoken options and voice settings. Changed transcripts
-or spoken choices require new audio. The generator compares legacy recordings
-with the original PR commit before adopting them, rather than trusting file
-existence. Generation uses temporary files and atomic replacement; changed
-recordings cannot inherit a stale fingerprint after a failed synthesis.
+Quick-response and verbal-expression items have three spoken choices; summary
+items have four. The runner displays numbers for these choices. Summary and
+integrated questions remain hidden until they are asked after the talk.
+Integrated conversations with two questions play once, followed by both
+questions in sequence. After finishing, review reveals choices, transcripts,
+illustrations and replay controls.
 
-Build-time setup (keep the environment outside the repository):
+Kokoro-82M, Misaki Japanese G2P and UniDic generate the recordings using
+`jf_alpha`, `jm_kumo` and `jf_gongitsune`. Speech is slower at N5/N4. Synthetic
+pronunciation and pitch accent have not been independently certified.
+The papers have not undergone native-editor review or psychometric calibration.
+
+`assets/audio/model-tests/manifest.json` fingerprints synthesis input, choice
+order, voice and speed. Changed spoken content requires regeneration.
+Playlist fingerprints bind all items, directions, examples and timing rules.
+Audio generation uses temporary files, atomic replacement and locked manifest
+merges for independent per-level runs. Line-level synthesis caches live outside
+the repository.
+
+## Rebuilding and verification
+
+Use a separate environment, with Kokoro, `misaki[ja]`, soundfile,
+imageio-ffmpeg and a downloaded UniDic dictionary:
 
 ```sh
 python3 -m venv /tmp/pengo-model-tts
 /tmp/pengo-model-tts/bin/pip install kokoro 'misaki[ja]' soundfile imageio-ffmpeg
 /tmp/pengo-model-tts/bin/python -m unidic download
+/tmp/pengo-model-tts/bin/python scripts/add_model_test_furigana.py
 /tmp/pengo-model-tts/bin/python scripts/generate_model_test_audio.py
-```
-
-The generator uses system ffmpeg when available, otherwise imageio-ffmpeg.
-`--level N5` limits the run; `--force` regenerates existing recordings too.
-
-## Storage and packaging
-
-`model-test.js` contains pure validation, grouping, scoring and session rules;
-`model-test-ui.js` contains rendering, playback and persistence. Definitions
-are fetched from `data/modeltests_n*.json` and mirrored in `data/bundle.js`
-for file-URL fallback. Rebuild with `python3 scripts/build_bundle.py` after
-changing any JSON. `scripts/sync_www.py` includes runtime modules, assets,
-recordings, illustrations and data in the native staging directory.
-
-New sessions use schema version 2 and record the test-definition version.
-Incompatible active sessions are discarded to avoid scoring old answers
-against reordered choices. Finished history is preserved, but older content
-versions are labelled and excluded from current-set best/last scores.
-
-## Verification
-
-```sh
+/tmp/pengo-model-tts/bin/python scripts/build_model_test_listening.py
+python3 scripts/build_bundle.py
 npm test
 npm run test:content
-python3 scripts/validate_model_tests.py
 /tmp/pengo-model-tts/bin/python scripts/validate_model_tests.py --decode
-# With Playwright installed and the app served locally:
-node tests/test_model_test_browser.cjs
 ```
 
-The content validator checks counts, required types by level, distinctive
-passages, minimum long-reading lengths, composition fragments and keys,
-answer-position distribution, three/four-choice schemas, illustration assets,
-and audio fingerprints. `--decode` additionally decodes every MP3 and fails
-if its decoder is unavailable. These structural checks do not replace human
-Japanese-language editing or psychometric validation.
+Both audio scripts support `--level N5` (through N1); the item generator also
+supports `--force`. Only rebuild playlists after their item recordings are current.
 
-Unit regressions cover official paper groups, N4/N5 combined minima,
-N1–N3 equal-weight scoring with unequal question counts, revised-content
-session invalidation and three-choice answer bounds. Browser regressions
-exercise cross-section navigation within a paper, hidden spoken choices,
-single-play state, reload persistence, expired-paper submission and results.
+Validation checks exact question-type counts, passage lengths and groupings,
+cloze markers, four-fragment assemblies, distinct alternatives, answer-position
+balance, duplicate reading/listening scenarios, fingerprints, playlist bounds,
+shared-conversation references and audio inventory. `--decode` decodes every
+item, direction and number recording. These structural checks complement
+content review; they do not certify JLPT difficulty or native pronunciation.
+
+The optional Playwright suite covers paper navigation, persistence, automatic
+listening progression, reload position, hidden spoken choices and deferred
+summary questions. See [testing.md](testing.md). Rebuild `data/bundle.js` after
+JSON changes and verify `scripts/sync_www.py` stages all referenced audio and SVGs.
 
 ## Official references
 
-- [Current sections and times](https://www.jlpt.jp/e/guideline/testsections.html)
-- [Scoring sections and thresholds](https://www.jlpt.jp/e/guideline/results.html)
-- Item purposes: [N5](https://www.jlpt.jp/e/guideline/pdf/n5_e_revised.pdf),
-  [N4](https://www.jlpt.jp/e/guideline/pdf/n4_e_revised.pdf),
-  [N3](https://www.jlpt.jp/e/guideline/pdf/n3_e.pdf),
-  [N2](https://www.jlpt.jp/e/guideline/pdf/n2_e.pdf),
-  [N1](https://www.jlpt.jp/e/guideline/pdf/n1_e_revised.pdf)
-- [Official samples](https://www.jlpt.jp/e/samples/forlearners.html)
-- [JLPT FAQ](https://www.jlpt.jp/e/faq/): current vocabulary, kanji and grammar
-  lists are not an official published level specification.
+- [Test sections and time](https://www.jlpt.jp/e/guideline/testsections.html)
+- [Guidebook: purposes and approximate composition](https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf)
+- [N4/N5 time and question reductions](https://www.jlpt.jp/e/topics/202009091599642827.html)
+- [N1 listening change from December 2022](https://www.jlpt.jp/topics/202208051659676565.html)
+- [Official sample questions and purposes](https://www.jlpt.jp/e/samples/forlearners.html)
+- [Scoring sections and pass marks](https://www.jlpt.jp/e/guideline/results.html)
 
-## Revision-2 verification record — 2026-11-30
-
-- `npm test`: passed; model-test suite includes 15 checks.
-- `npm run test:content`: passed (licensed-content and component suites).
-- `validate_model_tests.py --decode`: 992 questions, 193 recordings; every
-  recording decoded successfully and every content fingerprint matched.
-- Playwright model-test suite: 49 checks passed, including mobile overflow.
-- Fetch JSON and offline bundle definitions compared equal for all 15 sets.
-- Native/web staging inventory contained every referenced recording and SVG.
-- Mobile and desktop result layouts rendered and inspected.
-
-This record reports software and structural verification, not independent
-human certification of pronunciation or JLPT difficulty calibration.
+The older guidebook must be read together with the later revision notices.

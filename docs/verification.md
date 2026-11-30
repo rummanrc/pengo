@@ -115,3 +115,30 @@ Review artifacts are ignored `dist/pengo-debug.apk` and `dist/pengo-home-preview
 | Visual/syntax/documentation checks | Passed | Inspected 390px vocabulary list/detail screenshots; tested 320/390/768/1024/1440px list/detail/course layouts, checked changed JS syntax, local documentation targets, and diff whitespace |
 
 The updated ignored artifact is `dist/pengo-debug.apk` (19,545,088 bytes), SHA-256 `3facc4670bcba9582a8d651ce226b6f21a849a7f87b118fcdeb5a4af08c24d68`. Browser checks use isolated contexts and speech doubles; actual headless Chrome exposed no installed voices. Native tests simulate TTS and lifecycle. Audible pronunciation quality, real-device Japanese voice installation, and airplane-mode listening remain manual acceptance checks. No deployment or changes to the user's browser profile were performed. See [pronunciation](pronunciation.md) for voice support and recovery.
+
+
+## 2026-11-30 — Full-length mock exams, revision 3
+
+- `npm test`: passed, including 16 model-test checks.
+- `npm run test:content`: passed (4 licensed-content and 5 component tests).
+- `scripts/validate_model_tests.py --decode`: passed for 1,398 questions,
+  426 item recordings and 19 direction/number recordings; all 445 MP3s decoded.
+  Exact question-type counts, passage topology/lengths, keys, composition, cloze
+  markers, audio fingerprints, duplicate scenarios and listening workload passed.
+- Playwright model-test integration: 53 checks passed on the final data, covering
+  paper navigation, storage, scoring, automatic listening progression, reload
+  position, hidden spoken choices, delayed summary prompts and reading hints.
+- `scripts/sync_www.py --out /tmp/pengo-full-staging`: staged 2,994 files.
+  All 460 referenced audio/SVG assets and the fallback bundle match source.
+- Staged `file://` launch: all 15 definitions loaded and validated through the
+  offline fallback. Mobile/desktop dark layouts, keyboard focus, reduced-motion
+  preference, Japanese furigana and horizontal bounds were checked; screenshots
+  were visually inspected.
+- `git diff --check`: passed. No APK/IPA build or device test was performed for
+  this content/runtime revision.
+
+These checks establish format, runtime and asset consistency. The original
+questions and synthetic audio have not undergone independent native-editor
+review, pronunciation certification or psychometric calibration against JLPT
+responses. See [model-tests](model-tests.md) for design targets and official
+references.

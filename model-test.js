@@ -54,9 +54,41 @@ var ModelTest = (function () {
       });
     });
     SECTIONS.forEach(function (s) {
-      if (!test.sections.some(function (sec) { return sec.id === s; })) errors.push("missing section " + s);
+      if (!test.sections.some(function (sec) { return sec && sec.id === s; })) errors.push("missing section " + s);
     });
+    if (errors.length) return errors;
+    if (test.format === "full-length") {
+      var paper = test.listeningAudio;
+      var listening = test.sections.find(function (sec) { return sec.id === "listening"; });
+      var listeningQuestions = listening && Array.isArray(listening.questions) ? listening.questions : [];
+      if (!isObj(paper) || !Number.isFinite(paper.duration) || paper.duration <= 0 || !Array.isArray(paper.segments) || !paper.segments.length || !Array.isArray(paper.cues)) {
+        errors.push("full paper needs a listening playlist");
+      } else {
+        var lastEnd = 0;
+        paper.segments.forEach(function (part) {
+          if (!isObj(part)) { errors.push("invalid listening segment"); return; }
+          if (typeof part.audio !== "string" || !Number.isFinite(part.start) || !Number.isFinite(part.end) || part.start < lastEnd || part.end <= part.start || part.end > paper.duration) errors.push("invalid listening segment");
+          lastEnd = part.end;
+        });
+        lastEnd = 0;
+        if (paper.cues.length !== listeningQuestions.length) errors.push("listening cue count mismatch");
+        paper.cues.forEach(function (cue, i) {
+          if (!isObj(cue)) { errors.push("invalid listening cue"); return; }
+          if (!listeningQuestions[i] || cue.id !== listeningQuestions[i].id || ![cue.start,cue.audioAt,cue.questionAt,cue.end].every(Number.isFinite) || cue.start < lastEnd || cue.audioAt < cue.start || cue.questionAt < cue.audioAt || cue.questionAt >= cue.end || cue.end > paper.duration) errors.push("invalid listening cue");
+          lastEnd = cue.end;
+        });
+        if (paper.duration > examSections(test).slice(-1)[0].minutes * 60) errors.push("listening recording exceeds paper limit");
+      }
+    }
     return errors;
+  }
+
+  function listeningPosition(paper, seconds) {
+    seconds = Math.max(0, Number(seconds) || 0);
+    var index = paper.cues.findIndex(function (cue) { return seconds >= cue.start && seconds < cue.end; });
+    var segmentIndex = paper.segments.findIndex(function (part) { return seconds >= part.start && seconds < part.end; });
+    return { index: index, segmentIndex: segmentIndex, finished: seconds >= paper.duration,
+      questionVisible: index >= 0 && seconds >= paper.cues[index].questionAt };
   }
 
   function allQuestions(test) {
@@ -168,7 +200,7 @@ var ModelTest = (function () {
   }
 
   return { LEVELS: LEVELS, SECTIONS: SECTIONS, PASS_MARKS: PASS_MARKS, SECTION_MIN: SECTION_MIN,
-    examSections: examSections, validateTest: validateTest, validateQuestion: validateQuestion,
+    examSections: examSections, listeningPosition: listeningPosition, validateTest: validateTest, validateQuestion: validateQuestion,
     allQuestions: allQuestions, totalQuestions: totalQuestions,
     newSession: newSession, normalizeSession: normalizeSession,
     normalize: normalize, score: score };

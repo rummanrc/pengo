@@ -31,7 +31,8 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
     check((await page.locator('.exam-option').count()) === 4, 'four options shown');
-    check((await page.locator('.exam-navcell').count()) === 15, 'navigator shows vocabulary questions');
+    check(await page.locator('.exam-question rt').count() === 0, 'kanji-reading targets have no furigana hints');
+    check((await page.locator('.exam-navcell').count()) === 25, 'navigator shows vocabulary questions');
     await page.locator('.exam-option').first().click();
     let s = await state();
     check(s.exams.session && Object.keys(s.exams.session.answers).length === 1, 'answer saved to localStorage immediately');
@@ -82,7 +83,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     check((await page.locator('#view').textContent()).includes('N5-2'), 'test 2 intro shows its own title');
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
-    check((await page.locator('.exam-navcell').count()) === 15, 'test 2 navigator shows its vocabulary questions');
+    check((await page.locator('.exam-navcell').count()) === 25, 'test 2 navigator shows its vocabulary questions');
     await page.locator('.exam-option').first().click();
     s = await state();
     check(s.exams.session && s.exams.session.testId === 'model-n5-2', 'test 2 session keyed by its own test id');
@@ -104,7 +105,7 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
     check((await page.locator('#view').textContent()).includes('N3-3'), 'test 3 intro shows its own title');
     await page.locator('#examStartSection').click();
     await page.locator('.exam-option').first().waitFor();
-    check((await page.locator('.exam-navcell').count()) === 16, 'test 3 navigator shows its vocabulary questions');
+    check((await page.locator('.exam-navcell').count()) === 35, 'test 3 navigator shows its vocabulary questions');
     await page.locator('.exam-option').first().click();
     s = await state();
     check(s.exams.session && s.exams.session.testId === 'model-n3-3', 'test 3 session keyed by its own test id');
@@ -121,41 +122,65 @@ function check(condition, message) { assert.ok(condition, message); checks++; }
       store.exams.session = st; save(); go('#/exam/run');
     });
     await page.locator('.exam-option').first().waitFor();
-    check(await page.locator('.exam-navcell').count() === 29, 'grammar and reading share the same N5 paper');
+    check(await page.locator('.exam-navcell').count() === 22, 'grammar and reading share the same N5 paper');
+    const hintedIndex = await page.evaluate(() => ModelTest.examSections(DB.modelTests.N5[0])[1].questions.findIndex(q=>q.furigana));
+    await page.locator('[data-nav="'+hintedIndex+'"]').click();
+    check(await page.locator('.exam-question rt').count() > 0, 'non-target beginner kanji display reading hints');
     await page.locator('[data-nav="16"]').click();
     check((await page.locator('.exam-passage').textContent()).length > 100, 'reading is accessible in the grammar paper');
     await page.locator('[data-nav="0"]').click();
     check((await page.locator('.exam-navcell.current').getAttribute('data-nav')) === '0', 'can return to grammar within the same paper');
 
-    // N1 has two papers and quick-response choices are audible, not printed.
+    // A full listening paper follows wall-clock cues, including after reload.
     await page.evaluate(() => {
       const test = DB.modelTests.N1[0], st = ModelTest.newSession(test);
-      st.sectionIndex = 1; st.questionIndex = test.sections[3].questions.findIndex(q => q.type === 'quick-response');
-      st.phase = 'running'; st.sectionEndsAt = Date.now() + 3300000;
+      const i = test.sections[3].questions.findIndex(q => q.type === 'quick-response');
+      st.sectionIndex = 1; st.phase = 'running';
+      st.sectionEndsAt = Date.now() + (55*60 - test.listeningAudio.cues[i].audioAt - 1)*1000;
       store.exams.session = st; save(); go('#/exam/run');
     });
-    await page.locator('#examPlay').waitFor();
+    await page.locator('.exam-option').first().waitFor();
     check(await page.locator('.exam-option').count() === 3, 'quick response has three alternatives');
-    check(await page.locator('.exam-option:disabled').count() === 3, 'cannot answer before listening');
-    check(await page.locator('#examPrev').isDisabled(), 'listening cannot rewind to earlier questions');
-    check(await page.locator('#examNext').isDisabled(), 'cannot skip an unplayed listening item');
-    const quick = await page.evaluate(() => {
-      const t = DB.modelTests.N1[0], st = store.exams.session;
-      return t.sections[3].questions[st.questionIndex];
-    });
+    check(await page.locator('#examPrev').count() === 0 && await page.locator('#examNext').count() === 0, 'full listening has no manual skip or rewind controls');
+    const quickIndex = (await state()).exams.session.questionIndex;
+    const quick = await page.evaluate(() => DB.modelTests.N1[0].sections[3].questions[store.exams.session.questionIndex]);
     const questionText = await page.locator('.exam-question').textContent();
     for (const option of quick.options) check(!questionText.includes(option), 'spoken alternative is not leaked into the page');
     await page.waitForFunction(() => document.querySelector('#examAudio').readyState >= 1);
     check(await page.locator('#examAudio').evaluate(a => a.duration > 1 && !a.controls), 'recording loads without seek/replay controls');
-    await page.locator('#examPlay').click();
-    check(await page.locator('#examPlay').isDisabled(), 'single-play button locks during playback');
-    await page.locator('#examAudio').evaluate(a => { a.pause(); a.dispatchEvent(new Event('ended')); });
-    check(await page.locator('.exam-option:disabled').count() === 0, 'recording completion unlocks choices');
+    const deadline = (await state()).exams.session.sectionEndsAt;
     await page.locator('.exam-option').first().click();
-    check(await page.locator('#examPlay').isDisabled(), 'answer selection does not recreate an unlocked player');
+    check((await state()).exams.session.answers[quick.id] === 0, 'can answer during the recording');
+    const position = await page.locator('#examAudio').evaluate(a => a.currentTime);
     await page.reload(); await page.waitForFunction(() => DB.loaded); await page.evaluate(() => go('#/exam/run'));
-    await page.locator('#examPlay').waitFor();
-    check(await page.locator('#examPlay').isDisabled(), 'completed recording stays locked after reload');
+    await page.waitForFunction(() => document.querySelector('#examAudio')?.readyState >= 1);
+    check((await state()).exams.session.sectionEndsAt === deadline, 'reload preserves the original listening deadline');
+    check(await page.locator('#examAudio').evaluate(a => a.currentTime) >= position, 'reload does not rewind the current recording');
+    check((await state()).exams.session.answers[quick.id] === 0, 'listening answer survives reload');
+    await page.evaluate(() => {
+      const t = DB.modelTests.N1[0], st = store.exams.session, i = st.questionIndex;
+      st.sectionEndsAt = Date.now() + (55*60 - t.listeningAudio.cues[i].end - 0.2)*1000;
+      save(); go('#/exam/run');
+    });
+    await page.locator('.exam-option').first().waitFor();
+    check((await state()).exams.session.questionIndex > quickIndex, 'elapsed time advances to the following question');
+
+    // Summary prompts appear only when the recording reaches the question.
+    const summary = await page.evaluate(() => {
+      const t=DB.modelTests.N1[0], st=ModelTest.newSession(t), i=t.sections[3].questions.findIndex(q=>q.type==='summary');
+      st.sectionIndex=1;st.phase='running';st.sectionEndsAt=Date.now()+(55*60-t.listeningAudio.cues[i].audioAt-1)*1000;
+      store.exams.session=st;save();go('#/exam/run');return t.sections[3].questions[i];
+    });
+    await page.locator('.exam-option').first().waitFor();
+    check(!(await page.locator('.exam-question').textContent()).includes(summary.prompt), 'summary question is hidden during the talk');
+    check(await page.locator('.exam-option:disabled').count()===4, 'summary answers wait until its question is asked');
+    await page.evaluate(() => {
+      const t=DB.modelTests.N1[0],st=store.exams.session;
+      st.sectionEndsAt=Date.now()+(55*60-t.listeningAudio.cues[st.questionIndex].questionAt-0.2)*1000;
+      save();go('#/exam/run');
+    });
+    await page.waitForFunction(prompt=>document.querySelector('.exam-question')?.textContent.includes(prompt),summary.prompt);
+    check(await page.locator('.exam-option:disabled').count()===0, 'summary answers become available at the question cue');
 
     // Expired papers are submitted before a saved question can be answered.
     await page.evaluate(() => {

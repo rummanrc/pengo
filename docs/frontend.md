@@ -172,4 +172,4 @@ answer feedback and disabled states retain their existing behavior.
 
 ## Condensed JLPT-style practice
 
-`#/exam` uses `ModelTest.examSections` to present official paper groupings with upper-bound timers. Grammar and reading share navigation within a paper. Listening proceeds sequentially with a single-play control; spoken-choice item text is withheld until review. Results use level-specific scoring sections. See [model-tests](model-tests.md) for the contract.
+`#/exam` uses `ModelTest.examSections` to present official paper groupings with upper-bound timers. Grammar and reading share navigation within a paper. Full listening papers follow fixed audio/cue schedules and advance automatically. Reloading resumes at elapsed wall-clock time. Spoken-choice text is withheld until review; summary/integrated questions appear only when asked. Non-target N5/N4 kanji render with furigana. Results use level-specific scoring sections. See [model-tests](model-tests.md) for the contract.
