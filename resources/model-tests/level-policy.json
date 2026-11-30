@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "basis": "Cumulative Pengo inventories are conservative authoring references, not official JLPT lists. Normalize vocabulary by JMdict sequence and preserve reading/sense. Exceptions are explicit editorial judgments; they must not be inferred from arbitrary question notes.",
+  "officialReferences": [
+    "https://www.jlpt.jp/e/about/levelsummary.html",
+    "https://www.jlpt.jp/e/faq/index.html"
+  ],
+  "proseProfiles": {
+    "N5": "Short, concrete everyday clauses; basic tense, particles, requests, te forms. Familiar routine greetings may be recognized as fixed expressions. Non-target kanji receive furigana.",
+    "N4": "Connected everyday prose; conditionals, potential/passive/causative, giving and receiving, intention, basic quotation and noun modification. Uncommon concrete nouns need contextual explanation.",
+    "N3": "Connected everyday situations with reasons, changes of plan and inference; N3 aspect and discourse. Explain unfamiliar concrete concepts rather than testing specialist terminology.",
+    "N2": "Broad everyday and workplace topics, relationships between arguments, implied intentions and formal notices. Cumulative grammar remains available.",
+    "N1": "Abstract arguments, qualification, perspectives, implied intent and extended integration. Specialist scenarios explain the knowledge needed to answer."
+  },
+  "limitations": [
+    "No exhaustive official kanji/vocabulary/grammar syllabus exists.",
+    "No automatic whole-prose difficulty certification.",
+    "No independent native-editor review or psychometric calibration."
+  ],
+  "vocabularyExceptions": {
+    "n4-v13": {
+      "word": "段々",
+      "dictionarySeq": "1597350",
+      "inventoryLevel": "N1",
+      "note": "Gradual change adverb だんだん; spelling is not tested.",
+      "authoringLevel": "N4"
+    },
+    "n3t3-v10": {
+      "word": "段々",
+      "dictionarySeq": "1597350",
+      "inventoryLevel": "N1",
+      "note": "Gradual change adverb だんだん; spelling is not tested.",
+      "authoringLevel": "N3"
+    },
+    "n3f3-v-033": {
+      "word": "余りに",
+      "authoringLevel": "N3",
+      "note": "N3 excess adverb あまりにも, paraphrased by すぎる."
+    },
+    "n2f1-v-024": {
+      "word": "飽く迄",
+      "authoringLevel": "N2",
+      "note": "Persistence adverb; N2 usage in あくまでも and cumulative at N1."
+    },
+    "n2f2-v-024": {
+      "word": "紛らわしい",
+      "dictionarySeq": "1504990",
+      "inventoryLevel": "N1",
+      "note": "N2 contrast between confusing alternatives, supported by a concrete paraphrase.",
+      "authoringLevel": "N2"
+    },
+    "n2t3-v14": {
+      "word": "生憎",
+      "authoringLevel": "N2",
+      "note": "N2 situational adverb あいにく: circumstances are unfavorable."
+    },
+    "n2f3-v-024": {
+      "word": "渋々",
+      "authoringLevel": "N2",
+      "note": "N2 manner adverb しぶしぶ: reluctant consent."
+    },
+    "n2f3-v-025": {
+      "word": "概ね",
+      "authoringLevel": "N2",
+      "note": "Formal N2 approximate-extent adverb, paraphrased by だいたい."
+    },
+    "n2f3-v-027": {
+      "word": "応える",
+      "authoringLevel": "N2",
+      "note": "N2 collocation 期待に応える; also supported by N2 grammar inventory にこたえて."
+    },
+    "n1f1-v-019": {
+      "word": "泰然",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-020": {
+      "word": "蔑ろ",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-021": {
+      "word": "堂々巡り",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-022": {
+      "word": "一蹴",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-023": {
+      "word": "拭う",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-024": {
+      "word": "培う",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f1-v-025": {
+      "word": "翻す",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f2-v-019": {
+      "word": "安住",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f2-v-020": {
+      "word": "斟酌",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t2-v14": {
+      "word": "飽く迄",
+      "authoringLevel": "N1",
+      "note": "Persistence adverb; N2 usage in あくまでも and cumulative at N1."
+    },
+    "n1f2-v-022": {
+      "word": "的を射る",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f2-v-023": {
+      "word": "見据える",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f2-v-024": {
+      "word": "取り繕う",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f2-v-025": {
+      "word": "顕著",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v01": {
+      "word": "相殺",
+      "reading": "そうさい",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v02": {
+      "word": "拙い",
+      "reading": "つたない",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v06": {
+      "word": "強ち",
+      "reading": "あながち",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v07": {
+      "word": "持ち越す",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v08": {
+      "word": "魅了",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v09": {
+      "word": "検証",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f3-v-019": {
+      "word": "捉える",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f3-v-020": {
+      "word": "逆手に取る",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v12": {
+      "word": "ともあれ",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v13": {
+      "word": "只管",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v15": {
+      "word": "自ずと",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f3-v-021": {
+      "word": "機を逸する",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f3-v-022": {
+      "word": "一理",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v17": {
+      "word": "唐突",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1t3-v18": {
+      "word": "丹念",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    },
+    "n1f3-v-024": {
+      "word": "醸す",
+      "authoringLevel": "N1",
+      "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+    }
+  }
+}

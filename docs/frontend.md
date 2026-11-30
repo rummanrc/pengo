@@ -169,3 +169,7 @@ extra navigation tabs and other controls are not added. The default theme and
 persisted theme preference are unchanged. Native system bars and browser
 chrome use the matching page background. Focus indicators, selected borders,
 answer feedback and disabled states retain their existing behavior.
+
+## Condensed JLPT-style practice
+
+`#/exam` uses `ModelTest.examSections` to present official paper groupings with upper-bound timers. Grammar and reading share navigation within a paper. Full listening papers follow fixed audio/cue schedules and advance automatically. Reloading resumes at elapsed wall-clock time. Spoken-choice text is withheld until review; summary/integrated questions appear only when asked. Non-target N5/N4 kanji render with furigana. Results use level-specific scoring sections. See [model-tests](model-tests.md) for the contract.

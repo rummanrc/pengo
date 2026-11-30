@@ -115,3 +115,60 @@ Review artifacts are ignored `dist/pengo-debug.apk` and `dist/pengo-home-preview
 | Visual/syntax/documentation checks | Passed | Inspected 390px vocabulary list/detail screenshots; tested 320/390/768/1024/1440px list/detail/course layouts, checked changed JS syntax, local documentation targets, and diff whitespace |
 
 The updated ignored artifact is `dist/pengo-debug.apk` (19,545,088 bytes), SHA-256 `3facc4670bcba9582a8d651ce226b6f21a849a7f87b118fcdeb5a4af08c24d68`. Browser checks use isolated contexts and speech doubles; actual headless Chrome exposed no installed voices. Native tests simulate TTS and lifecycle. Audible pronunciation quality, real-device Japanese voice installation, and airplane-mode listening remain manual acceptance checks. No deployment or changes to the user's browser profile were performed. See [pronunciation](pronunciation.md) for voice support and recovery.
+
+
+## 2026-11-30 — Full-length mock exams, revision 3
+
+- `npm test`: passed, including 16 model-test checks.
+- `npm run test:content`: passed (4 licensed-content and 5 component tests).
+- `scripts/validate_model_tests.py --decode`: passed for 1,398 questions,
+  426 item recordings and 19 direction/number recordings; all 445 MP3s decoded.
+  Exact question-type counts, passage topology/lengths, keys, composition, cloze
+  markers, audio fingerprints, duplicate scenarios and listening workload passed.
+- Playwright model-test integration: 53 checks passed on the final data, covering
+  paper navigation, storage, scoring, automatic listening progression, reload
+  position, hidden spoken choices, delayed summary prompts and reading hints.
+- `scripts/sync_www.py --out /tmp/pengo-full-staging`: staged 2,994 files.
+  All 460 referenced audio/SVG assets and the fallback bundle match source.
+- Staged `file://` launch: all 15 definitions loaded and validated through the
+  offline fallback. Mobile/desktop dark layouts, keyboard focus, reduced-motion
+  preference, Japanese furigana and horizontal bounds were checked; screenshots
+  were visually inspected.
+- `git diff --check`: passed. No APK/IPA build or device test was performed for
+  this content/runtime revision.
+
+These checks establish format, runtime and asset consistency. The original
+questions and synthetic audio have not undergone independent native-editor
+review, pronunciation certification or psychometric calibration against JLPT
+responses. See [model-tests](model-tests.md) for design targets and official
+references.
+
+## 2026-11-30 — Mock-exam level alignment, revision 4
+
+- Audited explicit vocabulary/kanji and grammar targets across all 15 exams;
+  replaced harder targets, added sentence context to replacement kanji tasks,
+  improved distractors, simplified beginner source language, and strengthened
+  N3 and advanced composition coverage. Counts and full-paper timing remain.
+- Added `level-policy.json` and `validate_model_test_levels.py`: all 435
+  vocabulary targets and 303 grammar/discourse items pass the cumulative
+  authoring policy. JMdict aliases normalize by sequence; exceptions have
+  explicit notes. This is not an official word-list or prose certification.
+- `npm test`: passed, including all 16 model-test checks.
+- `npm run test:content`: passed (4 licensed-content, 5 component, 6 level-policy
+  regression tests). Regressions cover aliases, incorrect dictionary references,
+  harder lexical/kanji and grammar targets, and insufficient own-level grammar.
+- Rebuilt affected N5/N4/N3 recordings and playlists. Full validation with
+  `--decode` passed: 1,398 questions and all 445 MP3s, including fingerprints,
+  complete-paper duration bounds, keys, clozes, assemblies and asset inventory.
+- Playwright integration: 53 checks passed. Offline staging audit: all 15
+  definitions loaded via the file-URL fallback; all 460 referenced audio/SVG
+  assets and bundle matched source. Mobile and desktop dark layouts, furigana,
+  keyboard focus, reduced motion and horizontal bounds passed. The updated
+  mobile reading screenshot was visually inspected.
+- Definition version 4 invalidates active sessions against earlier wording.
+  No APK/IPA build or real-device audio acceptance test was performed.
+
+Independent native-editor review, Japanese pronunciation/pitch-accent review
+and calibration using learner responses remain outstanding. Automated target
+checks cannot establish that every phrase has an official JLPT level; see the
+level policy and [model-tests](model-tests.md) for the precise scope.

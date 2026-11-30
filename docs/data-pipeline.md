@@ -121,3 +121,7 @@ Optional-file failures may leave empty sections while reporting source `fetch`; 
 Keep [resource credits](../resources/CREDITS.md) with packaged content. They cover KANJIDIC2/KRADFILE and related EDRDG data, KanjiVG, Tanaka, Kanjium, JLPT vocab/Tatoeba, tokenizer-derived readings, and the pinned licensed grammar source. The former unlicensed mnemonic CSV, grammar-deck text and WaniKani fields have been removed from the release. See `docs/fdroid.md` for historical-source publication status.
 
 Do not rewrite upstream `resources/README.md` as if it only described Pengo: it also describes other consumers. Record app-specific transformations here. Before source refresh, preserve IDs/provenance and review compatibility with existing progress.
+
+## Original JLPT-style practice content
+
+`data/modeltests_n*.json` are authored original inputs. Rebuild `data/bundle.js` after edits. `generate_model_test_audio.py` fingerprints transcripts, spoken choices and voices in the tracked audio manifest, and regenerates changed recordings atomically. `build_model_test_listening.py` creates fixed listening playlists with directions, examples, numbers and answer intervals. `add_model_test_furigana.py` adds non-target N5/N4 reading hints. `validate_model_tests.py` checks the full-paper blueprint, passage groupings, listening workload, keys, illustrations and fingerprints; `--decode` checks all MP3s. The assets directory carries the original SVG scenes and recordings into web/native staging. See [model-tests](model-tests.md).
