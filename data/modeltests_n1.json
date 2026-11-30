@@ -3,7 +3,7 @@
   "id": "model-n1-1",
   "level": "N1",
   "title": "Pengo JLPT-style Mock Exam N1-1",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -22,7 +22,13 @@
        "げんじん"
       ],
       "answer": 0,
-      "explanation": "玄人 is read くろうと (a professional, an expert) — a classic irregular reading, not the on'yomi げんじん."
+      "explanation": "玄人 is read くろうと (a professional, an expert) — a classic irregular reading, not the on'yomi げんじん.",
+      "target": {
+       "word": "玄人",
+       "reading": "くろうと",
+       "dictionarySeq": "1263430",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v02",
@@ -37,7 +43,13 @@
        "さっきゅう"
       ],
       "answer": 3,
-      "explanation": "早急 can be read さっきゅう or そうきゅう. Only さっきゅう is offered among these choices; そうきゅう is also an accepted reading, not an error."
+      "explanation": "早急 can be read さっきゅう or そうきゅう. Only さっきゅう is offered among these choices; そうきゅう is also an accepted reading, not an error.",
+      "target": {
+       "word": "早急",
+       "reading": "さっきゅう",
+       "dictionarySeq": "1581270",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v03",
@@ -52,7 +64,13 @@
        "かろうじて"
       ],
       "answer": 3,
-      "explanation": "辛うじて is read かろうじて (barely, with great difficulty)."
+      "explanation": "辛うじて is read かろうじて (barely, with great difficulty).",
+      "target": {
+       "word": "辛うじて",
+       "reading": "かろうじて",
+       "dictionarySeq": "1365870",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v04",
@@ -67,7 +85,13 @@
        "つじすじ"
       ],
       "answer": 2,
-      "explanation": "辻褄 is read つじつま (coherence, consistency)."
+      "explanation": "辻褄 is read つじつま (coherence, consistency).",
+      "target": {
+       "word": "辻褄",
+       "reading": "つじつま",
+       "dictionarySeq": "1433730",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v05",
@@ -82,7 +106,13 @@
        "あんのてい"
       ],
       "answer": 0,
-      "explanation": "案の定 is read あんのじょう (as expected, sure enough)."
+      "explanation": "案の定 is read あんのじょう (as expected, sure enough).",
+      "target": {
+       "word": "案の定",
+       "reading": "あんのじょう",
+       "dictionarySeq": "1154790",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v06",
@@ -97,7 +127,13 @@
        "しろうと"
       ],
       "answer": 3,
-      "explanation": "素人 is read しろうと (an amateur, a layperson) — an irregular reading paired with 玄人 くろうと."
+      "explanation": "素人 is read しろうと (an amateur, a layperson) — an irregular reading paired with 玄人 くろうと.",
+      "target": {
+       "word": "素人",
+       "reading": "しろうと",
+       "dictionarySeq": "1397270",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1-v07",
@@ -112,7 +148,12 @@
        "到来"
       ],
       "answer": 0,
-      "explanation": "合意に到達する (reach an agreement) is the correct collocation."
+      "explanation": "合意に到達する (reach an agreement) is the correct collocation.",
+      "target": {
+       "word": "到達",
+       "dictionarySeq": "1449860",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v08",
@@ -127,7 +168,12 @@
        "休止"
       ],
       "answer": 0,
-      "explanation": "An event that will not be held at all is 中止 (cancelled); 中断 implies temporary interruption."
+      "explanation": "An event that will not be held at all is 中止 (cancelled); 中断 implies temporary interruption.",
+      "target": {
+       "word": "中止",
+       "dictionarySeq": "1424410",
+       "inventoryLevel": "N3"
+      }
      },
      {
       "id": "n1-v09",
@@ -142,7 +188,12 @@
        "転覆する"
       ],
       "answer": 1,
-      "explanation": "学説を覆す (overturn an established theory) is the correct verb."
+      "explanation": "学説を覆す (overturn an established theory) is the correct verb.",
+      "target": {
+       "word": "覆す",
+       "dictionarySeq": "1501490",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v10",
@@ -157,7 +208,12 @@
        "向上"
       ],
       "answer": 3,
-      "explanation": "効率が向上する (efficiency improves) is the correct collocation; 高騰 is for prices, 増大 for quantities."
+      "explanation": "効率が向上する (efficiency improves) is the correct collocation; 高騰 is for prices, 増大 for quantities.",
+      "target": {
+       "word": "向上",
+       "dictionarySeq": "1277250",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v11",
@@ -172,7 +228,12 @@
        "模倣"
       ],
       "answer": 0,
-      "explanation": "打開策を模索する (to grope/search for a way out) is correct; 模倣 is imitation, 模写 is copying a picture/text."
+      "explanation": "打開策を模索する (to grope/search for a way out) is correct; 模倣 is imitation, 模写 is copying a picture/text.",
+      "target": {
+       "word": "模索",
+       "dictionarySeq": "1533660",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1f1-v-019",
@@ -187,7 +248,12 @@
        "漫然"
       ],
       "answer": 1,
-      "explanation": "The appropriate completion is 泰然."
+      "explanation": "The appropriate completion is 泰然.",
+      "target": {
+       "word": "泰然",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f1-v-020",
@@ -202,7 +268,12 @@
        "まばら"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is ないがしろ."
+      "explanation": "The appropriate completion is ないがしろ.",
+      "target": {
+       "word": "蔑ろ",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1-v12",
@@ -217,7 +288,12 @@
        "様子を見て、当面行わないことにする"
       ],
       "answer": 3,
-      "explanation": "見合わせる means to hold off and watch how things develop, not to cancel outright."
+      "explanation": "見合わせる means to hold off and watch how things develop, not to cancel outright.",
+      "target": {
+       "word": "見合わせる",
+       "dictionarySeq": "1259570",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v13",
@@ -232,7 +308,12 @@
        "強いて言えば"
       ],
       "answer": 2,
-      "explanation": "一概に means 'across the board, without exception' — judging everything in one lump."
+      "explanation": "一概に means 'across the board, without exception' — judging everything in one lump.",
+      "target": {
+       "word": "一概に",
+       "dictionarySeq": "1161390",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v14",
@@ -247,7 +328,12 @@
        "しかしながら"
       ],
       "answer": 0,
-      "explanation": "ひいては means 'and in turn / moreover, extending even to'."
+      "explanation": "ひいては means 'and in turn / moreover, extending even to'.",
+      "target": {
+       "word": "延いては",
+       "dictionarySeq": "1010470",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v15",
@@ -262,7 +348,12 @@
        "それどころか"
       ],
       "answer": 1,
-      "explanation": "なにしろ (何しろ) emphasises a decisive fact: 'after all / the fact is that'."
+      "explanation": "なにしろ (何しろ) emphasises a decisive fact: 'after all / the fact is that'.",
+      "target": {
+       "word": "何しろ",
+       "dictionarySeq": "1188330",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1f1-v-021",
@@ -277,7 +368,12 @@
        "議論は短時間で全員一致した。"
       ],
       "answer": 1,
-      "explanation": "The appropriate completion is 議論は同じ所を繰り返し、進展しなかった。."
+      "explanation": "The appropriate completion is 議論は同じ所を繰り返し、進展しなかった。.",
+      "target": {
+       "word": "堂々巡り",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f1-v-022",
@@ -292,7 +388,12 @@
        "彼はその案を丁寧に修正した。"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is 彼はその案を問題にせず退けた。."
+      "explanation": "The appropriate completion is 彼はその案を問題にせず退けた。.",
+      "target": {
+       "word": "一蹴",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1-v16",
@@ -307,7 +408,12 @@
        "彼女は几帳面な顔つきで客を迎えた。"
       ],
       "answer": 1,
-      "explanation": "几帳面 describes a methodical, tidy character; The keyed option fits the intended meaning and structure."
+      "explanation": "几帳面 describes a methodical, tidy character; The keyed option fits the intended meaning and structure.",
+      "target": {
+       "word": "几帳面",
+       "dictionarySeq": "1564360",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v17",
@@ -322,7 +428,12 @@
        "空は露骨に晴れ渡っていた。"
       ],
       "answer": 0,
-      "explanation": "露骨 means blatant/frankly open, typically of negative feelings shown openly; the correct sentence applies it to openly displayed dissatisfaction."
+      "explanation": "露骨 means blatant/frankly open, typically of negative feelings shown openly; the correct sentence applies it to openly displayed dissatisfaction.",
+      "target": {
+       "word": "露骨",
+       "dictionarySeq": "1560120",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1-v18",
@@ -337,7 +448,12 @@
        "彼は綱を強引で引いて、荷物を引き寄せた。"
       ],
       "answer": 1,
-      "explanation": "強引 means forcing something through against opposition. 反対を押し切り、計画を強引に進めた clearly expresses this sense."
+      "explanation": "強引 means forcing something through against opposition. 反対を押し切り、計画を強引に進めた clearly expresses this sense.",
+      "target": {
+       "word": "強引",
+       "dictionarySeq": "1236170",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1f1-v-023",
@@ -352,7 +468,12 @@
        "一度失った信頼への不安を拭うのは容易ではない。"
       ],
       "answer": 3,
-      "explanation": "The correct sentence uses 拭う in its appropriate lexical sense: 一度失った信頼への不安を拭うのは容易ではない。"
+      "explanation": "The correct sentence uses 拭う in its appropriate lexical sense: 一度失った信頼への不安を拭うのは容易ではない。",
+      "target": {
+       "word": "拭う",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f1-v-024",
@@ -367,7 +488,12 @@
        "落ちた売上を一か月で培って前年と同じにした。"
       ],
       "answer": 2,
-      "explanation": "The correct sentence uses 培う in its appropriate lexical sense: 長年の共同作業で信頼関係を培ってきた。"
+      "explanation": "The correct sentence uses 培う in its appropriate lexical sense: 長年の共同作業で信頼関係を培ってきた。",
+      "target": {
+       "word": "培う",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f1-v-025",
@@ -382,7 +508,12 @@
        "予定の開始時刻を時計で翻した。"
       ],
       "answer": 2,
-      "explanation": "The correct sentence uses 翻す in its appropriate lexical sense: 彼は前日の主張を翻し、反対に回った。"
+      "explanation": "The correct sentence uses 翻す in its appropriate lexical sense: 彼は前日の主張を翻し、反対に回った。",
+      "target": {
+       "word": "翻す",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      }
     ]
    },
@@ -403,7 +534,10 @@
        "べし"
       ],
       "answer": 0,
-      "explanation": "〜すべく is the literary purpose form 'in order to'; it precedes the action taken for that purpose."
+      "explanation": "〜すべく is the literary purpose form 'in order to'; it precedes the action taken for that purpose.",
+      "grammarRefs": [
+       "N2-jld-beku-in-order-to"
+      ]
      },
      {
       "id": "n1-g02",
@@ -418,7 +552,10 @@
        "ね"
       ],
       "answer": 1,
-      "explanation": "〜んばかり (泣き出さんばかり) means 'as if about to…', formed from the nai-stem + ん."
+      "explanation": "〜んばかり (泣き出さんばかり) means 'as if about to…', formed from the nai-stem + ん.",
+      "grammarRefs": [
+       "N1-jld-n-bakari"
+      ]
      },
      {
       "id": "n1-g03",
@@ -433,7 +570,10 @@
        "一瞬"
       ],
       "answer": 3,
-      "explanation": "一瞬たりとも〜ない is the fixed emphatic pattern 'not even for a moment'."
+      "explanation": "一瞬たりとも〜ない is the fixed emphatic pattern 'not even for a moment'.",
+      "grammarRefs": [
+       "N1-044"
+      ]
      },
      {
       "id": "n1-g04",
@@ -448,7 +588,10 @@
        "ほかならない"
       ],
       "answer": 0,
-      "explanation": "想像に難くない is the literary form 'it is not hard to imagine'."
+      "explanation": "想像に難くない is the literary form 'it is not hard to imagine'.",
+      "grammarRefs": [
+       "N1-057"
+      ]
      },
      {
       "id": "n1-g05",
@@ -463,7 +606,10 @@
        "にして"
       ],
       "answer": 0,
-      "explanation": "〜をもって締め切る is the formal expression for a deadline taking effect at a stated time."
+      "explanation": "〜をもって締め切る is the formal expression for a deadline taking effect at a stated time.",
+      "grammarRefs": [
+       "N1-030"
+      ]
      },
      {
       "id": "n1-g06",
@@ -478,7 +624,10 @@
        "ん"
       ],
       "answer": 3,
-      "explanation": "〜んがため(に) is the literary purpose form; 合格せんがため = 'in order to pass'."
+      "explanation": "〜んがため(に) is the literary purpose form; 合格せんがため = 'in order to pass'.",
+      "grammarRefs": [
+       "N1-jld-n-ga-tame"
+      ]
      },
      {
       "id": "n1-g07",
@@ -493,7 +642,10 @@
        "ばかりに"
       ],
       "answer": 2,
-      "explanation": "〜ものを at sentence end expresses regret: 'if only you had…, but you didn't'."
+      "explanation": "〜ものを at sentence end expresses regret: 'if only you had…, but you didn't'.",
+      "grammarRefs": [
+       "N1-jld-mono-wo-if-only"
+      ]
      },
      {
       "id": "n1-g08",
@@ -508,22 +660,28 @@
        "かたや"
       ],
       "answer": 2,
-      "explanation": "〜かたわら means 'while (doing one's main activity), at the same time…'."
+      "explanation": "〜かたわら means 'while (doing one's main activity), at the same time…'.",
+      "grammarRefs": [
+       "N1-jld-katawara"
+      ]
      },
      {
       "id": "n1-g09",
       "section": "grammar",
       "type": "sentence-grammar",
-      "prompt": "専門家（　　）、予測できない事態というものはある。",
+      "prompt": "専門家（　）、予測できない事態というものはある。",
       "passage": null,
       "options": [
-       "とも",
-       "とて",
-       "とは",
-       "として"
+       "に至っては",
+       "といえども",
+       "ならでは",
+       "をおいて"
       ],
       "answer": 1,
-      "explanation": "Noun + とて means 'even (a specialist)…' in literary style."
+      "explanation": "The required construction is 「といえども」.",
+      "grammarRefs": [
+       "N1-jld-to-iedomo"
+      ]
      },
      {
       "id": "model-n1-1-g-extra-17",
@@ -538,107 +696,122 @@
        "いかんにかかり"
       ],
       "answer": 0,
-      "explanation": "〜いかんによらず means regardless of the circumstances."
+      "explanation": "〜いかんによらず means regardless of the circumstances.",
+      "grammarRefs": [
+       "N1-jld-ikan-ni-yorazu"
+      ]
      },
      {
       "id": "n1-g10",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "彼の協力を得られれば、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "住民の＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "成功",
-       "しない",
-       "ものでも",
-       "ない"
+       "協力",
+       "なく",
+       "しては",
+       "この事業は実現しなかった"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: 彼の協力を得られれば、成功しないものでもない。 The third fragment (★) is ものでも。",
+      "explanation": "Correct assembly: 住民の協力なくしてはこの事業は実現しなかった。",
       "composition": {
-       "prefix": "彼の協力を得られれば、",
-       "suffix": "。",
+       "prefix": "住民の",
        "order": [
-        "成功",
-        "しない",
-        "ものでも",
-        "ない"
-       ]
-      }
+        "協力",
+        "なく",
+        "しては",
+        "この事業は実現しなかった"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-naku-shite-wa"
+      ]
      },
      {
       "id": "n1-g11",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "時間がない以上、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "先生の＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "結論を",
-       "急が",
-       "得ない",
-       "ざるを"
+       "お役に",
+       "立てた",
+       "光栄の至りです",
+       "のであれば"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: 時間がない以上、結論を急がざるを得ない。 The third fragment (★) is ざるを。",
+      "explanation": "Correct assembly: 先生のお役に立てたのであれば光栄の至りです。",
       "composition": {
-       "prefix": "時間がない以上、",
-       "suffix": "。",
+       "prefix": "先生の",
        "order": [
-        "結論を",
-        "急が",
-        "ざるを",
-        "得ない"
-       ]
-      }
+        "お役に",
+        "立てた",
+        "のであれば",
+        "光栄の至りです"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-064"
+      ]
      },
      {
       "id": "n1-g12",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "留学してからというもの、彼は 見違える ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "彼は、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "なった",
-       "するように",
-       "ほど",
-       "自立"
+       "けがを",
+       "ともせず",
+       "もの",
+       "最後まで走り抜いた"
       ],
       "answer": 1,
-      "explanation": "Correct assembly: 留学してからというもの、彼は 見違える ほど自立するようになった。 The third fragment (★) is するように。",
+      "explanation": "Correct assembly: 彼は、けがをものともせず最後まで走り抜いた。",
       "composition": {
-       "prefix": "留学してからというもの、彼は 見違える ",
-       "suffix": "。",
+       "prefix": "彼は、",
        "order": [
-        "ほど",
-        "自立",
-        "するように",
-        "なった"
-       ]
-      }
+        "けがを",
+        "もの",
+        "ともせず",
+        "最後まで走り抜いた"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-050"
+      ]
      },
      {
       "id": "n1-g13",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "そんな準備不足のようでは、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "その発言は、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "うまく",
-       "はずが",
-       "いく",
-       "ない"
+       "教育者",
+       "あろう",
+       "とも",
+       "人の言葉とは思えない"
       ],
       "answer": 1,
-      "explanation": "Correct assembly: そんな準備不足のようでは、うまくいくはずがない。 The third fragment (★) is はずが。",
+      "explanation": "Correct assembly: その発言は、教育者ともあろう人の言葉とは思えない。",
       "composition": {
-       "prefix": "そんな準備不足のようでは、",
-       "suffix": "。",
+       "prefix": "その発言は、",
        "order": [
-        "うまく",
-        "いく",
-        "はずが",
-        "ない"
-       ]
-      }
+        "教育者",
+        "とも",
+        "あろう",
+        "人の言葉とは思えない"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-tomo-arou"
+      ]
      },
      {
       "id": "model-n1-1-g-extra-18",
@@ -656,14 +829,17 @@
       "explanation": "Correct assembly: 彼は、周囲の反対をものともせず研究を続けた。",
       "composition": {
        "prefix": "彼は、",
-       "suffix": "。",
        "order": [
         "周囲の",
         "反対を",
         "ものともせず",
         "研究を続けた"
-       ]
-      }
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-050"
+      ]
      },
      {
       "id": "n1-g14",
@@ -678,7 +854,12 @@
        "かねない"
       ],
       "answer": 3,
-      "explanation": "The surrounding text requires 「かねない」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「かねない」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1-g15",
@@ -693,7 +874,12 @@
        "そうであればこそ"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「だからといって」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「だからといって」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1-g16",
@@ -708,7 +894,12 @@
        "さえ"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「こそ」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「こそ」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1-g17",
@@ -723,7 +914,12 @@
        "断じずにはいられない"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「断じるには及ばない」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「断じるには及ばない」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "model-n1-1-g-extra-19",
@@ -738,7 +934,12 @@
        "関心を閉ざしておく"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「問いを差し向ける」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「問いを差し向ける」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      }
     ]
    },
@@ -2228,7 +2429,7 @@
   "id": "model-n1-2",
   "level": "N1",
   "title": "Pengo JLPT-style Mock Exam N1-2",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -2247,7 +2448,13 @@
        "おもむく"
       ],
       "answer": 3,
-      "explanation": "赴く is read おもむく (to go to, to proceed to a place)."
+      "explanation": "赴く is read おもむく (to go to, to proceed to a place).",
+      "target": {
+       "word": "赴く",
+       "reading": "おもむく",
+       "dictionarySeq": "1498190",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v02",
@@ -2262,7 +2469,13 @@
        "はかどす"
       ],
       "answer": 1,
-      "explanation": "捗る is read はかどる (to make progress, to go smoothly)."
+      "explanation": "捗る is read はかどる (to make progress, to go smoothly).",
+      "target": {
+       "word": "捗る",
+       "reading": "はかどる",
+       "dictionarySeq": "1430570",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v03",
@@ -2277,7 +2490,13 @@
        "きんか"
       ],
       "answer": 0,
-      "explanation": "僅か is read わずか (only a little, mere)."
+      "explanation": "僅か is read わずか (only a little, mere).",
+      "target": {
+       "word": "僅か",
+       "reading": "わずか",
+       "dictionarySeq": "1240750",
+       "inventoryLevel": "N3"
+      }
      },
      {
       "id": "n1t2-v04",
@@ -2292,7 +2511,13 @@
        "おこる"
       ],
       "answer": 1,
-      "explanation": "怠る is read おこたる (to neglect); なまける is the reading of 怠ける, a different verb."
+      "explanation": "怠る is read おこたる (to neglect); なまける is the reading of 怠ける, a different verb.",
+      "target": {
+       "word": "怠る",
+       "reading": "おこたる",
+       "dictionarySeq": "1410710",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1t2-v05",
@@ -2307,7 +2532,13 @@
        "あやまる"
       ],
       "answer": 1,
-      "explanation": "危ぶむ is read あやぶむ (to fear, to doubt the outcome of)."
+      "explanation": "危ぶむ is read あやぶむ (to fear, to doubt the outcome of).",
+      "target": {
+       "word": "危ぶむ",
+       "reading": "あやぶむ",
+       "dictionarySeq": "1218410",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v06",
@@ -2322,7 +2553,13 @@
        "しいれる"
       ],
       "answer": 1,
-      "explanation": "強いる is read しいる (to force, to impose on someone)."
+      "explanation": "強いる is read しいる (to force, to impose on someone).",
+      "target": {
+       "word": "強いる",
+       "reading": "しいる",
+       "dictionarySeq": "1236100",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v07",
@@ -2337,7 +2574,12 @@
        "刺し通した"
       ],
       "answer": 0,
-      "explanation": "自分の走法を貫く (to stick to one's own style through to the end) is the collocation; the others are physical piercing verbs."
+      "explanation": "自分の走法を貫く (to stick to one's own style through to the end) is the collocation; the others are physical piercing verbs.",
+      "target": {
+       "word": "貫く",
+       "dictionarySeq": "1215070",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v08",
@@ -2352,7 +2594,12 @@
        "減少"
       ],
       "answer": 3,
-      "explanation": "人口の減少 (population decline) is the only option that collocates with 人口; the others concern weight, money amounts and speed."
+      "explanation": "人口の減少 (population decline) is the only option that collocates with 人口; the others concern weight, money amounts and speed.",
+      "target": {
+       "word": "減少",
+       "dictionarySeq": "1263210",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v09",
@@ -2367,7 +2614,12 @@
        "否決"
       ],
       "answer": 3,
-      "explanation": "With the majority opposed, the bill was 否決された (voted down); 採択・承認・可決 all mean it passed, contradicting the premise."
+      "explanation": "With the majority opposed, the bill was 否決された (voted down); 採択・承認・可決 all mean it passed, contradicting the premise.",
+      "target": {
+       "word": "否決",
+       "dictionarySeq": "1482980",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v10",
@@ -2382,7 +2634,12 @@
        "輸入"
       ],
       "answer": 2,
-      "explanation": "制度を導入する (to introduce a system) is the fixed collocation."
+      "explanation": "制度を導入する (to introduce a system) is the fixed collocation.",
+      "target": {
+       "word": "導入",
+       "dictionarySeq": "1453790",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v11",
@@ -2397,7 +2654,12 @@
        "到来"
       ],
       "answer": 0,
-      "explanation": "目標を達成する (to achieve a goal); 到達 takes a place or point as its object, not 目標."
+      "explanation": "目標を達成する (to achieve a goal); 到達 takes a place or point as its object, not 目標.",
+      "target": {
+       "word": "達成",
+       "dictionarySeq": "1416260",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1f2-v-019",
@@ -2412,7 +2674,12 @@
        "定住"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is 安住."
+      "explanation": "The appropriate completion is 安住.",
+      "target": {
+       "word": "安住",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f2-v-020",
@@ -2427,7 +2694,12 @@
        "陳列"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is 斟酌."
+      "explanation": "The appropriate completion is 斟酌.",
+      "target": {
+       "word": "斟酌",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t2-v12",
@@ -2442,7 +2714,12 @@
        "たまに気が向いたときに"
       ],
       "answer": 0,
-      "explanation": "もっぱら means exclusively/devotedly — he devotes himself to gardening and nothing else."
+      "explanation": "もっぱら means exclusively/devotedly — he devotes himself to gardening and nothing else.",
+      "target": {
+       "word": "専ら",
+       "dictionarySeq": "1389740",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v13",
@@ -2457,7 +2734,12 @@
        "つい最近になって"
       ],
       "answer": 2,
-      "explanation": "かねてから means 'for some time already, from before' — the two cities had had ties for a long time."
+      "explanation": "かねてから means 'for some time already, from before' — the two cities had had ties for a long time.",
+      "target": {
+       "word": "兼ねて",
+       "dictionarySeq": "1542850",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v14",
@@ -2472,7 +2754,12 @@
        "最後まで頑として"
       ],
       "answer": 3,
-      "explanation": "あくまで means 'to the very end, obstinately' — he insisted on his innocence to the end."
+      "explanation": "あくまで means 'to the very end, obstinately' — he insisted on his innocence to the end.",
+      "target": {
+       "word": "飽く迄",
+       "authoringLevel": "N1",
+       "note": "Persistence adverb; N2 usage in あくまでも and cumulative at N1."
+      }
      },
      {
       "id": "n1t2-v15",
@@ -2487,7 +2774,12 @@
        "頻繁に繰り返し"
       ],
       "answer": 3,
-      "explanation": "しきりに (頻りに) means frequently, repeatedly, incessantly."
+      "explanation": "しきりに (頻りに) means frequently, repeatedly, incessantly.",
+      "target": {
+       "word": "頻りに",
+       "dictionarySeq": "1005480",
+       "inventoryLevel": "N3"
+      }
      },
      {
       "id": "n1f2-v-021",
@@ -2502,7 +2794,12 @@
        "彼の説明に強く感銘を受けた。"
       ],
       "answer": 0,
-      "explanation": "The appropriate completion is 彼の説明にはうんざりした。."
+      "explanation": "The appropriate completion is 彼の説明にはうんざりした。.",
+      "target": {
+       "word": "辟易",
+       "dictionarySeq": "1573590",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1f2-v-022",
@@ -2517,7 +2814,12 @@
        "その発言は事実から離れている。"
       ],
       "answer": 1,
-      "explanation": "The appropriate completion is その発言は要点を正確に捉えている。."
+      "explanation": "The appropriate completion is その発言は要点を正確に捉えている。.",
+      "target": {
+       "word": "的を射る",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t2-v16",
@@ -2532,7 +2834,12 @@
        "この部屋は曖昧で、昼でも薄暗い。"
       ],
       "answer": 2,
-      "explanation": "曖昧 describes something vague or unclear, such as an answer whose intent cannot be pinned down; it does not describe effort, brightness or a voice."
+      "explanation": "曖昧 describes something vague or unclear, such as an answer whose intent cannot be pinned down; it does not describe effort, brightness or a voice.",
+      "target": {
+       "word": "曖昧",
+       "dictionarySeq": "1567920",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1t2-v17",
@@ -2547,7 +2854,12 @@
        "大げさな荷物を抱えて、彼は駅の階段を上った。"
       ],
       "answer": 0,
-      "explanation": "大げさ means exaggerated — making a big show of pain over a tiny cut; it does not describe luggage, difficulty or physical strength."
+      "explanation": "大げさ means exaggerated — making a big show of pain over a tiny cut; it does not describe luggage, difficulty or physical strength.",
+      "target": {
+       "word": "大げさ",
+       "dictionarySeq": "1588890",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t2-v18",
@@ -2562,7 +2874,12 @@
        "この地方の気候は漠然としていて、四季の区別がつかない。"
       ],
       "answer": 1,
-      "explanation": "漠然とした不安 (a vague, unfocused anxiety) is the standard use; 漠然 does not describe a manner of playing, a climate or effort."
+      "explanation": "漠然とした不安 (a vague, unfocused anxiety) is the standard use; 漠然 does not describe a manner of playing, a climate or effort.",
+      "target": {
+       "word": "漠然",
+       "dictionarySeq": "1475790",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1f2-v-023",
@@ -2577,7 +2894,12 @@
        "十年後の変化を見据えて投資を決めた。"
       ],
       "answer": 3,
-      "explanation": "The correct sentence uses 見据える in its appropriate lexical sense: 十年後の変化を見据えて投資を決めた。"
+      "explanation": "The correct sentence uses 見据える in its appropriate lexical sense: 十年後の変化を見据えて投資を決めた。",
+      "target": {
+       "word": "見据える",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f2-v-024",
@@ -2592,7 +2914,12 @@
        "壊れた部品を新品に取り繕って性能を元に戻した。"
       ],
       "answer": 2,
-      "explanation": "The correct sentence uses 取り繕う in its appropriate lexical sense: その場を取り繕う説明では、信頼は戻らない。"
+      "explanation": "The correct sentence uses 取り繕う in its appropriate lexical sense: その場を取り繕う説明では、信頼は戻らない。",
+      "target": {
+       "word": "取り繕う",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f2-v-025",
@@ -2607,7 +2934,12 @@
        "雨で山がかすみ、輪郭が顕著になった。"
       ],
       "answer": 0,
-      "explanation": "The correct sentence uses 顕著 in its appropriate lexical sense: この地域では人口減少が顕著だ。"
+      "explanation": "The correct sentence uses 顕著 in its appropriate lexical sense: この地域では人口減少が顕著だ。",
+      "target": {
+       "word": "顕著",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      }
     ]
    },
@@ -2628,7 +2960,10 @@
        "ものをともせず"
       ],
       "answer": 1,
-      "explanation": "〜をものともせず means 'in defiance of / undaunted by'; せぬ is attributive and cannot precede a comma here."
+      "explanation": "〜をものともせず means 'in defiance of / undaunted by'; せぬ is attributive and cannot precede a comma here.",
+      "grammarRefs": [
+       "N1-050"
+      ]
      },
      {
       "id": "n1t2-g02",
@@ -2643,7 +2978,10 @@
        "ずにはいられなかった"
       ],
       "answer": 0,
-      "explanation": "これからも requires a statement about continuing future effects: 涙させずにはおかない. The other choices end in the past tense なかった."
+      "explanation": "これからも requires a statement about continuing future effects: 涙させずにはおかない. The other choices end in the past tense なかった.",
+      "grammarRefs": [
+       "N1-jld-zu-ni-wa-okanai"
+      ]
      },
      {
       "id": "n1t2-g03",
@@ -2658,7 +2996,10 @@
        "よそへも"
       ],
       "answer": 1,
-      "explanation": "〜をよそに means 'ignoring / paying no heed to' the residents' anxiety."
+      "explanation": "〜をよそに means 'ignoring / paying no heed to' the residents' anxiety.",
+      "grammarRefs": [
+       "N2-jld-wo-yoso-ni"
+      ]
      },
      {
       "id": "n1t2-g04",
@@ -2673,7 +3014,10 @@
        "いかん"
       ],
       "answer": 3,
-      "explanation": "理由のいかんにかかわらず is the fixed formal phrase 'regardless of the reason'."
+      "explanation": "理由のいかんにかかわらず is the fixed formal phrase 'regardless of the reason'.",
+      "grammarRefs": [
+       "N1-jld-ikan-ni-yorazu"
+      ]
      },
      {
       "id": "n1t2-g05",
@@ -2688,7 +3032,10 @@
        "であっての"
       ],
       "answer": 1,
-      "explanation": "〜とあって states a special circumstance ('it being a free concert by a popular singer') that explains the result; とあっては is conditional and does not fit a past fact."
+      "explanation": "〜とあって states a special circumstance ('it being a free concert by a popular singer') that explains the result; とあっては is conditional and does not fit a past fact.",
+      "grammarRefs": [
+       "N2-jld-to-atte"
+      ]
      },
      {
       "id": "n1t2-g06",
@@ -2703,7 +3050,10 @@
        "ながらの"
       ],
       "answer": 1,
-      "explanation": "涙ながらに is the fixed adverbial form 'tearfully, with tears in her eyes'; ながらも would imply a contrast that does not exist here."
+      "explanation": "涙ながらに is the fixed adverbial form 'tearfully, with tears in her eyes'; ながらも would imply a contrast that does not exist here.",
+      "grammarRefs": [
+       "N1-043"
+      ]
      },
      {
       "id": "n1t2-g07",
@@ -2718,7 +3068,10 @@
        "べからざる"
       ],
       "answer": 2,
-      "explanation": "〜べからず is the classical prohibition form used on notices ('do not…'); べからざる・べからぬ are attributive and need a following noun."
+      "explanation": "〜べからず is the classical prohibition form used on notices ('do not…'); べからざる・べからぬ are attributive and need a following noun.",
+      "grammarRefs": [
+       "N1-jld-bekarazu"
+      ]
      },
      {
       "id": "n1t2-g08",
@@ -2733,7 +3086,10 @@
        "まじき"
       ],
       "answer": 3,
-      "explanation": "あるまじき行為 is the fixed form 'conduct unbecoming (of a teacher)', from classical まじ."
+      "explanation": "あるまじき行為 is the fixed form 'conduct unbecoming (of a teacher)', from classical まじ.",
+      "grammarRefs": [
+       "N1-jld-majiki-unacceptable"
+      ]
      },
      {
       "id": "n1t2-g09",
@@ -2748,7 +3104,10 @@
        "おきて"
       ],
       "answer": 2,
-      "explanation": "〜をおいて〜ない is the fixed pattern 'no one but him / apart from him, no one'. おいてから is temporal ('after putting/placing') and おきて / おいたら are not this pattern."
+      "explanation": "〜をおいて〜ない is the fixed pattern 'no one but him / apart from him, no one'. おいてから is temporal ('after putting/placing') and おきて / おいたら are not this pattern.",
+      "grammarRefs": [
+       "N1-049"
+      ]
      },
      {
       "id": "model-n1-2-g-extra-17",
@@ -2763,82 +3122,94 @@
        "ないにしても"
       ],
       "answer": 2,
-      "explanation": "Nなくして〜ない means without N, the result would not exist."
+      "explanation": "Nなくして〜ない means without N, the result would not exist.",
+      "grammarRefs": [
+       "N1-jld-naku-shite-wa"
+      ]
      },
      {
       "id": "n1t2-g10",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "このまま森林伐採が進めば、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "このまま対策を講じなければ、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "生態系が",
-       "ない",
-       "崩壊",
-       "しかね"
+       "生態系の",
+       "崩壊を",
+       "おかないだろう",
+       "招かずには"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: このまま森林伐採が進めば、生態系が崩壊しかねない。 The third fragment (★) is しかね。",
+      "explanation": "Correct assembly: このまま対策を講じなければ、生態系の崩壊を招かずにはおかないだろう。",
       "composition": {
-       "prefix": "このまま森林伐採が進めば、",
-       "suffix": "。",
+       "prefix": "このまま対策を講じなければ、",
        "order": [
-        "生態系が",
-        "崩壊",
-        "しかね",
-        "ない"
-       ]
-      }
+        "生態系の",
+        "崩壊を",
+        "招かずには",
+        "おかないだろう"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-zu-ni-wa-okanai"
+      ]
      },
      {
       "id": "n1t2-g11",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "彼は一度ギャンブルに手を染めたが最後、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "彼は、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "抜け",
-       "なった",
-       "そこから",
-       "出せなく"
+       "ギャンブルに",
+       "手を染めたが",
+       "そこから抜け出せなくなった",
+       "最後"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: 彼は一度ギャンブルに手を染めたが最後、そこから抜け出せなくなった。 The third fragment (★) is 出せなく。",
+      "explanation": "Correct assembly: 彼は、ギャンブルに手を染めたが最後そこから抜け出せなくなった。",
       "composition": {
-       "prefix": "彼は一度ギャンブルに手を染めたが最後、",
-       "suffix": "。",
+       "prefix": "彼は、",
        "order": [
-        "そこから",
-        "抜け",
-        "出せなく",
-        "なった"
-       ]
-      }
+        "ギャンブルに",
+        "手を染めたが",
+        "最後",
+        "そこから抜け出せなくなった"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-008"
+      ]
      },
      {
       "id": "n1t2-g12",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "高価な品物が、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "そのニュースを＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "良いとは",
-       "限らない",
-       "必ずしも",
-       "品質が"
+       "が早いか",
+       "耳に",
+       "する",
+       "彼は現場へ駆けつけた"
       ],
       "answer": 0,
-      "explanation": "Correct assembly: 高価な品物が、必ずしも品質が良いとは限らない。 The third fragment (★) is 良いとは。",
+      "explanation": "Correct assembly: そのニュースを耳にするが早いか彼は現場へ駆けつけた。",
       "composition": {
-       "prefix": "高価な品物が、",
-       "suffix": "。",
+       "prefix": "そのニュースを",
        "order": [
-        "必ずしも",
-        "品質が",
-        "良いとは",
-        "限らない"
-       ]
-      }
+        "耳に",
+        "する",
+        "が早いか",
+        "彼は現場へ駆けつけた"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-001"
+      ]
      },
      {
       "id": "n1t2-g13",
@@ -2848,22 +3219,25 @@
       "passage": null,
       "options": [
        "余儀なく",
-       "された",
        "住民は",
-       "避難を"
+       "避難を",
+       "された"
       ],
       "answer": 0,
-      "explanation": "Correct assembly: 台風で橋が流され、住民は避難を余儀なくされた。 The third fragment (★) is 余儀なく。",
+      "explanation": "Correct assembly: 台風で橋が流され、住民は避難を余儀なくされた。",
       "composition": {
        "prefix": "台風で橋が流され、",
-       "suffix": "。",
        "order": [
         "住民は",
         "避難を",
         "余儀なく",
         "された"
-       ]
-      }
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-033"
+      ]
      },
      {
       "id": "model-n1-2-g-extra-18",
@@ -2881,14 +3255,17 @@
       "explanation": "Correct assembly: この企画が実現したのは、長年にわたる皆さんの協力あってのことです。",
       "composition": {
        "prefix": "この企画が実現したのは、",
-       "suffix": "。",
        "order": [
         "長年にわたる",
         "皆さんの協力",
         "あっての",
         "ことです"
-       ]
-      }
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N2-jld-atte-no-thanks-to"
+      ]
      },
      {
       "id": "n1t2-g14",
@@ -2903,7 +3280,12 @@
        "一致しない"
       ],
       "answer": 3,
-      "explanation": "The surrounding text requires 「一致しない」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「一致しない」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t2-g15",
@@ -2918,7 +3300,12 @@
        "にひきかえ"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「限り」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「限り」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t2-g16",
@@ -2933,7 +3320,12 @@
        "かろうじて"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「やみくもに」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「やみくもに」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t2-g17",
@@ -2948,7 +3340,12 @@
        "すら"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「こそ」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「こそ」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "model-n1-2-g-extra-19",
@@ -2963,7 +3360,12 @@
        "続けたとあって"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「続けてこそ」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「続けてこそ」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      }
     ]
    },
@@ -4453,7 +4855,7 @@
   "id": "model-n1-3",
   "level": "N1",
   "title": "Pengo JLPT-style Mock Exam N1-3",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -4472,7 +4874,13 @@
        "そうさい"
       ],
       "answer": 3,
-      "explanation": "相殺 is read そうさい (offsetting, cancelling out)."
+      "explanation": "相殺 is read そうさい (offsetting, cancelling out).",
+      "target": {
+       "word": "相殺",
+       "reading": "そうさい",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v02",
@@ -4487,7 +4895,13 @@
        "つたい"
       ],
       "answer": 0,
-      "explanation": "拙い is read つたない (clumsy, poor in skill)."
+      "explanation": "拙い is read つたない (clumsy, poor in skill).",
+      "target": {
+       "word": "拙い",
+       "reading": "つたない",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v03",
@@ -4502,7 +4916,13 @@
        "きわだしい"
       ],
       "answer": 1,
-      "explanation": "甚だしい is read はなはだしい (extreme, excessive); 甚だ itself is in the repo N1 vocab list with reading はなはだ."
+      "explanation": "甚だしい is read はなはだしい (extreme, excessive); 甚だ itself is in the repo N1 vocab list with reading はなはだ.",
+      "target": {
+       "word": "甚だしい",
+       "reading": "はなはだしい",
+       "dictionarySeq": "1370010",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1t3-v04",
@@ -4517,7 +4937,14 @@
        "ふちた"
       ],
       "answer": 0,
-      "explanation": "朽ちる is read くちる (to rot, decay) — listed in the repo N1 vocab data."
+      "explanation": "朽ちる is read くちる (to rot, decay) — listed in the repo N1 vocab data.",
+      "target": {
+       "word": "朽ちた",
+       "reading": "くちた",
+       "dictionarySeq": "1229310",
+       "inventoryLevel": "N1",
+       "dictionaryForm": "朽ちる"
+      }
      },
      {
       "id": "n1t3-v05",
@@ -4532,7 +4959,14 @@
        "つとめり"
       ],
       "answer": 2,
-      "explanation": "労る is read いたわる (to take good care of, to console) — listed in the repo N1 vocab data."
+      "explanation": "労る is read いたわる (to take good care of, to console) — listed in the repo N1 vocab data.",
+      "target": {
+       "word": "労り",
+       "reading": "いたわり",
+       "dictionarySeq": "1560240",
+       "inventoryLevel": "N1",
+       "dictionaryForm": "労る"
+      }
      },
      {
       "id": "n1t3-v06",
@@ -4547,7 +4981,13 @@
        "がち"
       ],
       "answer": 1,
-      "explanation": "強ち is read あながち. あながち〜ではない means not necessarily or not entirely."
+      "explanation": "強ち is read あながち. あながち〜ではない means not necessarily or not entirely.",
+      "target": {
+       "word": "強ち",
+       "reading": "あながち",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v07",
@@ -4562,7 +5002,12 @@
        "持ち出される"
       ],
       "answer": 1,
-      "explanation": "審議が次回に持ち越される (be carried over / postponed to the next session) is the correct collocation; the others cannot take 次回に with a deliberation as subject."
+      "explanation": "審議が次回に持ち越される (be carried over / postponed to the next session) is the correct collocation; the others cannot take 次回に with a deliberation as subject.",
+      "target": {
+       "word": "持ち越す",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v08",
@@ -4577,7 +5022,12 @@
        "魅惑だった"
       ],
       "answer": 2,
-      "explanation": "聴衆を魅了する (to captivate an audience) is the correct verb; 魅力 is a noun, 魅惑だった is an adjectival predicate that cannot take を, and the other forms are not used this way."
+      "explanation": "聴衆を魅了する (to captivate an audience) is the correct verb; 魅力 is a noun, 魅惑だった is an adjectival predicate that cannot take を, and the other forms are not used this way.",
+      "target": {
+       "word": "魅了",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v09",
@@ -4592,7 +5042,12 @@
        "検証"
       ],
       "answer": 3,
-      "explanation": "安全性を検証する (to verify safety) is the correct collocation; 検問・検察・検挙 belong to police/legal contexts."
+      "explanation": "安全性を検証する (to verify safety) is the correct collocation; 検問・検察・検挙 belong to police/legal contexts.",
+      "target": {
+       "word": "検証",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v10",
@@ -4607,7 +5062,12 @@
        "短縮"
       ],
       "answer": 2,
-      "explanation": "規模が縮小される (the scale is reduced) is correct; 短縮 is for time/length, 圧迫 means pressure/oppression and does not describe scale, and 減額 is for amounts of money."
+      "explanation": "規模が縮小される (the scale is reduced) is correct; 短縮 is for time/length, 圧迫 means pressure/oppression and does not describe scale, and 減額 is for amounts of money.",
+      "target": {
+       "word": "縮小",
+       "dictionarySeq": "1337630",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1t3-v11",
@@ -4622,7 +5082,12 @@
        "対立"
       ],
       "answer": 3,
-      "explanation": "主張が対立する (positions conflict head-on) is correct — 対立 is in the repo N2 vocab data; 対抗 requires a rival party as object, not clashing claims."
+      "explanation": "主張が対立する (positions conflict head-on) is correct — 対立 is in the repo N2 vocab data; 対抗 requires a rival party as object, not clashing claims.",
+      "target": {
+       "word": "対立",
+       "dictionarySeq": "1410290",
+       "inventoryLevel": "N2"
+      }
      },
      {
       "id": "n1f3-v-019",
@@ -4637,7 +5102,12 @@
        "取り逃がした"
       ],
       "answer": 1,
-      "explanation": "The appropriate completion is 捉えた."
+      "explanation": "The appropriate completion is 捉えた.",
+      "target": {
+       "word": "捉える",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f3-v-020",
@@ -4652,7 +5122,12 @@
        "手際に掛け"
       ],
       "answer": 1,
-      "explanation": "The appropriate completion is 逆手に取り."
+      "explanation": "The appropriate completion is 逆手に取り.",
+      "target": {
+       "word": "逆手に取る",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v12",
@@ -4667,7 +5142,12 @@
        "いずれにせよ"
       ],
       "answer": 3,
-      "explanation": "ともあれ means 'in any case, be that as it may' — setting the result aside for now."
+      "explanation": "ともあれ means 'in any case, be that as it may' — setting the result aside for now.",
+      "target": {
+       "word": "ともあれ",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v13",
@@ -4682,7 +5162,12 @@
        "ときどき思い出したように"
       ],
       "answer": 0,
-      "explanation": "ひたすら means single-mindedly: concentrating on one thing without looking aside."
+      "explanation": "ひたすら means single-mindedly: concentrating on one thing without looking aside.",
+      "target": {
+       "word": "只管",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v14",
@@ -4697,7 +5182,12 @@
        "誰にも知られないように"
       ],
       "answer": 0,
-      "explanation": "あえて means daringly / deliberately doing something despite the difficulty or opposition."
+      "explanation": "あえて means daringly / deliberately doing something despite the difficulty or opposition.",
+      "target": {
+       "word": "敢えて",
+       "dictionarySeq": "1212850",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t3-v15",
@@ -4712,7 +5202,12 @@
        "人から教えられて"
       ],
       "answer": 2,
-      "explanation": "おのずと (自ずと) means naturally, of itself, without deliberate effort."
+      "explanation": "おのずと (自ずと) means naturally, of itself, without deliberate effort.",
+      "target": {
+       "word": "自ずと",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f3-v-021",
@@ -4727,7 +5222,12 @@
        "彼は適切な機会を逃した。"
       ],
       "answer": 3,
-      "explanation": "The appropriate completion is 彼は適切な機会を逃した。."
+      "explanation": "The appropriate completion is 彼は適切な機会を逃した。.",
+      "target": {
+       "word": "機を逸する",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f3-v-022",
@@ -4742,7 +5242,12 @@
        "彼の主張は全面的に正しい。"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is 彼の主張にも認められる点がある。."
+      "explanation": "The appropriate completion is 彼の主張にも認められる点がある。.",
+      "target": {
+       "word": "一理",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v16",
@@ -4757,7 +5262,12 @@
        "彼女は手際よく大量の注文をさばいていった。"
       ],
       "answer": 3,
-      "explanation": "手際 (repo N1 vocab: performance/handling) describes how skilfully work is handled; only the sentence about processing orders uses it correctly — it cannot modify 笑顔/天気 and 手際を込める is not a collocation."
+      "explanation": "手際 (repo N1 vocab: performance/handling) describes how skilfully work is handled; only the sentence about processing orders uses it correctly — it cannot modify 笑顔/天気 and 手際を込める is not a collocation.",
+      "target": {
+       "word": "手際",
+       "dictionarySeq": "1327690",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1t3-v17",
@@ -4772,7 +5282,12 @@
        "唐突な努力が実を結び、優勝できた。"
       ],
       "answer": 0,
-      "explanation": "唐突 means abrupt/sudden, of speech or actions that come without preamble; sustained 努力, weather clearing, and a personality trait cannot be 唐突."
+      "explanation": "唐突 means abrupt/sudden, of speech or actions that come without preamble; sustained 努力, weather clearing, and a personality trait cannot be 唐突.",
+      "target": {
+       "word": "唐突",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1t3-v18",
@@ -4787,7 +5302,12 @@
        "丹念に晴れた空の下で試合が行われた。"
       ],
       "answer": 2,
-      "explanation": "丹念 means painstaking/careful, of work done attentively; only examining materials fits — it cannot describe a smile, the weather, or a clear sky."
+      "explanation": "丹念 means painstaking/careful, of work done attentively; only examining materials fits — it cannot describe a smile, the weather, or a clear sky.",
+      "target": {
+       "word": "丹念",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f3-v-023",
@@ -4802,7 +5322,12 @@
        "借りた資料を図書館へ凌いで返した。"
       ],
       "answer": 0,
-      "explanation": "The correct sentence uses 凌ぐ in its appropriate lexical sense: 厳しい時期を周囲の支援で凌いだ。"
+      "explanation": "The correct sentence uses 凌ぐ in its appropriate lexical sense: 厳しい時期を周囲の支援で凌いだ。",
+      "target": {
+       "word": "凌ぐ",
+       "dictionarySeq": "1554200",
+       "inventoryLevel": "N1"
+      }
      },
      {
       "id": "n1f3-v-024",
@@ -4817,7 +5342,12 @@
        "担当者は予算を計算して十万円に醸した。"
       ],
       "answer": 0,
-      "explanation": "The correct sentence uses 醸す in its appropriate lexical sense: 古い照明が落ち着いた雰囲気を醸している。"
+      "explanation": "The correct sentence uses 醸す in its appropriate lexical sense: 古い照明が落ち着いた雰囲気を醸している。",
+      "target": {
+       "word": "醸す",
+       "authoringLevel": "N1",
+       "note": "Advanced N1 lexical item or idiom reviewed in its sentence context; absent from the imported standalone vocabulary entries."
+      }
      },
      {
       "id": "n1f3-v-025",
@@ -4832,7 +5362,12 @@
        "社員が上司からの依頼を滞った。"
       ],
       "answer": 1,
-      "explanation": "The correct sentence uses 滞る in its appropriate lexical sense: 部品不足で工事が滞っている。"
+      "explanation": "The correct sentence uses 滞る in its appropriate lexical sense: 部品不足で工事が滞っている。",
+      "target": {
+       "word": "滞る",
+       "dictionarySeq": "1410920",
+       "inventoryLevel": "N1"
+      }
      }
     ]
    },
@@ -4853,7 +5388,10 @@
        "皮切りに"
       ],
       "answer": 3,
-      "explanation": "Noun + を皮切りに (starting with…) is in the repo N1 grammar data; only the noun form 皮切り + に fits the blank."
+      "explanation": "Noun + を皮切りに (starting with…) is in the repo N1 grammar data; only the noun form 皮切り + に fits the blank.",
+      "grammarRefs": [
+       "N1-029"
+      ]
      },
      {
       "id": "n1t3-g02",
@@ -4868,7 +5406,10 @@
        "べからざる"
       ],
       "answer": 3,
-      "explanation": "入るべからざる区域 uses the attributive form べからざる before a noun (repo N1 grammar: べからず/べからざる); べからず alone cannot modify 区域."
+      "explanation": "入るべからざる区域 uses the attributive form べからざる before a noun (repo N1 grammar: べからず/べからざる); べからず alone cannot modify 区域.",
+      "grammarRefs": [
+       "N1-jld-bekarazu"
+      ]
      },
      {
       "id": "n1t3-g03",
@@ -4883,7 +5424,10 @@
        "おけば"
       ],
       "answer": 0,
-      "explanation": "Noun + はおろか (let alone…, not to mention) is in the repo N1 grammar data and is the only form that pairs with the following さえ〜ない."
+      "explanation": "Noun + はおろか (let alone…, not to mention) is in the repo N1 grammar data and is the only form that pairs with the following さえ〜ない.",
+      "grammarRefs": [
+       "N2-jld-wa-oroka"
+      ]
      },
      {
       "id": "n1t3-g04",
@@ -4898,7 +5442,10 @@
        "禁じ得てなかった"
       ],
       "answer": 1,
-      "explanation": "感動を禁じ得なかった uses 〜を禁じ得ない (cannot suppress a feeling); the other options are morphologically ill-formed, and no attested synonym pattern is offered as a distractor."
+      "explanation": "感動を禁じ得なかった uses 〜を禁じ得ない (cannot suppress a feeling); the other options are morphologically ill-formed, and no attested synonym pattern is offered as a distractor.",
+      "grammarRefs": [
+       "N1-032"
+      ]
      },
      {
       "id": "n1t3-g05",
@@ -4913,7 +5460,10 @@
        "てはばからなかったら"
       ],
       "answer": 2,
-      "explanation": "V-て + はばからない (to say without hesitation/reserve) is in the repo N1 grammar data; only this option is a well-formed sentence-final form here."
+      "explanation": "V-て + はばからない (to say without hesitation/reserve) is in the repo N1 grammar data; only this option is a well-formed sentence-final form here.",
+      "grammarRefs": [
+       "N1-jld-te-habakaranai"
+      ]
      },
      {
       "id": "n1t3-g06",
@@ -4928,7 +5478,10 @@
        "がてって"
       ],
       "answer": 1,
-      "explanation": "Noun + がてら (while doing…, on the occasion of) is in the repo N1 grammar data; 散歩がてら is the only well-formed option."
+      "explanation": "Noun + がてら (while doing…, on the occasion of) is in the repo N1 grammar data; 散歩がてら is the only well-formed option.",
+      "grammarRefs": [
+       "N1-006"
+      ]
      },
      {
       "id": "n1t3-g07",
@@ -4943,7 +5496,10 @@
        "といえば"
       ],
       "answer": 1,
-      "explanation": "Plain form + といえども (even though…, literary concessive) is in the repo N1 grammar data; a noun attaches directly, as here."
+      "explanation": "Plain form + といえども (even though…, literary concessive) is in the repo N1 grammar data; a noun attaches directly, as here.",
+      "grammarRefs": [
+       "N1-jld-to-iedomo"
+      ]
      },
      {
       "id": "n1t3-g08",
@@ -4958,7 +5514,10 @@
        "よそへ"
       ],
       "answer": 2,
-      "explanation": "Noun + をよそに (paying no attention to…) is in the repo N1 grammar data; をよそに is the fixed form."
+      "explanation": "Noun + をよそに (paying no attention to…) is in the repo N1 grammar data; をよそに is the fixed form.",
+      "grammarRefs": [
+       "N2-jld-wo-yoso-ni"
+      ]
      },
      {
       "id": "n1t3-g09",
@@ -4973,7 +5532,10 @@
        "にもほどをある"
       ],
       "answer": 1,
-      "explanation": "〜にもほどがある (there is a limit to…) is in the repo N1 grammar data and is the only well-formed option."
+      "explanation": "〜にもほどがある (there is a limit to…) is in the repo N1 grammar data and is the only well-formed option.",
+      "grammarRefs": [
+       "N1-jld-ni-mo-hodo-ga-aru"
+      ]
      },
      {
       "id": "model-n1-3-g-extra-17",
@@ -4988,132 +5550,152 @@
        "あずかった"
       ],
       "answer": 0,
-      "explanation": "期待にたがわぬ is an attributive expression meaning living up to expectations."
+      "explanation": "期待にたがわぬ is an attributive expression meaning living up to expectations.",
+      "languageFocus": {
+       "kind": "collocation",
+       "level": "N1",
+       "description": "期待にたがわぬ: performance lives up to expectations."
+      }
      },
      {
       "id": "n1t3-g10",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "この件については、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "この場所の開発は、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "私では",
-       "ます",
-       "しかね",
-       "判断"
+       "環境への",
+       "影響を",
+       "考慮する",
+       "ことなしには進められない"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: この件については、私では判断しかねます。 The third fragment (★) is しかね。",
+      "explanation": "Correct assembly: この場所の開発は、環境への影響を考慮することなしには進められない。",
       "composition": {
-       "prefix": "この件については、",
-       "suffix": "。",
+       "prefix": "この場所の開発は、",
        "order": [
-        "私では",
-        "判断",
-        "しかね",
-        "ます"
-       ]
-      }
+        "環境への",
+        "影響を",
+        "考慮する",
+        "ことなしには進められない"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-koto-nashi-ni"
+      ]
      },
      {
       "id": "n1t3-g11",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "ベルが鳴るが早いか、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "長年この土地で暮らす＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "飛び",
-       "出した",
-       "彼は",
-       "教室を"
+       "ではの",
+       "職人",
+       "なら",
+       "技が作品に生きている"
       ],
       "answer": 0,
-      "explanation": "Correct assembly: ベルが鳴るが早いか、彼は教室を飛び出した。 The third fragment (★) is 飛び。",
+      "explanation": "Correct assembly: 長年この土地で暮らす職人ならではの技が作品に生きている。",
       "composition": {
-       "prefix": "ベルが鳴るが早いか、",
-       "suffix": "。",
+       "prefix": "長年この土地で暮らす",
        "order": [
-        "彼は",
-        "教室を",
-        "飛び",
-        "出した"
-       ]
-      }
+        "職人",
+        "なら",
+        "ではの",
+        "技が作品に生きている"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-026"
+      ]
      },
      {
       "id": "n1t3-g12",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "一人暮らしを始めて以来、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "彼の調査は、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "彼は",
-       "いる",
-       "続けて",
-       "自炊を"
+       "新しい",
+       "事実を",
+       "明らかにする",
+       "に足るものだった"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: 一人暮らしを始めて以来、彼は自炊を続けている。 The third fragment (★) is 続けて。",
+      "explanation": "Correct assembly: 彼の調査は、新しい事実を明らかにするに足るものだった。",
       "composition": {
-       "prefix": "一人暮らしを始めて以来、",
-       "suffix": "。",
+       "prefix": "彼の調査は、",
        "order": [
-        "彼は",
-        "自炊を",
-        "続けて",
-        "いる"
-       ]
-      }
+        "新しい",
+        "事実を",
+        "明らかにする",
+        "に足るものだった"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-027"
+      ]
      },
      {
       "id": "n1t3-g13",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "彼にこの秘密を知られようものなら、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "彼にこの秘密を＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "違いない",
-       "大変な",
-       "なるに",
-       "ことに"
+       "知られ",
+       "よう",
+       "ものなら",
+       "計画が台無しになる"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: 彼にこの秘密を知られようものなら、大変なことになるに違いない。 The third fragment (★) is なるに。",
+      "explanation": "Correct assembly: 彼にこの秘密を知られようものなら計画が台無しになる。",
       "composition": {
-       "prefix": "彼にこの秘密を知られようものなら、",
-       "suffix": "。",
+       "prefix": "彼にこの秘密を",
        "order": [
-        "大変な",
-        "ことに",
-        "なるに",
-        "違いない"
-       ]
-      }
+        "知られ",
+        "よう",
+        "ものなら",
+        "計画が台無しになる"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-u-mono-nara"
+      ]
      },
      {
       "id": "model-n1-3-g-extra-18",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "資料を集めたところで、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "実際に体験する＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "その意味を",
-       "読み解く力が",
-       "役には立たない",
-       "なければ"
+       "こと",
+       "なし",
+       "その難しさは分からない",
+       "に"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: 資料を集めたところで、その意味を読み解く力がなければ役には立たない。",
+      "explanation": "Correct assembly: 実際に体験することなしにその難しさは分からない。",
       "composition": {
-       "prefix": "資料を集めたところで、",
-       "suffix": "。",
+       "prefix": "実際に体験する",
        "order": [
-        "その意味を",
-        "読み解く力が",
-        "なければ",
-        "役には立たない"
-       ]
-      }
+        "こと",
+        "なし",
+        "に",
+        "その難しさは分からない"
+       ],
+       "suffix": "。"
+      },
+      "grammarRefs": [
+       "N1-jld-koto-nashi-ni"
+      ]
      },
      {
       "id": "n1t3-g14",
@@ -5128,7 +5710,12 @@
        "異なってたまるか"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「異なり得る」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「異なり得る」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t3-g15",
@@ -5143,7 +5730,12 @@
        "かといって"
       ],
       "answer": 3,
-      "explanation": "The surrounding text requires 「かといって」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「かといって」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t3-g16",
@@ -5158,7 +5750,12 @@
        "限らない"
       ],
       "answer": 3,
-      "explanation": "The surrounding text requires 「限らない」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「限らない」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "n1t3-g17",
@@ -5173,7 +5770,12 @@
        "せめて"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「初めて」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「初めて」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      },
      {
       "id": "model-n1-3-g-extra-19",
@@ -5188,7 +5790,12 @@
        "ものともせずに"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「なくして」. Read the preceding contrast and the conclusion together."
+      "explanation": "The surrounding text requires 「なくして」. Read the preceding contrast and the conclusion together.",
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N1",
+       "description": "Select a grammatically and logically coherent continuation in the complete connected text."
+      }
      }
     ]
    },

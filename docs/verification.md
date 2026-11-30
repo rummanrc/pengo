@@ -142,3 +142,33 @@ questions and synthetic audio have not undergone independent native-editor
 review, pronunciation certification or psychometric calibration against JLPT
 responses. See [model-tests](model-tests.md) for design targets and official
 references.
+
+## 2026-11-30 — Mock-exam level alignment, revision 4
+
+- Audited explicit vocabulary/kanji and grammar targets across all 15 exams;
+  replaced harder targets, added sentence context to replacement kanji tasks,
+  improved distractors, simplified beginner source language, and strengthened
+  N3 and advanced composition coverage. Counts and full-paper timing remain.
+- Added `level-policy.json` and `validate_model_test_levels.py`: all 435
+  vocabulary targets and 303 grammar/discourse items pass the cumulative
+  authoring policy. JMdict aliases normalize by sequence; exceptions have
+  explicit notes. This is not an official word-list or prose certification.
+- `npm test`: passed, including all 16 model-test checks.
+- `npm run test:content`: passed (4 licensed-content, 5 component, 6 level-policy
+  regression tests). Regressions cover aliases, incorrect dictionary references,
+  harder lexical/kanji and grammar targets, and insufficient own-level grammar.
+- Rebuilt affected N5/N4/N3 recordings and playlists. Full validation with
+  `--decode` passed: 1,398 questions and all 445 MP3s, including fingerprints,
+  complete-paper duration bounds, keys, clozes, assemblies and asset inventory.
+- Playwright integration: 53 checks passed. Offline staging audit: all 15
+  definitions loaded via the file-URL fallback; all 460 referenced audio/SVG
+  assets and bundle matched source. Mobile and desktop dark layouts, furigana,
+  keyboard focus, reduced motion and horizontal bounds passed. The updated
+  mobile reading screenshot was visually inspected.
+- Definition version 4 invalidates active sessions against earlier wording.
+  No APK/IPA build or real-device audio acceptance test was performed.
+
+Independent native-editor review, Japanese pronunciation/pitch-accent review
+and calibration using learner responses remain outstanding. Automated target
+checks cannot establish that every phrase has an official JLPT level; see the
+level policy and [model-tests](model-tests.md) for the precise scope.

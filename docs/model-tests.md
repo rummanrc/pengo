@@ -1,6 +1,6 @@
 # Full-length JLPT-style mock exams
 
-Pengo provides three original mock exams per level at `#/exam`. Revision 3
+Pengo provides three original mock exams per level at `#/exam`. Revision 4
 replaces the condensed sets with complete papers: **1,398 questions**, including
 **426 listening questions**, across 15 exams. These are unofficial Pengo
 materials. Full-length composition does not establish statistical equivalence
@@ -52,8 +52,50 @@ is not an official JLPT kanji list.
 The earlier fixes to malformed stems, accepted readings, ambiguous alternatives,
 incorrect keys and the Friday-to-Monday hotel itinerary remain addressed.
 Some old short items have been replaced entirely, including connected clozes
-and the simplified N2/N3 listening exchanges. Definition version 3 invalidates
+and the simplified N2/N3 listening exchanges. Definition version 4 invalidates
 active attempts against previous question content or answer orders.
+
+## Level alignment (revision 4)
+
+Every vocabulary question declares its tested word, reading or affix. Every
+sentence-grammar and composition item declares grammar references; connected
+clozes can instead declare a discourse focus. The level validator checks **435
+vocabulary targets and 303 grammar/discourse items** across all fifteen papers.
+
+The authoring references are the cumulative Pengo inventories. Vocabulary
+normalizes repeated JMdict sequences across spelling variants before assigning
+a level; a harder spelling must not turn an already familiar word into an N1
+word. Reading/sense distinctions remain relevant. Direct kanji-reading and
+orthography targets at N5–N2 must also fit the cumulative kanji inventory.
+Reading and spelling tasks receive sentence context, with harder background
+kanji written in kana at N5/N4. Their tested characters and answer choices
+receive no reading hints. Other N5/N4 tasks retain display furigana.
+
+This revision replaces harder direct targets (including N3 継続/証拠 and N5
+気温), removes harder grammar from beginner clozes, broadens the N3 form
+sections beyond N4 foundations, and makes advanced composition tasks actually
+assemble advanced constructions. Beginner passages and scripts use simpler
+clauses; uncommon concrete concepts can be explained in the source. Revised
+answer evidence, alternatives and explanations stay together. Changed spoken
+content has regenerated recordings and listening schedules.
+
+[`level-policy.json`](../resources/model-tests/level-policy.json) records prose
+profiles and explicit lexical exceptions. These include kana words whose
+imported classifications are unreliable, idioms missing from standalone
+entries, and retained N2 collocations. Exceptions are editorial judgments with
+notes, rather than automatic approval of any word outside an inventory. The
+validator rejects unlisted exceptions, mismatched dictionary references,
+harder grammar targets, reading hints on tested kanji, and advanced form
+sections dominated by earlier-level constructions. Six regression tests cover
+these checks. An inventory match alone does not establish that every distractor
+or arbitrary paragraph has the right difficulty.
+
+The [official FAQ](https://www.jlpt.jp/e/faq/index.html) explains why exhaustive
+post-2010 vocabulary, kanji and grammar lists are not published. The
+[official level descriptions](https://www.jlpt.jp/e/about/levelsummary.html)
+guide the progression from basic daily language to broad and abstract texts.
+These checks and edits improve alignment; independent native-editor review,
+audio pronunciation review and learner-based calibration remain outstanding.
 
 ## Papers, timing and scoring
 
@@ -73,8 +115,8 @@ complete listening paper to fit within 90–100% of the level's allowance.
 It rejects shorter workloads and recordings that would be cut off by the limit.
 There is no end-of-paper silence added to reach a target duration.
 
-Recorded paper durations for exams 1 / 2 / 3 (minutes): N5 27.19 / 27.79 /
-27.32; N4 34.99 / 33.61 / 33.03; N3 37.02 / 36.49 / 36.20; N2 47.20 /
+Recorded paper durations for exams 1 / 2 / 3 (minutes): N5 27.08 / 27.48 /
+27.10; N4 34.99 / 33.54 / 32.95; N3 37.28 / 36.53 / 36.30; N2 47.20 /
 45.88 / 45.92; N1 50.24 / 49.81 / 49.77. These include directions, examples,
 question numbers and the declared preview/answer intervals.
 
@@ -131,6 +173,7 @@ python3 -m venv /tmp/pengo-model-tts
 python3 scripts/build_bundle.py
 npm test
 npm run test:content
+python3 scripts/validate_model_test_levels.py
 /tmp/pengo-model-tts/bin/python scripts/validate_model_tests.py --decode
 ```
 

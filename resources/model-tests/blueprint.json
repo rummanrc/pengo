@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "references": ["https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf", "https://www.jlpt.jp/e/topics/202009091599642827.html", "https://www.jlpt.jp/topics/202208051659676565.html", "https://www.jlpt.jp/e/guideline/testsections.html"],
  "note": "Pengo's fixed full-paper targets follow the JLPT's approximate composition, including reduced N4/N5 language-knowledge and N1 listening workloads. Actual official question counts vary; these are mock-paper design targets, not a claim that every official sitting has these exact counts.",
  "N5": {"vocabulary":{"kanji-reading":8,"orthography":5,"context":7,"paraphrase":5},"grammar":{"sentence-grammar":9,"sentence-composition":4,"text-grammar":3},"reading":{"short-reading":3,"mid-reading":2,"information-search":1},"listening":{"task-understanding":7,"point-understanding":6,"verbal-expression":5,"quick-response":6},"minutes":[20,40,30]},

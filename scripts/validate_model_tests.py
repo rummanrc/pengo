@@ -11,6 +11,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from validate_model_test_levels import inventories, validate as validate_levels
 from generate_model_test_audio import fingerprint
 from build_model_test_listening import playlist_fingerprint, instruction_texts, instruction_fingerprint
 
@@ -52,7 +53,9 @@ def main():
             parser.error('--decode requires ffmpeg or imageio-ffmpeg; audio decoding was not run')
     manifest_path = ROOT / 'assets/audio/model-tests/manifest.json'
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
-    problems, total, audio_paths = [], 0, set()
+    all_tests = [t for n in range(5, 0, -1) for t in json.loads((ROOT / f'data/modeltests_n{n}.json').read_text())]
+    policy = json.loads((ROOT / 'resources/model-tests/level-policy.json').read_text())
+    problems, total, audio_paths = validate_levels(all_tests, inventories(), policy['vocabularyExceptions']), 0, set()
     item_paths, direction_paths = set(), set()
     listening_sources = []
     for lv, counts in EXPECTED.items():
@@ -65,7 +68,7 @@ def main():
             label = lv + '/' + test['id']
             if test['id'] != 'model-%s-%d' % (lv.lower(), ti + 1) or test['level'] != lv:
                 problems.append(label + ': unexpected id or level')
-            if test.get('version') != 3 or test.get('format') != 'full-length':
+            if test.get('version') != BLUEPRINT['version'] or test.get('format') != 'full-length':
                 problems.append(label + ': missing revised-content version or honest format label')
             if [s['id'] for s in test['sections']] != SECTIONS:
                 problems.append(label + ': missing or reordered content sections')

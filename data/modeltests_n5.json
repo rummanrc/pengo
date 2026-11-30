@@ -3,7 +3,7 @@
   "id": "model-n5-1",
   "level": "N5",
   "title": "Pengo JLPT-style Mock Exam N5-1",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -13,196 +13,274 @@
       "id": "n5-v01",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "学校 の よみかたは どれですか。",
+      "prompt": "学校は九時からです。「学校」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "かっこう",
+       "がくこう",
        "がっこう",
-       "がっこ",
-       "がくこう"
+       "がっごう",
+       "かっこう"
       ],
       "answer": 1,
-      "explanation": "学校 is read がっこう (gakkou), meaning school."
+      "explanation": "学校 is read がっこう.",
+      "target": {
+       "word": "学校",
+       "reading": "がっこう",
+       "dictionarySeq": "1206730",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5-v02",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "電車 の よみかたは どれですか。",
+      "prompt": "駅で電車にのります。「電車」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "てんちゃ",
-       "でんちゃ",
+       "てんしゃ",
+       "でんじゃ",
        "でんしゃ",
-       "てんしゃ"
+       "でんしょ"
       ],
       "answer": 2,
-      "explanation": "電車 is read でんしゃ (densha), meaning train."
+      "explanation": "電車 is read でんしゃ.",
+      "target": {
+       "word": "電車",
+       "reading": "でんしゃ",
+       "dictionarySeq": "1443530",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5-v03",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "図書館 の よみかたは どれですか。",
+      "prompt": "父はまいあさ新聞を読みます。「新聞」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "としょうかん",
-       "としょかん",
-       "ずしょかん",
-       "としょがん"
+       "しんぷん",
+       "しんぶん",
+       "しぶん",
+       "しんもん"
       ],
       "answer": 1,
-      "explanation": "図書館 is read としょかん (toshokan), meaning library."
+      "explanation": "新聞 is read しんぶん.",
+      "target": {
+       "word": "新聞",
+       "reading": "しんぶん",
+       "dictionarySeq": "1362360",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5-v04",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "飛行機 の よみかたは どれですか。",
+      "prompt": "今は時間がありません。「時間」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ひこうき",
-       "ひぎょうき",
-       "ひこおき",
-       "ひこき"
+       "じかん",
+       "じがん",
+       "しかん",
+       "じっかん"
       ],
       "answer": 0,
-      "explanation": "飛行機 is read ひこうき (hikouki), meaning airplane."
+      "explanation": "時間 is read じかん.",
+      "target": {
+       "word": "時間",
+       "reading": "じかん",
+       "dictionarySeq": "1315920",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5-v05",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "新聞 の よみかたは どれですか。",
+      "prompt": "ここに名前を書いてください。「名前」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "しんぶん",
-       "しんぷん",
-       "しんもん",
-       "しんぼん"
+       "なまえ",
+       "なめえ",
+       "なまい",
+       "なんまえ"
       ],
       "answer": 0,
-      "explanation": "新聞 is read しんぶん (shinbun), meaning newspaper."
+      "explanation": "名前 is read なまえ.",
+      "target": {
+       "word": "名前",
+       "reading": "なまえ",
+       "dictionarySeq": "1531710",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-016",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「時間」の読み方を選んでください。",
+      "prompt": "毎週、母に電話します。「毎週」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "しかん",
-       "じかん",
-       "じっかん",
-       "じがん"
+       "まいしゅ",
+       "まいしゅう",
+       "まいじゅう",
+       "ましゅう"
       ],
       "answer": 1,
-      "explanation": "時間 is read じかん."
+      "explanation": "毎週 is read まいしゅう.",
+      "target": {
+       "word": "毎週",
+       "reading": "まいしゅう",
+       "dictionarySeq": "1524690",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-017",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「名前」の読み方を選んでください。",
+      "prompt": "あには大学でべんきょうしています。「大学」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "なまえ",
-       "なんまえ",
-       "なまい",
-       "なめえ"
+       "だいがく",
+       "たいがく",
+       "だいかく",
+       "だいがっく"
       ],
       "answer": 0,
-      "explanation": "名前 is read なまえ."
+      "explanation": "大学 is read だいがく.",
+      "target": {
+       "word": "大学",
+       "reading": "だいがく",
+       "dictionarySeq": "1413240",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-018",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「毎週」の読み方を選んでください。",
+      "prompt": "入口はあちらです。「入口」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ましゅう",
-       "まいしゅう",
-       "まいしゅ",
-       "まいじゅう"
+       "いれぐち",
+       "いりぐち",
+       "はいぐち",
+       "いりくち"
       ],
       "answer": 1,
-      "explanation": "毎週 is read まいしゅう."
+      "explanation": "入口 is read いりぐち.",
+      "target": {
+       "word": "入口",
+       "reading": "いりぐち",
+       "dictionarySeq": "1582820",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t1-orth01",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「やすい」を漢字で書くと、どれですか。",
+      "prompt": "このパンはやすいです。「やすい」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "案い",
-       "暗い",
-       "按い",
+       "空い",
+       "広い",
+       "高い",
        "安い"
       ],
       "answer": 3,
-      "explanation": "やすい is written 安い."
+      "explanation": "安い is read やすい.",
+      "target": {
+       "word": "安い",
+       "reading": "やすい",
+       "dictionarySeq": "1153670",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-019",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「やま」を漢字で書くとどれですか。",
+      "prompt": "いえの後ろにやまがあります。「やま」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
+       "出",
        "川",
-       "口",
-       "田",
+       "上",
        "山"
       ],
       "answer": 3,
-      "explanation": "やま in this context is written 山."
+      "explanation": "山 is read やま.",
+      "target": {
+       "word": "山",
+       "reading": "やま",
+       "dictionarySeq": "1302680",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-020",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「かわ」を漢字で書くとどれですか。",
+      "prompt": "かわで魚を見ました。「かわ」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "川",
-       "山",
        "三",
-       "州"
+       "山",
+       "日"
       ],
       "answer": 0,
-      "explanation": "かわ in this context is written 川."
+      "explanation": "川 is read かわ.",
+      "target": {
+       "word": "川",
+       "reading": "かわ",
+       "dictionarySeq": "1390020",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-021",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「みぎ」を漢字で書くとどれですか。",
+      "prompt": "みぎを見てください。「みぎ」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "石",
-       "右",
        "左",
-       "名"
+       "右",
+       "名",
+       "日"
       ],
       "answer": 1,
-      "explanation": "みぎ in this context is written 右."
+      "explanation": "右 is read みぎ.",
+      "target": {
+       "word": "右",
+       "reading": "みぎ",
+       "dictionarySeq": "1171010",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f1-v-022",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「ひだり」を漢字で書くとどれですか。",
+      "prompt": "ひだりの店へ行きます。「ひだり」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "上",
+       "右",
        "左",
        "友",
-       "右"
+       "上"
       ],
       "answer": 1,
-      "explanation": "ひだり in this context is written 左."
+      "explanation": "左 is read ひだり.",
+      "target": {
+       "word": "左",
+       "reading": "ひだり",
+       "dictionarySeq": "1290800",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5-v06",
@@ -218,6 +296,11 @@
       ],
       "answer": 0,
       "explanation": "When it rains you take an umbrella: かさ (傘).",
+      "target": {
+       "word": "傘",
+       "dictionarySeq": "1301940",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "持っ": "もっ"
       }
@@ -236,6 +319,11 @@
       ],
       "answer": 3,
       "explanation": "At a hospital for a cold you receive medicine: くすり (薬).",
+      "target": {
+       "word": "薬",
+       "dictionarySeq": "1538160",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "病院": "びょういん"
       }
@@ -244,7 +332,7 @@
       "id": "n5-v08",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "電車に 乗る 前に、駅で ＿＿＿を 買います。",
+      "prompt": "電車に乗ります。駅で＿＿を買います。",
       "passage": null,
       "options": [
        "切符",
@@ -254,8 +342,13 @@
       ],
       "answer": 0,
       "explanation": "You buy a ticket (切符, きっぷ) at the station before boarding a train.",
+      "target": {
+       "word": "切符",
+       "dictionarySeq": "1385170",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "乗る": "のる",
+       "乗り": "のり",
        "切符": "きっぷ",
        "辞書": "じしょ",
        "財布": "さいふ",
@@ -266,7 +359,7 @@
       "id": "n5-v09",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "日曜日、公園を ＿＿＿しました。とても 気持ちが よかったです。",
+      "prompt": "日曜日、公園を＿＿しました。とても楽しかったです。",
       "passage": null,
       "options": [
        "仕事",
@@ -276,10 +369,15 @@
       ],
       "answer": 2,
       "explanation": "Walking in a park for pleasure is 散歩 (さんぽ), a stroll.",
+      "target": {
+       "word": "散歩",
+       "dictionarySeq": "1303620",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "日曜": "にちよう",
        "公園": "こうえん",
-       "気持ち": "きもち",
+       "楽しかっ": "たのしかっ",
        "仕事": "しごと",
        "料理": "りょうり",
        "散歩": "さんぽ",
@@ -290,7 +388,7 @@
       "id": "n5-v10",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "目が よく 見えません。＿＿＿を かけます。",
+      "prompt": "小さい字を読みます。＿＿をかけます。",
       "passage": null,
       "options": [
        "てぶくろ",
@@ -299,13 +397,21 @@
        "ぼうし"
       ],
       "answer": 2,
-      "explanation": "You wear glasses (眼鏡, めがね) when you cannot see well."
+      "explanation": "You wear glasses (眼鏡, めがね) when you cannot see well.",
+      "target": {
+       "word": "眼鏡",
+       "dictionarySeq": "1577670",
+       "inventoryLevel": "N5"
+      },
+      "furigana": {
+       "字": "じ"
+      }
      },
      {
       "id": "n5f1-v-023",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "寒いので、＿＿を着ます。",
+      "prompt": "寒いですから、＿＿を着ます。",
       "passage": null,
       "options": [
        "お皿",
@@ -315,6 +421,11 @@
       ],
       "answer": 3,
       "explanation": "The appropriate completion is コート.",
+      "target": {
+       "word": "コート",
+       "dictionarySeq": "1049000",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "寒い": "さむい",
        "着": "き",
@@ -337,6 +448,11 @@
       ],
       "answer": 0,
       "explanation": "The appropriate completion is 辛い.",
+      "target": {
+       "word": "辛い",
+       "dictionarySeq": "1365850",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "料理": "りょうり",
        "辛い": "つらい",
@@ -359,6 +475,11 @@
       ],
       "answer": 2,
       "explanation": "静か (しずか, quiet) is closest to うるさくない, 'not noisy'.",
+      "target": {
+       "word": "静か",
+       "dictionarySeq": "1381820",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "部屋": "へや",
        "静か": "しずか",
@@ -380,6 +501,11 @@
       ],
       "answer": 2,
       "explanation": "忙しい (いそがしい, busy) means you have no free time: ひまが ありません.",
+      "target": {
+       "word": "忙しい",
+       "dictionarySeq": "1519290",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "忙しい": "いそがしい",
        "近い": "ちかい",
@@ -400,6 +526,11 @@
       ],
       "answer": 3,
       "explanation": "近い (ちかい, near) is closest to 遠くない, 'not far'.",
+      "target": {
+       "word": "近い",
+       "dictionarySeq": "1242130",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "家": "いえ",
        "近い": "ちかい",
@@ -422,6 +553,11 @@
       ],
       "answer": 3,
       "explanation": "安い (やすい, cheap) is closest to 高くない, 'not expensive'.",
+      "target": {
+       "word": "安い",
+       "dictionarySeq": "1153670",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "近い": "ちかい",
        "意味": "いみ",
@@ -443,6 +579,11 @@
       ],
       "answer": 2,
       "explanation": "The appropriate completion is 速く歩きません。.",
+      "target": {
+       "word": "ゆっくり",
+       "dictionarySeq": "1013050",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "歩き": "あるき",
        "同じ": "おなじ",
@@ -476,7 +617,10 @@
        "は"
       ],
       "answer": 3,
-      "explanation": "は marks the topic: わたしは 学生です (X + は)."
+      "explanation": "は marks the topic: わたしは 学生です (X + は).",
+      "grammarRefs": [
+       "N5-022"
+      ]
      },
      {
       "id": "n5-g02",
@@ -492,6 +636,9 @@
       ],
       "answer": 1,
       "explanation": "The destination of 行きます takes に (家に行く). は/が cannot mark a destination, and を does not mark the goal of 行く here.",
+      "grammarRefs": [
+       "N5-031"
+      ],
       "furigana": {
        "日曜": "にちよう",
        "友達": "ともだち",
@@ -513,6 +660,9 @@
       ],
       "answer": 3,
       "explanation": "に marks a specific time point: 9時に (X + に).",
+      "grammarRefs": [
+       "N5-031"
+      ],
       "furigana": {
        "始まり": "はじまり"
       }
@@ -530,7 +680,10 @@
        "は"
       ],
       "answer": 1,
-      "explanation": "で marks the means of transport: バスで (X + で)."
+      "explanation": "で marks the means of transport: バスで (X + で).",
+      "grammarRefs": [
+       "N5-032"
+      ]
      },
      {
       "id": "n5-g05",
@@ -546,6 +699,9 @@
       ],
       "answer": 2,
       "explanation": "あります is used for inanimate things like books (Place に Noun が あります).",
+      "grammarRefs": [
+       "N5-041"
+      ],
       "furigana": {
        "机": "つくえ"
       }
@@ -564,6 +720,9 @@
       ],
       "answer": 3,
       "explanation": "います is used for animate beings such as students (Place に Animate が います).",
+      "grammarRefs": [
+       "N5-042"
+      ],
       "furigana": {
        "教室": "きょうしつ"
       }
@@ -582,6 +741,9 @@
       ],
       "answer": 0,
       "explanation": "て-form + ください makes a polite request: 言ってください.",
+      "grammarRefs": [
+       "N5-045"
+      ],
       "furigana": {
        "度": "ど"
       }
@@ -599,7 +761,10 @@
        "ない"
       ],
       "answer": 2,
-      "explanation": "Verb stem + たい expresses the speaker's desire: 行きたいです."
+      "explanation": "Verb stem + たい expresses the speaker's desire: 行きたいです.",
+      "grammarRefs": [
+       "N5-051"
+      ]
      },
      {
       "id": "n5-g09",
@@ -614,123 +779,137 @@
        "はやさ"
       ],
       "answer": 0,
-      "explanation": "Comparative pattern A のほうが B より + adjective: 電車のほうが はやいです."
+      "explanation": "Comparative pattern A のほうが B より + adjective: 電車のほうが はやいです.",
+      "grammarRefs": [
+       "N5-jld-hou-ga-comparative"
+      ]
      },
      {
       "id": "n5-g11",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "わたしは ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "田中さん、＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "行きます",
-       "友達と",
-       "見に",
-       "映画を"
+       "あした",
+       "学校へ",
+       "行きたい",
+       "ですか"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: わたしは 友達と映画を見に行きます。 The third fragment (★) is 見に。",
+      "explanation": "Correct assembly: 田中さん、あした学校へ行きたいですか。",
       "composition": {
-       "prefix": "わたしは ",
-       "suffix": "。",
+       "prefix": "田中さん、",
        "order": [
-        "友達と",
-        "映画を",
-        "見に",
-        "行きます"
-       ]
+        "あした",
+        "学校へ",
+        "行きたい",
+        "ですか"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-051",
+       "N5-030"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "友達": "ともだち",
-       "映画": "えいが"
+       "田中": "たなか",
+       "選ん": "えらん"
       }
      },
      {
       "id": "n5-g12",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "これは ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "ここは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "母が",
-       "昨日",
-       "かばん",
-       "買った"
+       "わたしの",
+       "学校",
+       "ありません",
+       "では"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: これは 母が昨日買ったかばんです。 The third fragment (★) is 買った。",
+      "explanation": "Correct assembly: ここはわたしの学校ではありません。",
       "composition": {
-       "prefix": "これは ",
-       "suffix": "です。",
+       "prefix": "ここは",
        "order": [
-        "母が",
-        "昨日",
-        "買った",
-        "かばん"
-       ]
+        "わたしの",
+        "学校",
+        "では",
+        "ありません"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-dewa-arimasen-negative-polite-copula",
+       "N5-024"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "昨日": "きのう"
+       "選ん": "えらん"
       }
      },
      {
       "id": "n5-g13",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "ここは ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "あの人は＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "ところ",
-       "歩いて",
-       "十分の",
-       "駅から"
+       "わたしの",
+       "日本語の",
+       "先生",
+       "です"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: ここは 駅から歩いて十分のところです。 The third fragment (★) is 十分の。",
+      "explanation": "Correct assembly: あの人はわたしの日本語の先生です。",
       "composition": {
-       "prefix": "ここは ",
-       "suffix": "です。",
+       "prefix": "あの人は",
        "order": [
-        "駅から",
-        "歩いて",
-        "十分の",
-        "ところ"
-       ]
+        "わたしの",
+        "日本語の",
+        "先生",
+        "です"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-001",
+       "N5-024"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "歩い": "あるい"
+       "選ん": "えらん"
       }
      },
      {
       "id": "n5-g14",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "わたしは ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "このみちは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "読むのが",
-       "好き",
-       "本を",
-       "日本語の"
+       "長い",
+       "あの道",
+       "より",
+       "です"
       ],
       "answer": 0,
-      "explanation": "Correct assembly: わたしは 日本語の本を読むのが好きです。 The third fragment (★) is 読むのが。",
+      "explanation": "Correct assembly: このみちはあの道より長いです。",
       "composition": {
-       "prefix": "わたしは ",
-       "suffix": "です。",
+       "prefix": "このみちは",
        "order": [
-        "日本語の",
-        "本を",
-        "読むのが",
-        "好き"
-       ]
+        "あの道",
+        "より",
+        "長い",
+        "です"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-hou-ga-comparative"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "好き": "すき"
+       "選ん": "えらん"
       }
      },
      {
@@ -738,15 +917,23 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【1】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしは 毎朝 六時に 起きます。六時半に 朝ごはんを 食べて、七時に 家を 出ます。学校【1】 バスで 行きます。家から 学校まで 三十分 かかります。\n昨日は 日曜日でしたから、学校へ 行きませんでした。友だちと 公園で サッカーを【2】。とても 楽しかったです。\n来週の 日曜日も 公園へ 行きたいです。でも、雨の 日は サッカーが できません。【3】、家で 映画を 見ます。",
+      "passage": "わたしは毎朝六時に起きます。六時半に朝ごはんを食べます。七時に家を出ます。学校【1】バスで行きます。家から学校まで三十分です。\nきのうは日曜日でした。学校は休みでしたから、学校へ行きませんでした。友だちと公園でサッカーを【2】。とても楽しかったです。昼ごはんも公園で食べました。\n今日は朝から雨がふっています。雨【3】、公園へは行きません。家で本を読んでいます。友だちも今日は家にいます。あしたは学校があります。わたしは今晩、早くねます。",
       "options": [
-       "では",
-       "へは",
-       "とは",
-       "には"
+       "を",
+       "へ",
+       "が",
+       "と"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「へは」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「へ」.",
+      "grammarRefs": [
+       "N5-030"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
@@ -754,11 +941,13 @@
        "起き": "おき",
        "朝ごはん": "あさごはん",
        "家": "いえ",
-       "昨日": "きのう",
        "日曜": "にちよう",
        "公園": "こうえん",
        "楽しかっ": "たのしかっ",
-       "映画": "えいが"
+       "昼ごはん": "ひるごはん",
+       "朝": "あさ",
+       "今晩": "こんばん",
+       "早く": "はやく"
       }
      },
      {
@@ -766,15 +955,23 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【2】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしは 毎朝 六時に 起きます。六時半に 朝ごはんを 食べて、七時に 家を 出ます。学校【1】 バスで 行きます。家から 学校まで 三十分 かかります。\n昨日は 日曜日でしたから、学校へ 行きませんでした。友だちと 公園で サッカーを【2】。とても 楽しかったです。\n来週の 日曜日も 公園へ 行きたいです。でも、雨の 日は サッカーが できません。【3】、家で 映画を 見ます。",
+      "passage": "わたしは毎朝六時に起きます。六時半に朝ごはんを食べます。七時に家を出ます。学校【1】バスで行きます。家から学校まで三十分です。\nきのうは日曜日でした。学校は休みでしたから、学校へ行きませんでした。友だちと公園でサッカーを【2】。とても楽しかったです。昼ごはんも公園で食べました。\n今日は朝から雨がふっています。雨【3】、公園へは行きません。家で本を読んでいます。友だちも今日は家にいます。あしたは学校があります。わたしは今晩、早くねます。",
       "options": [
        "しました",
+       "します",
        "しません",
-       "しましょう",
-       "します"
+       "しましょう"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「しました」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「しました」.",
+      "grammarRefs": [
+       "N5-005"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
@@ -782,11 +979,13 @@
        "起き": "おき",
        "朝ごはん": "あさごはん",
        "家": "いえ",
-       "昨日": "きのう",
        "日曜": "にちよう",
        "公園": "こうえん",
        "楽しかっ": "たのしかっ",
-       "映画": "えいが"
+       "昼ごはん": "ひるごはん",
+       "朝": "あさ",
+       "今晩": "こんばん",
+       "早く": "はやく"
       }
      },
      {
@@ -794,15 +993,23 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【3】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしは 毎朝 六時に 起きます。六時半に 朝ごはんを 食べて、七時に 家を 出ます。学校【1】 バスで 行きます。家から 学校まで 三十分 かかります。\n昨日は 日曜日でしたから、学校へ 行きませんでした。友だちと 公園で サッカーを【2】。とても 楽しかったです。\n来週の 日曜日も 公園へ 行きたいです。でも、雨の 日は サッカーが できません。【3】、家で 映画を 見ます。",
+      "passage": "わたしは毎朝六時に起きます。六時半に朝ごはんを食べます。七時に家を出ます。学校【1】バスで行きます。家から学校まで三十分です。\nきのうは日曜日でした。学校は休みでしたから、学校へ行きませんでした。友だちと公園でサッカーを【2】。とても楽しかったです。昼ごはんも公園で食べました。\n今日は朝から雨がふっています。雨【3】、公園へは行きません。家で本を読んでいます。友だちも今日は家にいます。あしたは学校があります。わたしは今晩、早くねます。",
       "options": [
-       "雨ながら",
-       "雨だったら",
-       "雨より",
-       "雨でしたから"
+       "でしたか",
+       "ですから",
+       "ではありません",
+       "ではなかったです"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「雨だったら」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「ですから」.",
+      "grammarRefs": [
+       "N5-jld-kara-cause"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
@@ -810,11 +1017,13 @@
        "起き": "おき",
        "朝ごはん": "あさごはん",
        "家": "いえ",
-       "昨日": "きのう",
        "日曜": "にちよう",
        "公園": "こうえん",
        "楽しかっ": "たのしかっ",
-       "映画": "えいが"
+       "昼ごはん": "ひるごはん",
+       "朝": "あさ",
+       "今晩": "こんばん",
+       "早く": "はやく"
       }
      }
     ]
@@ -828,7 +1037,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "けんさんの 会社は 何時から 何時までですか。",
-      "passage": "ぼくの 名前は けんです。ぼくは 毎朝 6時に 起きます。シャワーを あびて、朝御飯を 食べます。7時半に 家を 出て、歩いて 駅へ 行きます。電車で 会社へ 行きます。会社は 9時から 5時までです。夜は 家で 本を 読んだり、音楽を 聞いたり します。11時に 寝ます。",
+      "passage": "ぼくの名前はけんです。毎朝六時に起きます。シャワーをあびて、朝ごはんを食べます。七時半に家を出て、駅へ歩いて行きます。会社は九時から五時までです。夜は家で本を読みます。十一時にねます。",
       "options": [
        "8時から 4時まで",
        "9時から 5時まで",
@@ -841,12 +1050,10 @@
       "furigana": {
        "毎朝": "まいあさ",
        "起き": "おき",
-       "朝御飯": "あさごはん",
+       "朝ごはん": "あさごはん",
        "家": "いえ",
        "歩い": "あるい",
-       "夜": "よる",
-       "音楽": "おんがく",
-       "寝": "ね"
+       "夜": "よる"
       }
      },
      {
@@ -854,7 +1061,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "山田さんは今晩、何を食べますか。",
-      "passage": "山田さん、今日は先に帰ります。冷蔵庫にカレーがありますから、温めて食べてください。パンは明日の朝の分です。食べないでください。母より",
+      "passage": "山田さんへ。今日は先に帰ります。テーブルの上にカレーがあります。今晩はそのカレーを食べてください。パンもあります。でも、パンは明日の朝のごはんです。母より。",
       "options": [
        "カレー",
        "冷たい水だけ",
@@ -868,9 +1075,6 @@
        "山田": "やまだ",
        "今晩": "こんばん",
        "帰り": "かえり",
-       "冷蔵": "れいぞう",
-       "庫": "こ",
-       "温め": "あたため",
        "明日": "あす",
        "朝": "あさ",
        "冷たい": "つめたい"
@@ -881,7 +1085,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "二人は駅からどうやって行きますか。",
-      "passage": "明日、田中さんの家へ行きます。駅で一時に会いましょう。わたしは電車で行きますが、駅からは一緒に歩きたいです。田中さんの家は駅から十五分です。",
+      "passage": "明日、田中さんの家へ行きましょう。駅で一時に会いましょう。わたしは駅まで電車で行きます。駅から田中さんの家までは、いっしょに歩きましょう。十五分ぐらいです。",
       "options": [
        "バスで",
        "歩いて",
@@ -895,7 +1099,6 @@
        "明日": "あす",
        "田中": "たなか",
        "家": "いえ",
-       "一緒": "いっしょ",
        "歩き": "あるき",
        "歩い": "あるい"
       }
@@ -905,7 +1108,7 @@
       "section": "reading",
       "type": "mid-reading",
       "prompt": "3人は 何時に どこで 会いますか。",
-      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ\nピクニックの あと、時間が あったら、近くの 小さい お店へ 行きたいです。その お店の アイスクリームは とても おいしいです。でも、夕方は 電車が こんで いますから、四時までに 帰りましょう。お金は 自分で 持って 来て ください。\n公園の 入口は 駅から 少し 遠いです。駅で 会って、三人で 歩いて 行きましょう。",
+      "passage": "さくらさん、こんにちは。来週の土曜日、山田さんと三人で公園へ行きましょう。川の近くの大きい公園です。十時に駅の前で会いましょう。駅から公園まで歩きましょう。わたしはサンドイッチとくだものを持って行きます。さくらさんは飲み物を持って来てください。\nお昼ごはんは公園で食べましょう。午後は近くのお店へ行きたいです。その店のアイスクリームはとてもおいしいです。夕方の電車は人が多くてこみますから、四時までに帰りましょう。お金も持って来てください。お店は三時までです。\n雨の日は、わたしの家で映画を見ましょう。—みほ",
       "options": [
        "11時に 駅の 前で",
        "9時に 公園で",
@@ -918,31 +1121,28 @@
       "furigana": {
        "土曜": "どよう",
        "山田": "やまだ",
-       "近く": "ちかく",
        "公園": "こうえん",
-       "果物": "くだもの",
+       "近く": "ちかく",
+       "歩き": "あるき",
        "持っ": "もっ",
        "飲み物": "のみもの",
-       "願い": "ねがい",
-       "家": "いえ",
-       "映画": "えいが",
+       "昼": "ひる",
        "夕方": "ゆうがた",
        "帰り": "かえり",
-       "自分": "じぶん",
-       "遠い": "とおい",
-       "歩い": "あるい"
+       "家": "いえ",
+       "映画": "えいが"
       }
      },
      {
       "id": "n5t1-reading-extra",
       "section": "reading",
       "type": "mid-reading",
-      "prompt": "四時までに 帰るのは どうしてですか。",
-      "passage": "こんにちは、さくらさん。メールを ありがとう。来週の 土曜日、山田さんと 3人で 川の 近くの 公園へ ピクニックに 行きましょう。10時に 駅の 前で 会いましょう。わたしは サンドイッチと 果物を 持って 行きます。さくらさんは 飲み物を お願いします。雨の ときは、わたしの 家で 映画を 見ましょう。— みほ\nピクニックの あと、時間が あったら、近くの 小さい お店へ 行きたいです。その お店の アイスクリームは とても おいしいです。でも、夕方は 電車が こんで いますから、四時までに 帰りましょう。お金は 自分で 持って 来て ください。\n公園の 入口は 駅から 少し 遠いです。駅で 会って、三人で 歩いて 行きましょう。",
+      "prompt": "四時までに帰るのはどうしてですか。",
+      "passage": "さくらさん、こんにちは。来週の土曜日、山田さんと三人で公園へ行きましょう。川の近くの大きい公園です。十時に駅の前で会いましょう。駅から公園まで歩きましょう。わたしはサンドイッチとくだものを持って行きます。さくらさんは飲み物を持って来てください。\nお昼ごはんは公園で食べましょう。午後は近くのお店へ行きたいです。その店のアイスクリームはとてもおいしいです。夕方の電車は人が多くてこみますから、四時までに帰りましょう。お金も持って来てください。お店は三時までです。\n雨の日は、わたしの家で映画を見ましょう。—みほ",
       "options": [
        "映画が 始まるから",
        "お店が 休みだから",
-       "夕方の 電車が こむから",
+       "夕方の電車がこむから",
        "飲み物が ないから"
       ],
       "answer": 2,
@@ -952,19 +1152,16 @@
        "帰る": "かえる",
        "土曜": "どよう",
        "山田": "やまだ",
-       "近く": "ちかく",
        "公園": "こうえん",
-       "果物": "くだもの",
+       "近く": "ちかく",
+       "歩き": "あるき",
        "持っ": "もっ",
        "飲み物": "のみもの",
-       "願い": "ねがい",
-       "家": "いえ",
-       "映画": "えいが",
+       "昼": "ひる",
        "夕方": "ゆうがた",
        "帰り": "かえり",
-       "自分": "じぶん",
-       "遠い": "とおい",
-       "歩い": "あるい",
+       "家": "いえ",
+       "映画": "えいが",
        "始まる": "はじまる"
       }
      },
@@ -972,8 +1169,8 @@
       "id": "n5-r03",
       "section": "reading",
       "type": "information-search",
-      "prompt": "本は 何週間 借りることが できますか。",
-      "passage": "としょかんからの おしらせです。としょかんは 月曜日から 金曜日まで、午前9時から 午後6時まで 開いて います。土曜日は 午前9時から 午後4時までです。日曜日は 休みです。本は 2週間 借りることが できます。一人 3冊までです。\n本を 返す ときは、一階の 机へ 持って 来て ください。としょかんが 閉まって いる ときは、入口の 箱に 入れて ください。でも、ＣＤは 箱に 入れないで ください。ＣＤは としょかんが 開いて いる ときに 返して ください。カードを なくした 人は、名前と 住所を 書いて ください。新しい カードは 百円です。\n本を 読む 部屋では、電話を 使わないで ください。話したい 人は、一階へ 行って ください。",
+      "prompt": "としょかんの本は、何週間、家で読みますか。",
+      "passage": "としょかんのおしらせ\n月曜日から金曜日まで、午前九時から午後六時まで開いています。土曜日は午前九時から午後四時までです。日曜日は休みです。\n本は一人三冊までです。二週間、としょかんの本を家で読んでください。そのあとは本を返してください。としょかんの一階のつくえに本を置いてください。\n入口の左に白い箱があります。としょかんの休みの日は、その箱に本を入れてください。ＣＤは箱に入れないでください。ＣＤは一階の人に渡してください。\n二階は本の部屋です。そこで本を読んでください。電話は一階で使ってください。",
       "options": [
        "2週間",
        "1週間",
@@ -984,23 +1181,20 @@
       "explanation": "The notice says books can be borrowed for 2 weeks (2週間).",
       "passageId": "model-n5-1-information-search-0",
       "furigana": {
-       "借りる": "かりる",
+       "家": "いえ",
        "月曜": "げつよう",
        "金曜": "きんよう",
        "開い": "ひらい",
        "土曜": "どよう",
        "日曜": "にちよう",
        "冊": "さつ",
-       "返す": "かえす",
-       "階": "かい",
-       "机": "つくえ",
-       "持っ": "もっ",
-       "閉まっ": "しまっ",
-       "箱": "はこ",
        "返し": "かえし",
-       "住所": "じゅうしょ",
+       "階": "かい",
+       "置い": "おい",
+       "箱": "はこ",
+       "渡し": "わたし",
        "部屋": "へや",
-       "使わ": "つかわ"
+       "使っ": "つかっ"
       }
      }
     ]
@@ -1023,7 +1217,7 @@
       ],
       "answer": 1,
       "explanation": "The man decides to buy bread and milk.",
-      "transcript": "女：いらっしゃいませ。\n男：パンを ください。それから、牛乳も ください。\n女：はい、ありがとうございます。\n女：パンは二つでいいですか。\n男：はい。牛乳は一本お願いします。\n女：袋はいりますか。\n男：いいえ、かばんがありますから、大丈夫です。\n女：パンは明日の朝に食べますか。\n男：はい。家族と食べます。牛乳も朝に飲みます。\n女：では、袋を二つにしましょうか。\n男：一つで大丈夫です。家は近いので、歩いて帰ります。\n女：はい、ありがとうございます。",
+      "transcript": "女：いらっしゃいませ。\n男：パンを ください。それから、牛乳も ください。\n女：はい、ありがとうございます。\n女：パンは二つでいいですか。\n男：はい。牛乳は一本お願いします。\n女：袋はいりますか。\n男：いいえ、かばんがありますから、大丈夫です。\n女：パンは明日の朝に食べますか。\n男：はい。家族と食べます。牛乳も朝に飲みます。\n女：では、袋を二つにしましょうか。\n男：一つで大丈夫です。家は近いですから、歩いて帰ります。\n女：はい、ありがとうございます。",
       "audio": "assets/audio/model-tests/n5/l01.mp3",
       "furigana": {
        "卵": "たまご",
@@ -1044,7 +1238,7 @@
        "パンと卵"
       ],
       "answer": 1,
-      "transcript": "男：帰りに買い物をお願いします。牛乳とパンを買ってきてください。\n女：卵もありませんね。卵も買いましょうか。\n男：卵は僕が買います。あ、パンは冷蔵庫にまだありました。\n女：じゃあ、パンは買いません。牛乳だけですね。\n男：はい、お願いします。\n女：大きいのと小さいのがありますね。\n男：一人ですから、小さいのでいいです。\n女：お店は家の近くですか。\n男：ええ、歩いて五分です。財布は玄関のかばんに入っています。\n女：分かりました。",
+      "transcript": "男：帰りに買い物をお願いします。牛乳とパンを買ってください。\n女：卵もありませんね。卵も買いましょうか。\n男：卵は僕が買います。あ、パンは冷蔵庫にまだありました。\n女：じゃあ、パンは買いません。牛乳だけですね。\n男：はい、お願いします。\n女：大きいのと小さいのがありますね。\n男：一人ですから、小さいのでいいです。\n女：お店は家の近くですか。\n男：ええ、歩いて五分です。財布は玄関のかばんに入っています。\n女：分かりました。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-01.mp3",
       "explanation": "The conversation supports this answer: 牛乳",
       "furigana": {
@@ -1065,7 +1259,7 @@
        "かばんを椅子に置く"
       ],
       "answer": 3,
-      "transcript": "女：この本はどこに置きますか。\n男：あの机の上にお願いします。\n女：机の上にかばんがありますね。\n男：ああ、僕のです。そのかばんを椅子の上に置いてから、本を机に置いてください。\n女：分かりました。椅子はこの白いのですね。\n男：ええ、そうです。\n女：椅子の上には何もありませんね。\n男：はい。かばんは重いですから、両手で持ってください。\n女：本は何冊ありますか。\n男：五冊です。でも、今はかばんを動かすほうが先です。\n女：はい、分かりました。",
+      "transcript": "女：この本はどこに置きますか。\n男：あの机の上にお願いします。\n女：机の上にかばんがありますね。\n男：ああ、僕のです。まず、そのかばんを椅子の上に置いてください。それから、本を机に置いてください。\n女：分かりました。椅子はこの白いのですね。\n男：ええ、そうです。\n女：椅子の上には何もありませんね。\n男：はい。かばんは重いですから、二つの手で持ってください。\n女：本は何冊ありますか。\n男：五冊です。でも、まず、かばんを置いてください。\n女：はい、分かりました。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-02.mp3",
       "explanation": "The conversation supports this answer: かばんを椅子に置く",
       "furigana": {
@@ -1088,7 +1282,7 @@
        "駅の左"
       ],
       "answer": 2,
-      "transcript": "男：明日は駅で十時に会いましょう。\n女：駅の前は人が多いですね。駅の中の時計の下はどうですか。\n男：時計の下も人が多いですよ。駅の右に小さい本屋がありますね。そこの前にしませんか。\n女：いいですね。じゃあ、そこで待っています。\n女：私は少し早く着くかもしれません。\n男：では、お店が開いていたら、中で待っていてもいいですよ。\n女：でも、外のほうがすぐ分かりますね。\n男：そうですね。十時までは外でお願いします。",
+      "transcript": "男：明日は駅で十時に会いましょう。\n女：駅の前は人が多いですね。駅の中の時計の下はどうですか。\n男：時計の下も人が多いですよ。駅の右に小さい本屋がありますね。そこの前で会いましょう。\n女：いいですね。じゃあ、そこで待っています。\n女：私は少し早く行きます。\n男：分かりました。本屋の前で待ってください。\n女：でも、外のほうがすぐ分かりますね。\n男：そうですね。十時までは外でお願いします。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-03.mp3",
       "explanation": "The conversation supports this answer: 本屋の前",
       "furigana": {
@@ -1109,7 +1303,7 @@
        "大きい青い紙"
       ],
       "answer": 2,
-      "transcript": "女：この紙を先生に渡してください。\n男：青い紙と白い紙がありますね。どちらですか。\n女：白いほうです。青い紙は私が使います。\n男：この小さい白い紙ですか。\n女：いいえ、それじゃなくて、机の上の大きいのです。\n男：分かりました。\n女：先生は隣の部屋にいます。\n男：この紙に名前も書きますか。\n女：いいえ、名前はもう書いてあります。今はそのまま渡してください。\n男：では、持って行きます。青い紙はここに置きますね。",
+      "transcript": "女：この紙を先生に渡してください。\n男：青い紙と白い紙がありますね。どちらですか。\n女：白いほうです。青い紙は私が使います。\n男：この小さい白い紙ですか。\n女：いいえ、それじゃなくて、机の上の大きいのです。\n男：分かりました。\n女：先生は隣の部屋にいます。\n男：この紙に名前も書きますか。\n女：いいえ、名前はもう書きました。今はそのまま渡してください。\n男：では、持って行きます。青い紙はここに置きますね。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-04.mp3",
       "explanation": "The conversation supports this answer: 大きい白い紙",
       "furigana": {
@@ -1131,7 +1325,7 @@
        "十時"
       ],
       "answer": 2,
-      "transcript": "女：学校へ行きたいんですが、バスは何時に来ますか。\n男：九時と九時半に来ます。今、八時五十分ですから、九時に乗れますよ。\n女：九時のバスも学校へ行きますか。\n男：あ、すみません。学校へ行くのは九時半です。\n女：じゃあ、それを待ちます。\n女：バスのお金は先に払いますか。\n男：乗る時に払ってください。\n女：小さいお金がありませんが、大丈夫ですか。\n男：千円なら大丈夫ですよ。\n女：ありがとうございます。では、ここで待ちます。",
+      "transcript": "女：学校へ行きたいです、バスは何時に来ますか。\n男：九時と九時半に来ます。今、八時五十分ですから、九時のバスはすぐに来ますよ。\n女：九時のバスも学校へ行きますか。\n男：あ、すみません。学校のバスは九時半です。\n女：じゃあ、それを待ちます。\n女：バスのお金はいつ渡しますか。\n男：バスに乗って、お金を渡してください。\n女：小さいお金がありません、大丈夫ですか。\n男：千円は大丈夫ですよ。\n女：ありがとうございます。では、ここで待ちます。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-05.mp3",
       "explanation": "The conversation supports this answer: 九時半",
       "furigana": {
@@ -1146,19 +1340,18 @@
       "passage": null,
       "options": [
        "お弁当と飲み物",
-       "敷物",
+       "新聞",
        "お弁当",
        "飲み物"
       ],
       "answer": 1,
-      "transcript": "男：日曜日に公園でお昼を食べましょう。\n女：いいですね。私はお弁当を作ります。飲み物も持って行きましょうか。\n男：飲み物は僕が買います。お弁当は駅の店で買いませんか。\n女：分かりました。\n男：じゃあ、敷物をお願いします。\n女：はい、持って行きます。\n女：公園は駅から近いですか。\n男：はい、十分ぐらいです。\n女：じゃあ、駅の前で会いましょう。\n男：そうですね。食べ物はそこで一緒に買えます。荷物は少ないほうがいいですから。",
+      "transcript": "男：日曜日に公園でお昼を食べましょう。\n女：いいですね。私はお弁当を作ります。飲み物も持って行きましょうか。\n男：飲み物は僕が買います。お弁当は駅の店で買いませんか。\n女：分かりました。\n男：じゃあ、古い新聞をお願いします。公園のいすの上に置きます。\n女：はい、持って行きます。\n女：公園は駅から近いですか。\n男：はい、十分ぐらいです。\n女：じゃあ、駅の前で会いましょう。\n男：そうですね。食べ物はそこでいっしょに買いましょう。荷物は少ないほうがいいですから。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-06.mp3",
-      "explanation": "The conversation supports this answer: 敷物",
+      "explanation": "The boy buys the food and drinks; the girl is asked to bring old newspapers to put on the park seats.",
       "furigana": {
        "持っ": "もっ",
        "弁当": "べんとう",
-       "飲み物": "のみもの",
-       "敷物": "しきもの"
+       "飲み物": "のみもの"
       }
      },
      {
@@ -1175,7 +1368,7 @@
       ],
       "answer": 2,
       "explanation": "The woman says she gets up at 6:30.",
-      "transcript": "男：毎朝、何時に 起きますか。\n女：6時半に 起きます。7時に 朝御飯を 食べます。\n男：会社は何時からですか。\n女：九時からですが、家から遠いので、八時に出ます。\n男：朝は忙しいですね。\n女：ええ。でも、日曜日は少し遅く起きます。\n男：学校のある日は、いつもその時間ですか。\n女：ええ。起きてから、シャワーを浴びます。\n男：夜は何時に寝ますか。\n女：十一時ごろです。朝、遅く起きると大変ですから、早く寝ます。",
+      "transcript": "男：毎朝、何時に 起きますか。\n女：6時半に 起きます。7時に 朝御飯を 食べます。\n男：会社は何時からですか。\n女：九時からです。家から遠いですから、八時に出ます。\n男：朝は忙しいですね。\n女：ええ。でも、日曜日は少し遅く起きます。\n男：仕事の日は、いつもその時間ですか。\n女：ええ。起きて、シャワーを浴びます。\n男：夜は何時に寝ますか。\n女：十一時ごろです。朝、遅い時間は大変ですから、早く寝ます。",
       "audio": "assets/audio/model-tests/n5/l02.mp3",
       "furigana": {
        "起き": "おき"
@@ -1195,7 +1388,7 @@
       ],
       "answer": 3,
       "explanation": "The man goes to school by bus.",
-      "transcript": "女：学校へは どうやって 行きますか。\n男：バスで 行きます。歩いて 30分 かかりますから。\n女：自転車では行きませんか。\n男：自転車はありません。それに、今日は雨ですから。\n女：バスは学校の前で止まりますか。\n男：はい。とても便利です。\n女：バスは何分ぐらいかかりますか。\n男：十分ぐらいです。\n女：それなら、朝も楽ですね。\n男：はい。でも、学校の帰りは、友達と話しながら駅まで歩くこともあります。今日は雨なので、帰りも乗ります。",
+      "transcript": "女：学校へは どうやって 行きますか。\n男：バスで 行きます。歩いて 30分 かかりますから。\n女：自転車では行きませんか。\n男：自転車はありません。それに、今日は雨ですから。\n女：バスは学校の前で止まりますか。\n男：はい。とても便利です。\n女：バスは何分ぐらいかかりますか。\n男：十分ぐらいです。\n女：バスはいいですね。\n男：はい。でも、学校の帰りは友だちといっしょに駅まで歩きます。でも、今日は雨ですから、帰りも乗ります。",
       "audio": "assets/audio/model-tests/n5/l03.mp3",
       "furigana": {
        "歩い": "あるい",
@@ -1216,7 +1409,7 @@
       ],
       "answer": 0,
       "explanation": "The woman chooses tea (お茶).",
-      "transcript": "男：コーヒーを 飲みますか。\n女：いいえ、お茶を ください。\n男：冷たいのと温かいのがありますよ。\n女：今日は寒いですから、温かいのをお願いします。\n男：分かりました。お菓子も食べますか。\n女：ありがとうございます。でも、飲み物だけでいいです。\n女：お茶は毎日飲みます。コーヒーは夜、飲みません。\n男：そうですか。私は朝、コーヒーを飲みます。\n女：今日はもうご飯を食べましたか。\n男：はい。さっき食べました。では、温かいのを持ってきます。",
+      "transcript": "男：コーヒーを 飲みますか。\n女：いいえ、お茶を ください。\n男：冷たいのと温かいのがありますよ。\n女：今日は寒いですから、温かいのをお願いします。\n男：分かりました。お菓子も食べますか。\n女：ありがとうございます。でも、飲み物だけお願いします。\n女：お茶は毎日飲みます。コーヒーは夜、飲みません。\n男：そうですか。私は朝、コーヒーを飲みます。\n女：今日はもうご飯を食べましたか。\n男：はい。さっき食べました。では、温かいのを持ってきます。",
       "audio": "assets/audio/model-tests/n5/l04.mp3",
       "furigana": {
        "茶": "ちゃ"
@@ -1236,7 +1429,7 @@
       ],
       "answer": 0,
       "explanation": "They agree to meet tomorrow afternoon.",
-      "transcript": "男：明日、会いましょう。午前は どうですか。\n女：午前は 仕事が あります。午後は どうですか。\n男：いいですよ。明日の 午後、会いましょう。\n女：お昼ご飯を食べてから、駅へ行きますね。\n男：はい。駅の前で待っています。今日は家で仕事ですか。\n女：ええ。今日は出かけません。\n男：駅に着いたら、電話してください。\n女：はい。明日の朝は忙しいですが、お昼には仕事が終わります。\n男：では、午後にゆっくり話しましょう。\n女：そうですね。今日の夜、もう一度時間をメールします。",
+      "transcript": "男：明日、会いましょう。午前は どうですか。\n女：午前は 仕事が あります。午後は どうですか。\n男：いいですよ。明日の 午後、会いましょう。\n女：お昼ごはんを食べて、駅へ行きますね。\n男：はい。駅の前で待っています。今日は家で仕事ですか。\n女：ええ。今日は出かけません。\n男：駅から電話してください。\n女：はい。明日の朝は忙しいです。でも、お昼には仕事が終わります。\n男：では、午後にゆっくり話しましょう。\n女：そうですね。今日の夜、もう一度時間をメールします。",
       "audio": "assets/audio/model-tests/n5/l05.mp3",
       "furigana": {
        "明日": "あす"
@@ -1256,7 +1449,7 @@
       ],
       "answer": 0,
       "explanation": "The man says Tanaka’s room is on the second floor, on the right. The dialogue does not identify it as the speaker’s own room.",
-      "transcript": "女：すみません、田中さんの 部屋は どこですか。\n男：2階の 右の 部屋です。\n女：階段はどこですか。\n男：あの時計の下です。上に行って、右を見てください。\n女：分かりました。左の部屋は誰のですか。\n男：左は会議室ですよ。\n女：会議室には、今、誰かいますか。\n男：いいえ、誰もいません。田中さんは自分の部屋にいますよ。\n女：ありがとうございます。私は初めて来たので、よく分かりませんでした。\n男：大丈夫です。すぐ分かりますよ。",
+      "transcript": "女：すみません、田中さんの 部屋は どこですか。\n男：2階の 右の 部屋です。\n女：階段はどこですか。\n男：あの時計の下です。上に行って、右を見てください。\n女：分かりました。左の部屋は誰のですか。\n男：左はとなりのへやですよ。\n女：となりのへやには、今、誰かいますか。\n男：いいえ、誰もいません。田中さんは自分の部屋にいますよ。\n女：ありがとうございます。私は初めて来ましたから、よく分かりませんでした。\n男：大丈夫です。すぐ分かりますよ。",
       "audio": "assets/audio/model-tests/n5/l06.mp3",
       "furigana": {
        "田中": "たなか",
@@ -1278,7 +1471,7 @@
       ],
       "answer": 1,
       "explanation": "The woman forgot her key (鍵).",
-      "transcript": "女：あ、鍵を 忘れました。\n男：大丈夫ですか。\n女：家に 電話します。\n女：母が家にいますから、聞いてみます。\n男：ここで電話してもいいですよ。\n女：ありがとうございます。かばんの中をもう一度見ましたが、やはりありません。財布と携帯電話はあります。\n男：それなら、すぐ連絡できますね。",
+      "transcript": "女：あ、鍵を 忘れました。\n男：大丈夫ですか。\n女：家に 電話します。\n女：母が家にいますから、母に電話します。\n男：ここの電話を使ってください。\n女：ありがとうございます。かばんの中をもう一度見ました。でも、ありません。財布と携帯電話はあります。\n男：お母さんは家ですね。よかったです。",
       "audio": "assets/audio/model-tests/n5/l07.mp3",
       "furigana": {
        "忘れ": "わすれ",
@@ -1294,7 +1487,7 @@
       "type": "verbal-expression",
       "prompt": "絵を見て、Ｂが言う言葉を選んでください。",
       "passage": null,
-      "transcript": "女：男の人は重い荷物を持っています。女の人は手伝いたいです。女の人は何と言いますか。",
+      "transcript": "アナウンス：重い荷物があります。男の人は大変です。女の人は男の人に何と言いますか。",
       "options": [
        "荷物を持ちましょうか。",
        "荷物を持ってもいいですかでした。",
@@ -1326,7 +1519,7 @@
        "消しゴムを返してください。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：消しゴムを持っている友達と、持っていない人。消しゴムを借りたいです。何と言いますか。",
+      "transcript": "アナウンス：消しゴムがありません。友だちは消しゴムを持っています。友だちに何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-12.mp3",
       "explanation": "The conversation supports this answer: 消しゴムを貸してください。",
       "illustration": "assets/model-tests/situation-borrow.svg",
@@ -1353,7 +1546,7 @@
        "駅から来てください。"
       ],
       "answer": 1,
-      "transcript": "アナウンス：駅の近くで、道を知らない人が通りかかった人に話しかける。駅へ行きたいですが、道が分かりません。何と言いますか。",
+      "transcript": "アナウンス：駅へ行きたいです。道が分かりません。前の人に何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-13.mp3",
       "explanation": "The conversation supports this answer: すみません、駅はどこですか。",
       "illustration": "assets/model-tests/situation-directions.svg",
@@ -1377,7 +1570,7 @@
        "どうぞ、立ってください。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：電車で座っている若い人と、前に立っている年配の人。立っている人に席を譲りたいです。何と言いますか。",
+      "transcript": "アナウンス：あなたは電車でいすに座っています。前におじいさんが立っています。あなたは立ちます。おじいさんに何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-14.mp3",
       "explanation": "The conversation supports this answer: どうぞ、座ってください。",
       "illustration": "assets/model-tests/situation-seat.svg",
@@ -1402,7 +1595,7 @@
        "コーヒーを一つください。"
       ],
       "answer": 2,
-      "transcript": "アナウンス：喫茶店の客が、メニューのコーヒーを指して注文する。店の人にコーヒーを注文します。何と言いますか。",
+      "transcript": "アナウンス：ここはきっさてんです。コーヒーを飲みたいです。店の人に何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f1-listen-15.mp3",
       "explanation": "The conversation supports this answer: コーヒーを一つください。",
       "illustration": "assets/model-tests/situation-order.svg",
@@ -1549,7 +1742,7 @@
   ],
   "format": "full-length",
   "listeningAudio": {
-   "duration": 1631.651,
+   "duration": 1625.076,
    "segments": [
     {
      "audio": "assets/audio/model-tests/directions/general.mp3",
@@ -1569,252 +1762,252 @@
     {
      "audio": "assets/audio/model-tests/n5/l01.mp3",
      "start": 99.125,
-     "end": 149.65
+     "end": 149.775
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 164.65,
-     "end": 166.175
+     "start": 164.775,
+     "end": 166.3
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-01.mp3",
-     "start": 182.175,
-     "end": 231.75
+     "start": 182.3,
+     "end": 231.45
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 246.75,
-     "end": 248.375
+     "start": 246.45,
+     "end": 248.075
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-02.mp3",
-     "start": 264.375,
-     "end": 315.35
+     "start": 264.075,
+     "end": 316.175
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 330.35,
-     "end": 331.925
+     "start": 331.175,
+     "end": 332.75
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-03.mp3",
-     "start": 347.925,
-     "end": 398.425
+     "start": 348.75,
+     "end": 397.075
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 413.425,
-     "end": 415.0
+     "start": 412.075,
+     "end": 413.65
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-04.mp3",
-     "start": 431.0,
-     "end": 481.325
+     "start": 429.65,
+     "end": 479.575
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 496.325,
-     "end": 498.0
+     "start": 494.575,
+     "end": 496.25
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-05.mp3",
-     "start": 514.0,
-     "end": 564.075
+     "start": 512.25,
+     "end": 563.55
     },
     {
      "audio": "assets/audio/model-tests/directions/number-7.mp3",
-     "start": 579.075,
-     "end": 580.8
+     "start": 578.55,
+     "end": 580.275
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-06.mp3",
-     "start": 596.8,
-     "end": 646.775
+     "start": 596.275,
+     "end": 648.925
     },
     {
      "audio": "assets/audio/model-tests/directions/point-understanding.mp3",
-     "start": 661.775,
-     "end": 698.65
+     "start": 663.925,
+     "end": 700.8
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 701.65,
-     "end": 703.275
+     "start": 703.8,
+     "end": 705.425
     },
     {
      "audio": "assets/audio/model-tests/n5/l02.mp3",
-     "start": 724.275,
-     "end": 771.125
+     "start": 726.425,
+     "end": 772.9
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 786.125,
-     "end": 787.65
+     "start": 787.9,
+     "end": 789.425
     },
     {
      "audio": "assets/audio/model-tests/n5/l03.mp3",
-     "start": 808.65,
-     "end": 862.1
+     "start": 810.425,
+     "end": 862.5
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 877.1,
-     "end": 878.725
+     "start": 877.5,
+     "end": 879.125
     },
     {
      "audio": "assets/audio/model-tests/n5/l04.mp3",
-     "start": 899.725,
-     "end": 947.45
+     "start": 900.125,
+     "end": 948.2
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 962.45,
-     "end": 964.025
+     "start": 963.2,
+     "end": 964.775
     },
     {
      "audio": "assets/audio/model-tests/n5/l05.mp3",
-     "start": 985.025,
-     "end": 1031.975
+     "start": 985.775,
+     "end": 1032.275
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1046.975,
-     "end": 1048.55
+     "start": 1047.275,
+     "end": 1048.85
     },
     {
      "audio": "assets/audio/model-tests/n5/l06.mp3",
-     "start": 1069.55,
-     "end": 1118.525
+     "start": 1069.85,
+     "end": 1119.25
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1133.525,
-     "end": 1135.2
+     "start": 1134.25,
+     "end": 1135.925
     },
     {
      "audio": "assets/audio/model-tests/n5/l07.mp3",
-     "start": 1156.2,
-     "end": 1192.4
+     "start": 1156.925,
+     "end": 1192.75
     },
     {
      "audio": "assets/audio/model-tests/directions/verbal-expression.mp3",
-     "start": 1207.4,
-     "end": 1244.95
+     "start": 1207.75,
+     "end": 1245.3
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1247.95,
-     "end": 1249.575
+     "start": 1248.3,
+     "end": 1249.925
     },
     {
      "audio": "assets/audio/model-tests/n5/n5t1-verbal01.mp3",
-     "start": 1257.575,
-     "end": 1279.175
+     "start": 1257.925,
+     "end": 1281.15
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1288.175,
-     "end": 1289.7
+     "start": 1290.15,
+     "end": 1291.675
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-12.mp3",
-     "start": 1297.7,
-     "end": 1319.225
+     "start": 1299.675,
+     "end": 1321.2
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1328.225,
-     "end": 1329.85
+     "start": 1330.2,
+     "end": 1331.825
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-13.mp3",
-     "start": 1337.85,
-     "end": 1362.775
+     "start": 1339.825,
+     "end": 1359.025
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1371.775,
-     "end": 1373.35
+     "start": 1368.025,
+     "end": 1369.6
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-14.mp3",
-     "start": 1381.35,
-     "end": 1405.275
+     "start": 1377.6,
+     "end": 1402.075
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1414.275,
-     "end": 1415.85
+     "start": 1411.075,
+     "end": 1412.65
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-15.mp3",
-     "start": 1423.85,
-     "end": 1447.3
+     "start": 1420.65,
+     "end": 1440.725
     },
     {
      "audio": "assets/audio/model-tests/directions/quick-response.mp3",
-     "start": 1456.3,
-     "end": 1495.85
+     "start": 1449.725,
+     "end": 1489.275
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1498.85,
-     "end": 1500.475
+     "start": 1492.275,
+     "end": 1493.9
     },
     {
      "audio": "assets/audio/model-tests/n5/l10.mp3",
-     "start": 1501.475,
-     "end": 1516.175
+     "start": 1494.9,
+     "end": 1509.6
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1522.175,
-     "end": 1523.7
+     "start": 1515.6,
+     "end": 1517.125
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-07.mp3",
-     "start": 1524.7,
-     "end": 1537.5
+     "start": 1518.125,
+     "end": 1530.925
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1543.5,
-     "end": 1545.125
+     "start": 1536.925,
+     "end": 1538.55
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-08.mp3",
-     "start": 1546.125,
-     "end": 1558.751
+     "start": 1539.55,
+     "end": 1552.176
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1564.751,
-     "end": 1566.326
+     "start": 1558.176,
+     "end": 1559.751
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-09.mp3",
-     "start": 1567.326,
-     "end": 1582.451
+     "start": 1560.751,
+     "end": 1575.876
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1588.451,
-     "end": 1590.026
+     "start": 1581.876,
+     "end": 1583.451
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-10.mp3",
-     "start": 1591.026,
-     "end": 1604.076
+     "start": 1584.451,
+     "end": 1597.501
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1610.076,
-     "end": 1611.751
+     "start": 1603.501,
+     "end": 1605.176
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f1-listen-11.mp3",
-     "start": 1612.751,
-     "end": 1625.651
+     "start": 1606.176,
+     "end": 1619.076
     }
    ],
    "cues": [
@@ -1822,179 +2015,179 @@
      "id": "n5-l01",
      "start": 81.5,
      "audioAt": 99.125,
-     "questionAt": 145.825,
-     "end": 164.65
+     "questionAt": 145.95,
+     "end": 164.775
     },
     {
      "id": "n5f1-listen-01",
-     "start": 164.65,
-     "audioAt": 182.175,
-     "questionAt": 228.0,
-     "end": 246.75
+     "start": 164.775,
+     "audioAt": 182.3,
+     "questionAt": 227.7,
+     "end": 246.45
     },
     {
      "id": "n5f1-listen-02",
-     "start": 246.75,
-     "audioAt": 264.375,
-     "questionAt": 311.325,
-     "end": 330.35
+     "start": 246.45,
+     "audioAt": 264.075,
+     "questionAt": 312.15,
+     "end": 331.175
     },
     {
      "id": "n5f1-listen-03",
-     "start": 330.35,
-     "audioAt": 347.925,
-     "questionAt": 393.275,
-     "end": 413.425
+     "start": 331.175,
+     "audioAt": 348.75,
+     "questionAt": 391.925,
+     "end": 412.075
     },
     {
      "id": "n5f1-listen-04",
-     "start": 413.425,
-     "audioAt": 431.0,
-     "questionAt": 476.4,
-     "end": 496.325
+     "start": 412.075,
+     "audioAt": 429.65,
+     "questionAt": 474.65,
+     "end": 494.575
     },
     {
      "id": "n5f1-listen-05",
-     "start": 496.325,
-     "audioAt": 514.0,
-     "questionAt": 559.5,
-     "end": 579.075
+     "start": 494.575,
+     "audioAt": 512.25,
+     "questionAt": 558.975,
+     "end": 578.55
     },
     {
      "id": "n5f1-listen-06",
-     "start": 579.075,
-     "audioAt": 596.8,
-     "questionAt": 642.625,
-     "end": 661.775
+     "start": 578.55,
+     "audioAt": 596.275,
+     "questionAt": 644.775,
+     "end": 663.925
     },
     {
      "id": "n5-l02",
-     "start": 701.65,
-     "audioAt": 724.275,
-     "questionAt": 767.15,
-     "end": 786.125
+     "start": 703.8,
+     "audioAt": 726.425,
+     "questionAt": 768.925,
+     "end": 787.9
     },
     {
      "id": "n5-l03",
-     "start": 786.125,
-     "audioAt": 808.65,
-     "questionAt": 857.025,
-     "end": 877.1
+     "start": 787.9,
+     "audioAt": 810.425,
+     "questionAt": 857.425,
+     "end": 877.5
     },
     {
      "id": "n5-l04",
-     "start": 877.1,
-     "audioAt": 899.725,
-     "questionAt": 943.65,
-     "end": 962.45
+     "start": 877.5,
+     "audioAt": 900.125,
+     "questionAt": 944.4,
+     "end": 963.2
     },
     {
      "id": "n5-l05",
-     "start": 962.45,
-     "audioAt": 985.025,
-     "questionAt": 1028.9,
-     "end": 1046.975
+     "start": 963.2,
+     "audioAt": 985.775,
+     "questionAt": 1029.2,
+     "end": 1047.275
     },
     {
      "id": "n5-l06",
-     "start": 1046.975,
-     "audioAt": 1069.55,
-     "questionAt": 1115.025,
-     "end": 1133.525
+     "start": 1047.275,
+     "audioAt": 1069.85,
+     "questionAt": 1115.75,
+     "end": 1134.25
     },
     {
      "id": "n5-l07",
-     "start": 1133.525,
-     "audioAt": 1156.2,
-     "questionAt": 1188.225,
-     "end": 1207.4
+     "start": 1134.25,
+     "audioAt": 1156.925,
+     "questionAt": 1188.575,
+     "end": 1207.75
     },
     {
      "id": "n5t1-verbal01",
-     "start": 1247.95,
-     "audioAt": 1257.575,
-     "questionAt": 1257.575,
-     "end": 1288.175
+     "start": 1248.3,
+     "audioAt": 1257.925,
+     "questionAt": 1269.025,
+     "end": 1290.15
     },
     {
      "id": "n5f1-listen-12",
-     "start": 1288.175,
-     "audioAt": 1297.7,
-     "questionAt": 1297.7,
-     "end": 1328.225
+     "start": 1290.15,
+     "audioAt": 1299.675,
+     "questionAt": 1309.35,
+     "end": 1330.2
     },
     {
      "id": "n5f1-listen-13",
-     "start": 1328.225,
-     "audioAt": 1337.85,
-     "questionAt": 1337.85,
-     "end": 1371.775
+     "start": 1330.2,
+     "audioAt": 1339.825,
+     "questionAt": 1347.725,
+     "end": 1368.025
     },
     {
      "id": "n5f1-listen-14",
-     "start": 1371.775,
-     "audioAt": 1381.35,
-     "questionAt": 1381.35,
-     "end": 1414.275
+     "start": 1368.025,
+     "audioAt": 1377.6,
+     "questionAt": 1390.275,
+     "end": 1411.075
     },
     {
      "id": "n5f1-listen-15",
-     "start": 1414.275,
-     "audioAt": 1423.85,
-     "questionAt": 1423.85,
-     "end": 1456.3
+     "start": 1411.075,
+     "audioAt": 1420.65,
+     "questionAt": 1429.35,
+     "end": 1449.725
     },
     {
      "id": "n5-l10",
-     "start": 1498.85,
-     "audioAt": 1501.475,
-     "questionAt": 1501.475,
-     "end": 1522.175
+     "start": 1492.275,
+     "audioAt": 1494.9,
+     "questionAt": 1494.9,
+     "end": 1515.6
     },
     {
      "id": "n5f1-listen-07",
-     "start": 1522.175,
-     "audioAt": 1524.7,
-     "questionAt": 1524.7,
-     "end": 1543.5
+     "start": 1515.6,
+     "audioAt": 1518.125,
+     "questionAt": 1518.125,
+     "end": 1536.925
     },
     {
      "id": "n5f1-listen-08",
-     "start": 1543.5,
-     "audioAt": 1546.125,
-     "questionAt": 1546.125,
-     "end": 1564.751
+     "start": 1536.925,
+     "audioAt": 1539.55,
+     "questionAt": 1539.55,
+     "end": 1558.176
     },
     {
      "id": "n5f1-listen-09",
-     "start": 1564.751,
-     "audioAt": 1567.326,
-     "questionAt": 1567.326,
-     "end": 1588.451
+     "start": 1558.176,
+     "audioAt": 1560.751,
+     "questionAt": 1560.751,
+     "end": 1581.876
     },
     {
      "id": "n5f1-listen-10",
-     "start": 1588.451,
-     "audioAt": 1591.026,
-     "questionAt": 1591.026,
-     "end": 1610.076
+     "start": 1581.876,
+     "audioAt": 1584.451,
+     "questionAt": 1584.451,
+     "end": 1603.501
     },
     {
      "id": "n5f1-listen-11",
-     "start": 1610.076,
-     "audioAt": 1612.751,
-     "questionAt": 1612.751,
-     "end": 1631.651
+     "start": 1603.501,
+     "audioAt": 1606.176,
+     "questionAt": 1606.176,
+     "end": 1625.076
     }
    ],
-   "fingerprint": "4947e1b4d9c4be869384dd8e64c81e7375cb3eab566ff3fd104943a61443e096"
+   "fingerprint": "45681dacc9b32d1d56dd4a085feff65e700108fe4e3e15d7ac269a8196a18b4a"
   }
  },
  {
   "id": "model-n5-2",
   "level": "N5",
   "title": "Pengo JLPT-style Mock Exam N5-2",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -2004,202 +2197,280 @@
       "id": "n5t2-v01",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "先生 の よみかたは どれですか。",
+      "prompt": "たなかさんは日本語の先生です。「先生」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ぜんせい",
-       "せんせい",
        "せんぜい",
-       "せんせえ"
+       "せんせい",
+       "せんせ",
+       "せいせい"
       ],
       "answer": 1,
-      "explanation": "先生 is read せんせい (sensei), meaning teacher."
+      "explanation": "先生 is read せんせい.",
+      "target": {
+       "word": "先生",
+       "reading": "せんせい",
+       "dictionarySeq": "1387990",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-v02",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「今日」の よみかたは どれですか。",
+      "prompt": "今日はあついです。「今日」の読みかたをえらんでください。",
       "passage": null,
       "options": [
        "きょう",
        "きょ",
-       "きのう",
-       "あした"
+       "きゅう",
+       "きよう"
       ],
       "answer": 0,
-      "explanation": "今日 is read きょう (kyou), meaning today."
+      "explanation": "今日 is read きょう.",
+      "target": {
+       "word": "今日",
+       "reading": "きょう",
+       "dictionarySeq": "1579110",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-v03",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "友達 の よみかたは どれですか。",
+      "prompt": "あすの天気はどうですか。「天気」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ゆうだち",
-       "ともたち",
-       "ゆうたつ",
-       "ともだち"
+       "でんき",
+       "てんぎ",
+       "ていき",
+       "てんき"
       ],
       "answer": 3,
-      "explanation": "友達 is read ともだち (tomodachi), meaning friend."
+      "explanation": "天気 is read てんき.",
+      "target": {
+       "word": "天気",
+       "reading": "てんき",
+       "dictionarySeq": "1438690",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-v04",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "天気 の よみかたは どれですか。",
+      "prompt": "午前はいえにいます。「午前」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "てんけ",
-       "てんぎ",
-       "てんき",
-       "でんき"
+       "ごせん",
+       "ごぜい",
+       "ごぜん",
+       "こうぜん"
       ],
       "answer": 2,
-      "explanation": "天気 is read てんき (tenki), meaning weather."
+      "explanation": "午前 is read ごぜん.",
+      "target": {
+       "word": "午前",
+       "reading": "ごぜん",
+       "dictionarySeq": "1269060",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-v05",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "部屋 の よみかたは どれですか。",
+      "prompt": "午後は学校へ行きます。「午後」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "べや",
-       "へや",
-       "へいや",
-       "ぶや"
+       "ごこう",
+       "ごご",
+       "こうご",
+       "ごうご"
       ],
       "answer": 1,
-      "explanation": "部屋 is read へや (heya), meaning room."
+      "explanation": "午後 is read ごご.",
+      "target": {
+       "word": "午後",
+       "reading": "ごご",
+       "dictionarySeq": "1268990",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-016",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「午前」の読み方を選んでください。",
+      "prompt": "東に大きな山があります。「東」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "こうぜん",
-       "ごぜい",
-       "ごぜん",
-       "ごせん"
+       "にし",
+       "きた",
+       "ひがし",
+       "みなみ"
       ],
       "answer": 2,
-      "explanation": "午前 is read ごぜん."
+      "explanation": "東 is read ひがし.",
+      "target": {
+       "word": "東",
+       "reading": "ひがし",
+       "dictionarySeq": "1447440",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-017",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「午後」の読み方を選んでください。",
+      "prompt": "先週、友だちと会いました。「先週」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ごうご",
-       "こうご",
-       "ごご",
-       "ごこう"
+       "せんしゅ",
+       "せんじゅう",
+       "せんしゅう",
+       "せいしゅう"
       ],
       "answer": 2,
-      "explanation": "午後 is read ごご."
+      "explanation": "先週 is read せんしゅう.",
+      "target": {
+       "word": "先週",
+       "reading": "せんしゅう",
+       "dictionarySeq": "1387870",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-018",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「東」の読み方を選んでください。",
+      "prompt": "毎日、日本語をべんきょうします。「毎日」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "きた",
-       "ひがし",
-       "にし",
-       "みなみ"
+       "まいじつ",
+       "まいにち",
+       "まにち",
+       "まいじち"
       ],
       "answer": 1,
-      "explanation": "東 is read ひがし."
+      "explanation": "毎日 is read まいにち.",
+      "target": {
+       "word": "毎日",
+       "reading": "まいにち",
+       "dictionarySeq": "1524720",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-orth01",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「あたらしい」を漢字で書くと、どれですか。",
+      "prompt": "これはあたらしいかばんです。「あたらしい」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "薪しい",
-       "親しい",
-       "折しい",
+       "近しい",
+       "高しい",
+       "長しい",
        "新しい"
       ],
       "answer": 3,
-      "explanation": "あたらしい is written 新しい."
+      "explanation": "新しい is read あたらしい.",
+      "target": {
+       "word": "新しい",
+       "reading": "あたらしい",
+       "dictionarySeq": "1361490",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-019",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「くるま」を漢字で書くとどれですか。",
+      "prompt": "父はくるまで会社へ行きます。「くるま」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "東",
-       "重",
-       "申",
+       "日",
+       "目",
        "車"
       ],
       "answer": 3,
-      "explanation": "くるま in this context is written 車."
+      "explanation": "車 is read くるま.",
+      "target": {
+       "word": "車",
+       "reading": "くるま",
+       "dictionarySeq": "1323080",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-020",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「あめ」を漢字で書くとどれですか。",
+      "prompt": "今日はあめです。「あめ」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "雨",
-       "雲",
-       "雪",
-       "両"
+       "日",
+       "目",
+       "本"
       ],
       "answer": 0,
-      "explanation": "あめ in this context is written 雨."
+      "explanation": "雨 is read あめ.",
+      "target": {
+       "word": "雨",
+       "reading": "あめ",
+       "dictionarySeq": "1171900",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-021",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「そら」を漢字で書くとどれですか。",
+      "prompt": "そらがあおいです。「そら」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "空",
-       "室",
-       "究",
-       "穴"
+       "日",
+       "目",
+       "本"
       ],
       "answer": 0,
-      "explanation": "そら in this context is written 空."
+      "explanation": "空 is read そら.",
+      "target": {
+       "word": "空",
+       "reading": "そら",
+       "dictionarySeq": "1245290",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f2-v-022",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「みず」を漢字で書くとどれですか。",
+      "prompt": "みずを飲みます。「みず」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "木",
        "水",
-       "氷",
-       "永"
+       "日",
+       "目"
       ],
       "answer": 1,
-      "explanation": "みず in this context is written 水."
+      "explanation": "水 is read みず.",
+      "target": {
+       "word": "水",
+       "reading": "みず",
+       "dictionarySeq": "1371260",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t2-v06",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "のどが かわきました。＿＿＿を 飲みます。",
+      "prompt": "今日は暑いです。＿＿を飲みます。",
       "passage": null,
       "options": [
        "水",
@@ -2209,7 +2480,13 @@
       ],
       "answer": 0,
       "explanation": "When you are thirsty you drink water: 水 (みず). パン is eaten, not drunk.",
+      "target": {
+       "word": "水",
+       "dictionarySeq": "1371260",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
+       "暑い": "あつい",
        "傘": "かさ"
       }
      },
@@ -2227,6 +2504,11 @@
       ],
       "answer": 2,
       "explanation": "When it is cold you close the window: 窓 (まど).",
+      "target": {
+       "word": "窓",
+       "dictionarySeq": "1401400",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "寒い": "さむい",
        "閉め": "しめ",
@@ -2249,6 +2531,11 @@
       ],
       "answer": 0,
       "explanation": "You write a letter to a friend: 手紙 (てがみ).",
+      "target": {
+       "word": "手紙",
+       "dictionarySeq": "1327720",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "友達": "ともだち",
        "手紙": "てがみ",
@@ -2269,6 +2556,11 @@
       ],
       "answer": 0,
       "explanation": "You buy a stamp (切手, きって) at the post office and stick it on a letter.",
+      "target": {
+       "word": "切手",
+       "dictionarySeq": "1385070",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "郵便": "ゆうびん",
        "局": "きょく",
@@ -2293,6 +2585,11 @@
       ],
       "answer": 2,
       "explanation": "You take photos with a camera: カメラ.",
+      "target": {
+       "word": "カメラ",
+       "dictionarySeq": "1038350",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "写真": "しゃしん",
        "撮り": "とり",
@@ -2313,6 +2610,11 @@
       ],
       "answer": 3,
       "explanation": "The appropriate completion is 食べます.",
+      "target": {
+       "word": "食べる",
+       "dictionarySeq": "1358280",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "朝": "あさ",
        "卵": "たまご",
@@ -2324,7 +2626,7 @@
       "id": "n5f2-v-024",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "お金を出すために、＿＿へ行きます。",
+      "prompt": "お金がありません。＿＿へ行きます。",
       "passage": null,
       "options": [
        "玄関",
@@ -2334,6 +2636,11 @@
       ],
       "answer": 1,
       "explanation": "The appropriate completion is 銀行.",
+      "target": {
+       "word": "銀行",
+       "dictionarySeq": "1243490",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "玄関": "げんかん",
        "銀行": "ぎんこう",
@@ -2355,6 +2662,11 @@
       ],
       "answer": 3,
       "explanation": "大きい (おおきい, big) is closest to 小さくない, 'not small'.",
+      "target": {
+       "word": "大きい",
+       "dictionarySeq": "1588880",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "犬": "いぬ",
        "近い": "ちかい",
@@ -2377,6 +2689,11 @@
       ],
       "answer": 3,
       "explanation": "古い (ふるい, old) is closest to 新しくない, 'not new'.",
+      "target": {
+       "word": "古い",
+       "dictionarySeq": "1265070",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "家": "いえ",
        "近い": "ちかい",
@@ -2399,6 +2716,11 @@
       ],
       "answer": 2,
       "explanation": "難しい (むずかしい, difficult) is closest to 易しくない, 'not easy'.",
+      "target": {
+       "word": "難しい",
+       "dictionarySeq": "1460850",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "問題": "もんだい",
        "難しい": "むずかしい",
@@ -2424,6 +2746,11 @@
       ],
       "answer": 1,
       "explanation": "早く来る here means arriving early, i.e. at a time that is not late.",
+      "target": {
+       "word": "早い",
+       "dictionarySeq": "1404975",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "早く": "はやく",
        "近い": "ちかい",
@@ -2436,29 +2763,28 @@
       "id": "n5f2-v-025",
       "section": "vocabulary",
       "type": "paraphrase",
-      "prompt": "この部屋は明るいです。 同じ意味に最も近い文を選んでください。",
+      "prompt": "このへやは明るいです。同じいみの文はどれですか。",
       "passage": null,
       "options": [
-       "光がたくさん入ります。",
-       "人がたくさんいます。",
-       "風が強いです。",
-       "音がたくさんします。"
+       "このへやは暗くないです。",
+       "このへやは暗いです。",
+       "このへやは寒いです。",
+       "このへやは小さいです。"
       ],
       "answer": 0,
-      "explanation": "The appropriate completion is 光がたくさん入ります。.",
+      "explanation": "The appropriate meaning or use in this context is: このへやは暗くないです。",
+      "target": {
+       "word": "明るい",
+       "dictionarySeq": "1532350",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "部屋": "へや",
        "明るい": "あかるい",
        "同じ": "おなじ",
-       "意味": "いみ",
-       "最も": "もっとも",
-       "近い": "ちかい",
        "文": "ぶん",
-       "選ん": "えらん",
-       "光": "ひかり",
-       "風": "かぜ",
-       "強い": "つよい",
-       "音": "おと"
+       "暗く": "くらく",
+       "暗い": "くらい",
+       "寒い": "さむい"
       }
      }
     ]
@@ -2481,6 +2807,9 @@
       ],
       "answer": 3,
       "explanation": "を marks the direct object of 食べます: パンを食べます (X + を).",
+      "grammarRefs": [
+       "N5-033"
+      ],
       "furigana": {
        "毎朝": "まいあさ"
       }
@@ -2499,6 +2828,9 @@
       ],
       "answer": 0,
       "explanation": "In a question, the unknown subject takes が: 誰が来ましたか.",
+      "grammarRefs": [
+       "N5-034"
+      ],
       "furigana": {
        "誰": "だれ"
       }
@@ -2517,6 +2849,9 @@
       ],
       "answer": 3,
       "explanation": "も means 'also': the sister also speaks English (X + も).",
+      "grammarRefs": [
+       "N5-023"
+      ],
       "furigana": {
        "兄": "あに",
        "英語": "えいご",
@@ -2537,6 +2872,9 @@
       ],
       "answer": 3,
       "explanation": "から marks the source: a letter that came from a friend (X + から).",
+      "grammarRefs": [
+       "N5-028"
+      ],
       "furigana": {
        "手紙": "てがみ",
        "友達": "ともだち"
@@ -2556,6 +2894,9 @@
       ],
       "answer": 2,
       "explanation": "まで marks the end point of the span begun by から: 9時から5時まで.",
+      "grammarRefs": [
+       "N5-029"
+      ],
       "furigana": {
        "朝": "あさ",
        "夜": "よる",
@@ -2576,6 +2917,9 @@
       ],
       "answer": 1,
       "explanation": "の links a possessor to a noun: 田中さんの家 (X + の + Y).",
+      "grammarRefs": [
+       "N5-024"
+      ],
       "furigana": {
        "田中": "たなか",
        "家": "いえ"
@@ -2594,7 +2938,10 @@
        "どれ"
       ],
       "answer": 0,
-      "explanation": "この modifies a following noun: この本. これ cannot modify a noun."
+      "explanation": "この modifies a following noun: この本. これ cannot modify a noun.",
+      "grammarRefs": [
+       "N5-078"
+      ]
      },
      {
       "id": "n5t2-g08",
@@ -2610,6 +2957,9 @@
       ],
       "answer": 3,
       "explanation": "て-form + います shows an action in progress with an animate subject: 走っています.",
+      "grammarRefs": [
+       "N5-043"
+      ],
       "furigana": {
        "公園": "こうえん",
        "走っ": "はしっ"
@@ -2629,6 +2979,9 @@
       ],
       "answer": 0,
       "explanation": "な-adjective negative: 有名じゃありません, 'is not famous' (Noun/な-adj + じゃありません).",
+      "grammarRefs": [
+       "N5-013"
+      ],
       "furigana": {
        "有名": "ゆうめい"
       }
@@ -2637,120 +2990,129 @@
       "id": "n5t2-g13",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "わたしは ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "田中さんは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "靴を",
-       "デパートへ",
-       "買いに",
-       "行きました"
+       "今",
+       "新聞を",
+       "読んで",
+       "います"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: わたしは デパートへ靴を買いに行きました。 The third fragment (★) is 買いに。",
+      "explanation": "Correct assembly: 田中さんは今新聞を読んでいます。",
       "composition": {
-       "prefix": "わたしは ",
-       "suffix": "。",
+       "prefix": "田中さんは",
        "order": [
-        "デパートへ",
-        "靴を",
-        "買いに",
-        "行きました"
-       ]
+        "今",
+        "新聞を",
+        "読んで",
+        "います"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-043"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "靴": "くつ"
+       "田中": "たなか",
+       "選ん": "えらん"
       }
      },
      {
       "id": "n5t2-g14",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "これは ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "この本は＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "毎日",
-       "使っている",
-       "兄が",
-       "辞書"
+       "あの",
+       "かばんの",
+       "小さい",
+       "中です"
       ],
       "answer": 1,
-      "explanation": "Correct assembly: これは 兄が毎日使っている辞書です。 The third fragment (★) is 使っている。",
+      "explanation": "Correct assembly: この本はあの小さいかばんの中です。",
       "composition": {
-       "prefix": "これは ",
-       "suffix": "です。",
+       "prefix": "この本は",
        "order": [
-        "兄が",
-        "毎日",
-        "使っている",
-        "辞書"
-       ]
+        "あの",
+        "小さい",
+        "かばんの",
+        "中です"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-078",
+       "N5-jld-location-nouns-ue-shita"
+      ],
       "furigana": {
-       "選ん": "えらん",
-       "使っ": "つかっ",
-       "兄": "あに",
-       "辞書": "じしょ"
+       "選ん": "えらん"
       }
      },
      {
       "id": "model-n5-2-g-extra-16",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "【問題2-1】わたしは ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "きのうのテストは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "七時に",
-       "朝",
-       "起きて",
-       "学校へ行きます"
+       "あまり",
+       "むずかしく",
+       "ありません",
+       "でした"
       ],
       "answer": 2,
-      "explanation": "Correct assembly: わたしは 朝七時に起きて学校へ行きます。",
+      "explanation": "Correct assembly: きのうのテストはあまりむずかしくありませんでした。",
       "composition": {
-       "prefix": "わたしは ",
-       "suffix": "。",
+       "prefix": "きのうのテストは",
        "order": [
-        "朝",
-        "七時に",
-        "起きて",
-        "学校へ行きます"
-       ]
+        "あまり",
+        "むずかしく",
+        "ありません",
+        "でした"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-i-adjective-negative",
+       "N5-jld-i-adjective-past"
+      ],
       "furigana": {
-       "問題": "もんだい",
-       "選ん": "えらん",
-       "朝": "あさ",
-       "起き": "おき"
+       "選ん": "えらん"
       }
      },
      {
       "id": "model-n5-2-g-extra-17",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "【問題2-2】あの人は ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "このへやは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "先生",
-       "立っている",
-       "前に",
-       "駅の"
+       "とても",
+       "明るい",
+       "大きくて",
+       "です"
       ],
       "answer": 1,
-      "explanation": "Correct assembly: あの人は 駅の前に立っている先生です。",
+      "explanation": "Correct assembly: このへやはとても大きくて明るいです。",
       "composition": {
-       "prefix": "あの人は ",
-       "suffix": "です。",
+       "prefix": "このへやは",
        "order": [
-        "駅の",
-        "前に",
-        "立っている",
-        "先生"
-       ]
+        "とても",
+        "大きくて",
+        "明るい",
+        "です"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-i-adj-te-joining-kute",
+       "N5-016"
+      ],
       "furigana": {
-       "問題": "もんだい",
-       "選ん": "えらん"
+       "選ん": "えらん",
+       "明るい": "あかるい"
       }
      },
      {
@@ -2758,28 +3120,35 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【1】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしの 家の 近くに 新しい 店が できました。パンと 飲み物を 売っている 小さい 店です。朝 七時から 開いて【1】。\n昨日、学校へ 行く 前に、その 店に 入りました。パンを 二つと 牛乳を 一本【2】。パンは 一つ 百円でした。店の 人は とても 親切でした。\n今日は 友だちと その 店へ 行きます。友だちは コーヒーが 好きですから、コーヒーを 飲みたいと【3】。",
+      "passage": "家の近くに、小さい店があります。パンと飲み物の店です。店は朝七時から開いて【1】。\nきのう、わたしは学校へ行くとき、その店に入りました。パンを二つと牛乳を一本【2】。パンは一つ百円でした。牛乳は百五十円でした。店の中に小さいつくえといすもあります。そこで朝ごはんを食べました。\n今日は学校が休みです。午前中は家で日本語を勉強します。午後は友だちとその店へ行きます。わたしは今日はコーヒーを飲み【3】です。友だちはいつもお茶を飲みます。今日もお茶を飲みます。",
       "options": [
        "います",
-       "なります",
        "あります",
+       "です",
        "します"
       ],
       "answer": 0,
-      "explanation": "The surrounding text requires 「います」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「います」.",
+      "grammarRefs": [
+       "N5-043"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
        "家": "いえ",
        "近く": "ちかく",
        "飲み物": "のみもの",
-       "売っ": "うっ",
        "朝": "あさ",
        "開い": "ひらい",
-       "昨日": "きのう",
        "牛乳": "ぎゅうにゅう",
-       "親切": "しんせつ",
-       "好き": "すき"
+       "朝ごはん": "あさごはん",
+       "勉強": "べんきょう",
+       "茶": "ちゃ"
       }
      },
      {
@@ -2787,28 +3156,35 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【2】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしの 家の 近くに 新しい 店が できました。パンと 飲み物を 売っている 小さい 店です。朝 七時から 開いて【1】。\n昨日、学校へ 行く 前に、その 店に 入りました。パンを 二つと 牛乳を 一本【2】。パンは 一つ 百円でした。店の 人は とても 親切でした。\n今日は 友だちと その 店へ 行きます。友だちは コーヒーが 好きですから、コーヒーを 飲みたいと【3】。",
+      "passage": "家の近くに、小さい店があります。パンと飲み物の店です。店は朝七時から開いて【1】。\nきのう、わたしは学校へ行くとき、その店に入りました。パンを二つと牛乳を一本【2】。パンは一つ百円でした。牛乳は百五十円でした。店の中に小さいつくえといすもあります。そこで朝ごはんを食べました。\n今日は学校が休みです。午前中は家で日本語を勉強します。午後は友だちとその店へ行きます。わたしは今日はコーヒーを飲み【3】です。友だちはいつもお茶を飲みます。今日もお茶を飲みます。",
       "options": [
-       "買わないでください",
        "買います",
+       "買いましょう",
        "買いました",
-       "買いましょう"
+       "買ってください"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「買いました」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「買いました」.",
+      "grammarRefs": [
+       "N5-005"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
        "家": "いえ",
        "近く": "ちかく",
        "飲み物": "のみもの",
-       "売っ": "うっ",
        "朝": "あさ",
        "開い": "ひらい",
-       "昨日": "きのう",
        "牛乳": "ぎゅうにゅう",
-       "親切": "しんせつ",
-       "好き": "すき"
+       "朝ごはん": "あさごはん",
+       "勉強": "べんきょう",
+       "茶": "ちゃ"
       }
      },
      {
@@ -2816,29 +3192,35 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【3】に入るものとして最もよいものを選んでください。",
-      "passage": "わたしの 家の 近くに 新しい 店が できました。パンと 飲み物を 売っている 小さい 店です。朝 七時から 開いて【1】。\n昨日、学校へ 行く 前に、その 店に 入りました。パンを 二つと 牛乳を 一本【2】。パンは 一つ 百円でした。店の 人は とても 親切でした。\n今日は 友だちと その 店へ 行きます。友だちは コーヒーが 好きですから、コーヒーを 飲みたいと【3】。",
+      "passage": "家の近くに、小さい店があります。パンと飲み物の店です。店は朝七時から開いて【1】。\nきのう、わたしは学校へ行くとき、その店に入りました。パンを二つと牛乳を一本【2】。パンは一つ百円でした。牛乳は百五十円でした。店の中に小さいつくえといすもあります。そこで朝ごはんを食べました。\n今日は学校が休みです。午前中は家で日本語を勉強します。午後は友だちとその店へ行きます。わたしは今日はコーヒーを飲み【3】です。友だちはいつもお茶を飲みます。今日もお茶を飲みます。",
       "options": [
-       "教えてあります",
-       "言っています",
-       "話してあげます",
-       "聞こえます"
+       "た",
+       "たい",
+       "て",
+       "ない"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「言っています」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「たい」.",
+      "grammarRefs": [
+       "N5-051"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
        "家": "いえ",
        "近く": "ちかく",
        "飲み物": "のみもの",
-       "売っ": "うっ",
        "朝": "あさ",
        "開い": "ひらい",
-       "昨日": "きのう",
        "牛乳": "ぎゅうにゅう",
-       "親切": "しんせつ",
-       "好き": "すき",
-       "教え": "おしえ"
+       "朝ごはん": "あさごはん",
+       "勉強": "べんきょう",
+       "茶": "ちゃ"
       }
      }
     ]
@@ -2852,7 +3234,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "自分で 持って 来る ものは 何ですか。",
-      "passage": "明日の 遠足に ついて お知らせします。明日、8時半に 学校の 前に 集まって ください。バスで 山へ 行きます。昼御飯と 水は 自分で 持って 来て ください。雨の ときは、バスで 映画館へ 行きます。",
+      "passage": "みなさんへ。明日、バスで山へ行きます。八時半に学校の前に来てください。昼ごはんと水は自分で持って来てください。お金はいりません。山は少し寒いですから、上着も持って来てください。",
       "options": [
        "お金と 水",
        "昼御飯と 傘",
@@ -2866,12 +3248,10 @@
        "自分": "じぶん",
        "持っ": "もっ",
        "明日": "あす",
-       "遠足": "えんそく",
-       "知らせ": "しらせ",
-       "集まっ": "あつまっ",
+       "昼ごはん": "ひるごはん",
+       "寒い": "さむい",
+       "上着": "うわぎ",
        "昼御飯": "ひるごはん",
-       "映画": "えいが",
-       "館": "かん",
        "傘": "かさ",
        "帽子": "ぼうし"
       }
@@ -2881,24 +3261,21 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "すずきさんはいつ本を持って行きますか。",
-      "passage": "さとうさん、借りた本を返したいです。今日は図書館が休みなので、明日、学校へ持って行きます。昼休みに教室で会えますか。すずき",
+      "passage": "さとうさんへ。今日は本を返しません。としょかんは休みですから、明日、学校へ持って行きます。昼の休みに教室に来てください。わたしは十二時から一時までそこにいます。すずき",
       "options": [
-       "今日の昼休み",
-       "明日の昼休み",
+       "今日の昼の休み",
+       "明日の昼の休み",
        "来週の日曜日",
        "今日の夜"
       ],
       "answer": 1,
-      "explanation": "The passage supports this interpretation: 明日の昼休み。",
+      "explanation": "The passage supports this interpretation: 明日の昼の休み。",
       "passageId": "model-n5-2-short-reading-4",
       "furigana": {
        "持っ": "もっ",
-       "借り": "かり",
        "返し": "かえし",
-       "図書": "としょ",
-       "館": "かん",
        "明日": "あす",
-       "昼休み": "ひるやすみ",
+       "昼": "ひる",
        "教室": "きょうしつ",
        "日曜": "にちよう",
        "夜": "よる"
@@ -2909,7 +3286,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "今日はどうやって駅へ行きましたか。",
-      "passage": "わたしは毎朝、駅までバスで行きます。でも今日は天気がよかったので、歩きました。三十分かかりましたが、川の花がきれいでした。また歩きたいです。",
+      "passage": "わたしは毎朝、駅までバスで行きます。でも、今日は天気がよかったですから、歩きました。三十分かかりました。川の近くにきれいな花がたくさんありました。明日も歩きたいです。",
       "options": [
        "バスで",
        "自転車で",
@@ -2922,6 +3299,8 @@
       "furigana": {
        "毎朝": "まいあさ",
        "歩き": "あるき",
+       "近く": "ちかく",
+       "明日": "あす",
        "自転": "じてん",
        "歩い": "あるい"
       }
@@ -2931,7 +3310,7 @@
       "section": "reading",
       "type": "mid-reading",
       "prompt": "わたしは 誰と 京都へ 行きましたか。",
-      "passage": "先週、わたしは 家族と 京都へ 旅行に 行きました。土曜日の 朝、電車で 京都へ 行きました。午前中は 古い お寺を 見ました。昼御飯は 京都の そばを 食べました。とても 美味しかったです。午後は 川の 近くを 散歩しました。日曜日は 雨でしたから、ホテルで 本を 読みました。月曜日の 昼に 東京へ 帰りました。\n月曜日は 会社が 休みだったので、ゆっくり 帰ることが できました。帰る 前に、駅の お店で 母と お菓子を 買いました。家で 写真を 見ながら、お茶を 飲みました。また 天気が いい 日に 京都へ 行きたいです。\n東京へ 帰ってから、京都で 買った お菓子を 家族と 食べました。妹も 写真を 見て 喜びました。",
+      "passage": "先週、わたしは家族と京都へ旅行に行きました。土曜日の朝、電車で京都へ行きました。午前中は古いお寺を見ました。昼ごはんにそばを食べました。とてもおいしかったです。午後は川の近くを散歩しました。日曜日は雨でしたから、ホテルで本を読みました。\n月曜日は会社が休みでした。それで、月曜日の昼まで京都にいました。ゆっくり帰りました。駅の店で母とおかしを買いました。月曜日の午後、東京の家へ帰りました。家で妹と旅行の写真を見ました。妹もいっしょにおかしを食べました。京都はとてもいい町でした。また行きたいです。",
       "options": [
        "先生と",
        "家族と",
@@ -2949,23 +3328,18 @@
        "土曜": "どよう",
        "朝": "あさ",
        "寺": "てら",
-       "昼御飯": "ひるごはん",
-       "美味しかっ": "おいしかっ",
+       "昼ごはん": "ひるごはん",
        "近く": "ちかく",
        "散歩": "さんぽ",
        "日曜": "にちよう",
        "月曜": "げつよう",
        "昼": "ひる",
-       "東京": "とうきょう",
        "帰り": "かえり",
-       "帰る": "かえる",
-       "菓子": "かし",
+       "東京": "とうきょう",
        "家": "いえ",
-       "写真": "しゃしん",
-       "茶": "ちゃ",
-       "帰っ": "かえっ",
        "妹": "いもうと",
-       "喜び": "よろこび",
+       "写真": "しゃしん",
+       "町": "まち",
        "友達": "ともだち"
       }
      },
@@ -2973,8 +3347,8 @@
       "id": "n5t2-reading-extra",
       "section": "reading",
       "type": "mid-reading",
-      "prompt": "月曜日に ゆっくり 帰れたのは どうしてですか。",
-      "passage": "先週、わたしは 家族と 京都へ 旅行に 行きました。土曜日の 朝、電車で 京都へ 行きました。午前中は 古い お寺を 見ました。昼御飯は 京都の そばを 食べました。とても 美味しかったです。午後は 川の 近くを 散歩しました。日曜日は 雨でしたから、ホテルで 本を 読みました。月曜日の 昼に 東京へ 帰りました。\n月曜日は 会社が 休みだったので、ゆっくり 帰ることが できました。帰る 前に、駅の お店で 母と お菓子を 買いました。家で 写真を 見ながら、お茶を 飲みました。また 天気が いい 日に 京都へ 行きたいです。\n東京へ 帰ってから、京都で 買った お菓子を 家族と 食べました。妹も 写真を 見て 喜びました。",
+      "prompt": "月曜日にゆっくり帰りました。どうしてですか。",
+      "passage": "先週、わたしは家族と京都へ旅行に行きました。土曜日の朝、電車で京都へ行きました。午前中は古いお寺を見ました。昼ごはんにそばを食べました。とてもおいしかったです。午後は川の近くを散歩しました。日曜日は雨でしたから、ホテルで本を読みました。\n月曜日は会社が休みでした。それで、月曜日の昼まで京都にいました。ゆっくり帰りました。駅の店で母とおかしを買いました。月曜日の午後、東京の家へ帰りました。家で妹と旅行の写真を見ました。妹もいっしょにおかしを食べました。京都はとてもいい町でした。また行きたいです。",
       "options": [
        "会社が 休みだったから",
        "雨が 降ったから",
@@ -2986,29 +3360,23 @@
       "passageId": "model-n5-2-mid-reading-1",
       "furigana": {
        "月曜": "げつよう",
-       "帰れ": "かえれ",
+       "帰り": "かえり",
        "家族": "かぞく",
        "京都": "きょうと",
        "旅行": "りょこう",
        "土曜": "どよう",
        "朝": "あさ",
        "寺": "てら",
-       "昼御飯": "ひるごはん",
-       "美味しかっ": "おいしかっ",
+       "昼ごはん": "ひるごはん",
        "近く": "ちかく",
        "散歩": "さんぽ",
        "日曜": "にちよう",
        "昼": "ひる",
        "東京": "とうきょう",
-       "帰り": "かえり",
-       "帰る": "かえる",
-       "菓子": "かし",
        "家": "いえ",
-       "写真": "しゃしん",
-       "茶": "ちゃ",
-       "帰っ": "かえっ",
        "妹": "いもうと",
-       "喜び": "よろこび",
+       "写真": "しゃしん",
+       "町": "まち",
        "降っ": "ふっ"
       }
      },
@@ -3017,7 +3385,7 @@
       "section": "reading",
       "type": "information-search",
       "prompt": "大人は いくらですか。",
-      "passage": "プールからの おしらせです。プールは 火曜日から 日曜日まで、午前10時から 午後7時まで 開いて います。月曜日は 休みです。大人は 500円、子供は 200円です。プールでは 帽子を かぶって ください。\n水曜日の 午前中は、子供の 水泳教室が あります。その 時間は、大人も 子供も 教室に 入らない 人は 泳げません。午後一時からは、みんな 泳げます。プールに 入る 前に、シャワーを 浴びて ください。大きい 荷物は 入口の ロッカーに 入れて ください。食べ物は プールの 中で 食べないで ください。\nプールでは 走らないで ください。泳いだ あとは、水を 飲んで 少し 休んで ください。",
+      "passage": "プールのおしらせ\n火曜日から日曜日まで、午前十時から午後七時まで開いています。月曜日は休みです。大人は五百円、子どもは二百円です。\nプールではぼうしをかぶってください。まず、シャワーをあびてください。それから、プールに入ってください。入口の右にロッカーがあります。大きいかばんはその中に入れてください。\n水曜日の午前中は子どものクラスがあります。クラスの子どもだけ、プールに入ってください。午後一時からはみなさんの時間です。\nプールの中で走らないでください。食べ物も食べないでください。水は入口の近くで飲んでください。",
       "options": [
        "500円",
        "400円",
@@ -3032,17 +3400,10 @@
        "日曜": "にちよう",
        "開い": "ひらい",
        "月曜": "げつよう",
-       "子供": "こども",
-       "帽子": "ぼうし",
        "水曜": "すいよう",
-       "水泳": "すいえい",
-       "教室": "きょうしつ",
-       "泳げ": "およげ",
-       "浴び": "あび",
-       "荷物": "にもつ",
-       "食べ物": "たべもの",
        "走ら": "はしら",
-       "泳い": "およい"
+       "食べ物": "たべもの",
+       "近く": "ちかく"
       }
      }
     ]
@@ -3065,7 +3426,7 @@
       ],
       "answer": 2,
       "explanation": "They agree to go to the sea on Sunday and swim.",
-      "transcript": "男：今週の 日曜日、海へ 行きませんか。\n女：いいですね。泳ぎましょう。\n男：じゃ、日曜日の 9時に 駅で 会いましょう。\n女：日曜日は朝ご飯を食べてから出ますね。\n男：うん。海までは電車で一時間です。\n女：帰りは何時ですか。\n男：夕方、帰りましょう。お昼ご飯は向こうのお店で食べます。\n女：楽しみですね。",
+      "transcript": "男：今週の 日曜日、海へ 行きませんか。\n女：いいですね。泳ぎましょう。\n男：じゃ、日曜日の 9時に 駅で 会いましょう。\n女：日曜日は朝ご飯を食べてから出ますね。\n男：うん。海までは電車で一時間です。\n女：帰りは何時ですか。\n男：夕方、帰りましょう。お昼ご飯は向こうのお店で食べます。\n女：いいですね。",
       "audio": "assets/audio/model-tests/n5/t2-l09.mp3",
       "furigana": {
        "日曜": "にちよう",
@@ -3079,7 +3440,7 @@
       "id": "n5f2-listen-01",
       "section": "listening",
       "type": "task-understanding",
-      "prompt": "男の人は、何を運びますか。",
+      "prompt": "男の人は、何を持って行きますか。",
       "passage": null,
       "options": [
        "白い椅子を二つ",
@@ -3088,11 +3449,11 @@
        "黒い椅子と机"
       ],
       "answer": 1,
-      "transcript": "女：教室の椅子を運んでください。\n男：この四つですか。\n女：ええ。でも白い椅子はここで使います。黒い椅子を隣の教室へお願いします。\n男：黒いのは二つですね。\n女：はい。机は後で先生が運びますから、今は椅子だけでいいです。\n男：二つ一緒だと重いですね。\n女：二回に分けて運んでください。\n男：隣の教室はドアが閉まっていますね。\n女：鍵は開いていますよ。入っても大丈夫です。",
+      "transcript": "女：教室の椅子を持って行ってください。\n男：この四つですか。\n女：ええ。でも白い椅子はここで使います。黒い椅子を隣の教室へお願いします。\n男：黒いのは二つですね。\n女：はい。机は後で先生が持って行きますから、今は椅子だけでいいです。\n男：二つはいっしょに持ちません。重いですね。\n女：まず、一つ持って行ってください。それから、もう一つお願いします。\n男：隣の教室はドアが閉まっていますね。\n女：鍵は開いていますよ。入ってください。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-01.mp3",
       "explanation": "The conversation supports this answer: 黒い椅子を二つ",
       "furigana": {
-       "運び": "はこび",
+       "持っ": "もっ",
        "椅子": "いす",
        "黒い": "くろい",
        "机": "つくえ"
@@ -3111,7 +3472,7 @@
        "大きくて青い本"
       ],
       "answer": 2,
-      "transcript": "女：日本語の本を借りたいです。\n男：この本はどうですか。写真がたくさんありますよ。\n女：いいですね。でも、少し大きいです。小さい本はありますか。\n男：こちらは小さくて、写真もあります。\n女：じゃあ、それをお願いします。赤い本ですね。\n男：はい。\n男：何週間借りますか。\n女：来週の月曜日に返します。\n男：分かりました。名前をここに書いてください。\n女：はい。小さいので、学校にも持って行けますね。\n男：そうですね。どうぞ使ってください。",
+      "transcript": "女：日本語の本を借りたいです。\n男：この本はどうですか。写真がたくさんありますよ。\n女：いいですね。でも、少し大きいです。小さい本はありますか。\n男：こちらは小さくて、写真もあります。\n女：じゃあ、それをお願いします。赤い本ですね。\n男：はい。\n男：何週間借りますか。\n女：来週の月曜日に返します。\n男：分かりました。名前をここに書いてください。\n女：はい。小さいですから、学校にも持って行きます。\n男：そうですね。どうぞ使ってください。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-02.mp3",
       "explanation": "The conversation supports this answer: 小さくて赤い本",
       "furigana": {
@@ -3134,7 +3495,7 @@
        "郵便局の窓口"
       ],
       "answer": 0,
-      "transcript": "男：この手紙を出したいです。郵便局はどこですか。\n女：駅の前ですが、今日は休みですよ。\n男：そうですか。困りました。\n女：店の前の赤いポストに入れればいいですよ。切手はありますか。\n男：はい、あります。じゃあ、そこへ行きます。\n男：ポストは、道の右にありますか。\n女：ええ。店の入り口の横です。大きい赤いのですから、すぐ分かります。\n男：ありがとうございます。\n女：切手もあるなら、今日は郵便局へ行かなくても大丈夫ですね。",
+      "transcript": "男：この手紙を出したいです。郵便局はどこですか。\n女：駅の前ですが、今日は休みですよ。\n男：そうですか。困りました。\n女：店の前の赤いポストに入れてください。切手はありますか。\n男：はい、あります。じゃあ、そこへ行きます。\n男：ポストは、道の右にありますか。\n女：ええ。店の入り口の横です。大きい赤いのですから、すぐ分かります。\n男：ありがとうございます。\n女：切手はありますね。では、今日は郵便局は大丈夫ですね。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-03.mp3",
       "explanation": "The conversation supports this answer: 店の前のポスト",
       "furigana": {
@@ -3152,15 +3513,15 @@
       "prompt": "女の人は、どの電車に乗りますか。",
       "passage": null,
       "options": [
-       "三番ホームの青い電車",
-       "三番ホームの赤い電車",
-       "二番ホームの赤い電車",
-       "二番ホームの青い電車"
+       "三番の青い電車",
+       "三番の赤い電車",
+       "二番の赤い電車",
+       "二番の青い電車"
       ],
       "answer": 3,
-      "transcript": "女：田中さんの家へは、どの電車で行けばいいですか。\n男：二番のホームから乗ってください。\n女：赤い電車ですか。\n男：いいえ、赤い電車は途中で止まりません。青い電車に乗って、三つ目の駅で降りてください。\n女：青い電車ですね。ありがとうございます。\n女：降りる駅にお店はありますか。\n男：はい。駅の前にパン屋があります。田中さんの家は、その店の近くです。\n女：分かりました。パンを買ってから行きます。\n男：駅に着いたら、田中さんに電話してみてください。",
+      "transcript": "女：田中さんの家へは、どの電車で行きますか。\n男：二番の電車の所から乗ってください。\n女：赤い電車ですか。\n男：いいえ、赤い電車はその駅に止まりません。青い電車に乗って、三つ目の駅で降りてください。\n女：青い電車ですね。ありがとうございます。\n女：その駅の前にお店はありますか。\n男：はい。駅の前にパン屋があります。田中さんの家は、その店の近くです。\n女：分かりました。パンを買って行きます。\n男：駅に着いたら、田中さんに電話してください。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-04.mp3",
-      "explanation": "The conversation supports this answer: 二番ホームの青い電車",
+      "explanation": "Use the blue train at number two; the red train does not stop at the required station.",
       "furigana": {
        "乗り": "のり",
        "番": "ばん",
@@ -3181,7 +3542,7 @@
        "家へ帰る"
       ],
       "answer": 2,
-      "transcript": "女：お昼ご飯、食べに行きませんか。\n男：いいですね。でも、この仕事がまだ終わっていません。\n女：あとどのくらいですか。\n男：十分ぐらいです。終わってから行きましょう。\n女：分かりました。私は先に店の前で待っています。\n男：はい、すぐ行きます。\n女：店は会社の前のところでいいですか。\n男：はい。近いので、終わったらすぐに行けます。\n女：じゃあ、先に出ますね。\n男：お願いします。私の仕事は、あとこの紙を一枚書くだけです。",
+      "transcript": "女：お昼ご飯、食べに行きませんか。\n男：いいですね。でも、この仕事がまだ終わっていません。\n女：あとどのくらいですか。\n男：十分ぐらいです。まず、この仕事をします。それから行きましょう。\n女：分かりました。私は先に店の前で待っています。\n男：はい、すぐ行きます。\n女：店は会社の前のところでいいですか。\n男：はい。近いですから、すぐに行きます。\n女：じゃあ、先に出ますね。\n男：お願いします。私の仕事は、あと、この紙を一枚書きます。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-05.mp3",
       "explanation": "The conversation supports this answer: 仕事をする",
       "furigana": {
@@ -3204,7 +3565,7 @@
        "お弁当と傘"
       ],
       "answer": 0,
-      "transcript": "男：明日は雨ですが、遠足には行きます。\n女：お弁当と傘を持って行きますか。\n男：お弁当はいりません。みんなで店で食べます。雨ですから、山ではなく、博物館へ行きます。\n女：では、傘だけですね。お金はいりますか。\n男：昼ご飯のお金を持ってきてください。\n女：博物館は駅から近いですか。\n男：ええ。歩いて五分です。でも、雨ですから、傘を使います。\n女：分かりました。朝、学校に集まりますね。\n男：はい。お金を忘れないでください。",
+      "transcript": "男：明日は雨です。でも、学校の旅行には行きます。\n女：お弁当と傘を持って行きますか。\n男：お弁当はいりません。みんなで店で食べます。雨ですから、山には行きません。はくぶつかんへ行きます。\n女：では、傘だけですね。お金はいりますか。\n男：昼ご飯のお金を持ってきてください。\n女：はくぶつかんは駅から近いですか。\n男：ええ。歩いて五分です。でも、雨ですから、傘を使います。\n女：分かりました。朝、学校に来ますね。\n男：はい。お金を忘れないでください。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-06.mp3",
       "explanation": "The conversation supports this answer: 傘と昼ご飯のお金",
       "furigana": {
@@ -3228,7 +3589,7 @@
       ],
       "answer": 0,
       "explanation": "The forecast says tomorrow will be sunny and rain will not fall.",
-      "transcript": "アナウンス：明日の 天気を お知らせします。\nアナウンス：明日は 朝から 晴れます。午後は 少し 雲が ありますが、雨は 降りません。\nアナウンス：あさっては 雨が 降りますから、傘を 忘れないで ください。\nアナウンス：洗濯は明日がいいでしょう。風はあまり強くありません。昼間は暖かいですが、夜は少し寒くなります。出かける時は、上着を持って行ってください。\nアナウンス：明日の朝は、今日より少し暖かいでしょう。公園へ行くのにもいい一日になりそうです。ただし、あさってからは雨が続きます。明日の晴れている時間に、外の用事を済ませておくとよいでしょう。",
+      "transcript": "アナウンス：明日の 天気を お知らせします。\nアナウンス：明日は 朝から 晴れます。午後は 少し 雲が あります。でも、雨は 降りません。\nアナウンス：あさっては 雨が 降りますから、傘を 忘れないで ください。\nアナウンス：洗濯は明日がいいですね。風はあまり強くありません。昼は暖かいです。でも、夜は少し寒くなります。出かける時は、上着を持って行ってください。\nアナウンス：明日の朝は、今日より少し暖かいです。明日は、公園へも行きましょう。あさっては雨ですから、家にいましょう。",
       "audio": "assets/audio/model-tests/n5/t2-l01.mp3",
       "furigana": {
        "明日": "あす",
@@ -3252,7 +3613,7 @@
       ],
       "answer": 2,
       "explanation": "The woman orders soba.",
-      "transcript": "店員：いらっしゃいませ。何に しますか。\n女：そばを ください。それと、お茶も お願いします。\n店員：かしこまりました。少々 お待ち ください。\n店員：温かいそばでよろしいですか。\n女：はい。お茶も温かいのをお願いします。\n店員：ご飯はいかがですか。\n女：いいえ、いりません。そばだけでいいです。\n女：どのくらい待ちますか。\n店員：十分ぐらいです。\n女：分かりました。温かい食べ物が食べたかったので、楽しみです。\n店員：お茶は先にお持ちしますね。\n女：はい、ありがとうございます。",
+      "transcript": "店員：いらっしゃいませ。何に しますか。\n女：そばを ください。それと、お茶も お願いします。\n店員：かしこまりました。少し待ってください。\n店員：温かいそばでいいですか。\n女：はい。お茶も温かいお茶をお願いします。\n店員：ご飯はいかがですか。\n女：いいえ、いりません。そばだけでいいです。\n女：どのくらい待ちますか。\n店員：十分ぐらいです。\n女：分かりました。温かい食べ物が食べたかったですから、うれしいです。\n店員：お茶は先に持って来ますね。\n女：はい、ありがとうございます。",
       "audio": "assets/audio/model-tests/n5/t2-l02.mp3",
       "furigana": {
        "御飯": "ごはん"
@@ -3262,23 +3623,21 @@
       "id": "n5t2-l03",
       "section": "listening",
       "type": "point-understanding",
-      "prompt": "大阪へ 行く 電車は 何番線ですか。",
+      "prompt": "大阪の電車は、何番ですか。",
       "passage": null,
       "options": [
-       "4番線",
-       "3番線",
-       "2番線",
-       "1番線"
+       "4番",
+       "3番",
+       "2番",
+       "1番"
       ],
       "answer": 1,
       "explanation": "The station attendant says the Osaka train leaves from platform 3.",
-      "transcript": "男：すみません、大阪へ 行く 電車は 何番線ですか。\n駅員：3番線です。10時5分に 出ます。\n男：ありがとうございます。\n男：今、九時五十分ですね。まだ時間がありますね。\n駅員：はい。でも、ホームまでは少し歩きますよ。\n男：分かりました。こちらの階段でいいですか。\n駅員：はい、そうです。\n男：切符はこの電車に使えますか。\n駅員：はい、大丈夫です。大阪まで一時間ぐらいです。\n男：電車の中で食べてもいいですか。\n駅員：ええ。お店はホームにもありますよ。\n男：ありがとうございます。",
+      "transcript": "男：すみません、大阪へ 行く 電車は 何番ですか。\n駅員：三番です。10時5分に 出ます。\n男：ありがとうございます。\n男：今、九時五十分ですね。まだ時間がありますね。\n駅員：はい。でも、電車の所までは少し歩きますよ。\n男：分かりました。こちらの階段でいいですか。\n駅員：はい、そうです。\n男：この切符で大阪まで行きますね。\n駅員：はい、大丈夫です。大阪まで一時間ぐらいです。\n男：お店もありますか。\n駅員：ええ。お店は電車の所にもありますよ。\n男：ありがとうございます。",
       "audio": "assets/audio/model-tests/n5/t2-l03.mp3",
       "furigana": {
        "大阪": "おおさか",
        "番": "ばん",
-       "線": "せん",
-       "番線": "ばんせん",
        "1番": "いちばん"
       }
      },
@@ -3296,7 +3655,7 @@
       ],
       "answer": 1,
       "explanation": "The party starts at 2 p.m.; 1:30 is when they meet at the station.",
-      "transcript": "男：日曜日、田中さんの 誕生日パーティーが あります。\n女：何時からですか。\n男：午後2時からです。1時半に 駅で 会いましょう。\n女：田中さんの家は、駅から近いですか。\n男：歩いて十分ぐらいです。駅でケーキを買ってから行きましょう。\n女：いいですね。じゃあ、約束の時間に行きます。\n女：プレゼントも持って行きたいです。\n男：いいですね。私は花を買います。\n女：じゃあ、私は本にします。\n男：田中さんは本が好きですから、喜びますよ。\n女：では、駅で会ってから、一緒に家へ行きましょう。",
+      "transcript": "男：日曜日、田中さんの 誕生日パーティーが あります。\n女：何時からですか。\n男：午後2時からです。1時半に 駅で 会いましょう。\n女：田中さんの家は、駅から近いですか。\n男：歩いて十分ぐらいです。駅でおかしを買って行きましょう。\n女：いいですね。じゃあ、その時間に行きます。\n女：プレゼントも持って行きたいです。\n男：いいですね。私は花を買います。\n女：じゃあ、私は本を買います。\n男：田中さんは本が好きですから、うれしいですね。\n女：では、駅で会って、一緒に家へ行きましょう。",
       "audio": "assets/audio/model-tests/n5/t2-l04.mp3",
       "furigana": {
        "誕生": "たんじょう"
@@ -3316,7 +3675,7 @@
       ],
       "answer": 0,
       "explanation": "The teacher announces a kanji test tomorrow.",
-      "transcript": "先生：みなさん、明日 漢字の テストが あります。\n学生：先生、何ページまでですか。\n先生：教科書の 30ページから 35ページまでです。よく 練習して ください。\n学生：ひらがなも書きますか。\n先生：いいえ、漢字だけです。今日は家で教科書を読んで、ノートに書いてみてください。\n学生：分かりました。明日、教科書も持って来ますか。\n先生：はい、お願いします。\n学生：テストは難しいですか。\n先生：教科書にある漢字ですから、よく見ておいてください。\n学生：読むだけではなく、書くテストですね。\n先生：そうです。鉛筆と消しゴムを忘れないようにしてください。",
+      "transcript": "先生：みなさん、明日 漢字の テストが あります。\n学生：先生、何ページまでですか。\n先生：教科書の 30ページから 35ページまでです。よく 練習して ください。\n学生：ひらがなも書きますか。\n先生：いいえ、漢字だけです。今日は家で教科書を読んで、ノートに書いてください。\n学生：分かりました。明日、教科書も持って来ますか。\n先生：はい、お願いします。\n学生：テストは難しいですか。\n先生：教科書の漢字ですから、よく読んでください。\n学生：読みますね。書きますか。\n先生：そうです。鉛筆と消しゴムを忘れないでください。",
       "audio": "assets/audio/model-tests/n5/t2-l05.mp3",
       "furigana": {
        "明日": "あす",
@@ -3338,7 +3697,7 @@
       ],
       "answer": 1,
       "explanation": "The woman asks for the shirt in blue and then buys it.",
-      "transcript": "店員：いらっしゃいませ。\n女：この シャツ、青は ありますか。\n店員：はい、あります。こちらです。\n女：じゃ、これを ください。\n店員：大きさはこちらでいいですか。\n女：はい。ちょうどいいです。赤もきれいですが、今日は青だけ買います。\n店員：かしこまりました。袋に入れますね。\n女：お願いします。\n女：このシャツは、家で洗えますか。\n店員：はい。水で洗ってください。\n女：分かりました。学校に着ていきたいです。\n店員：いい色ですね。\n女：ええ。青い服が好きで、かばんも同じ色なんです。",
+      "transcript": "店員：いらっしゃいませ。\n女：この シャツ、青は ありますか。\n店員：はい、あります。こちらです。\n女：じゃ、これを ください。\n店員：この大きさでいいですか。\n女：はい。ちょうどいいです。赤もきれいです。でも、今日は青だけ買います。\n店員：かしこまりました。袋に入れますね。\n女：お願いします。\n女：このシャツは、家で洗いますか。\n店員：はい。水で洗ってください。\n女：分かりました。学校に着ていきたいです。\n店員：いい色ですね。\n女：ええ。青い服はきれいです。かばんも同じ色です。",
       "audio": "assets/audio/model-tests/n5/t2-l06.mp3",
       "furigana": {
        "何色": "なにいろ",
@@ -3353,14 +3712,14 @@
       "type": "verbal-expression",
       "prompt": "絵を見て、Ｂが言う言葉を選んでください。",
       "passage": null,
-      "transcript": "男：女の人は暑いので、窓を開けたいです。部屋の人に何と言いますか。",
+      "transcript": "アナウンス：女の人は暑いです。窓の近くに男の人がいます。女の人は男の人に何と言いますか。",
       "options": [
-       "窓を開けてもいいですか。",
+       "窓を開けてください。",
        "窓は開けたくありません。",
-       "窓を閉めてあります。"
+       "窓を閉めました。"
       ],
       "answer": 0,
-      "explanation": "Select the utterance appropriate to B’s intention in the picture: 窓を開けてもいいですか。",
+      "explanation": "窓を開けてください is a polite request to the person beside the window.",
       "audio": "assets/audio/model-tests/n5/n5t2-verbal01.mp3",
       "illustration": "assets/model-tests/scene-2.svg",
       "illustrationAlt": "B points to a closed window while speaking to A.",
@@ -3385,7 +3744,7 @@
        "待っていて、どういたしまして。"
       ],
       "answer": 1,
-      "transcript": "アナウンス：時計の下で待っていた友達と、遅れて来た人。約束の時間に遅れました。友達に何と言いますか。",
+      "transcript": "アナウンス：友だちは駅で待っています。あなたは遅く来ました。友だちに何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-12.mp3",
       "explanation": "The conversation supports this answer: 遅くなって、ごめんなさい。",
       "illustration": "assets/model-tests/situation-late.svg",
@@ -3412,7 +3771,7 @@
        "すみません、写真を見せてあげます。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：観光地でカメラを差し出す旅行者と、通りかかった人。写真を撮ってもらいたいです。何と言いますか。",
+      "transcript": "アナウンス：カメラがあります。あなたと友だちの写真がほしいです。前の人に何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-13.mp3",
       "explanation": "The conversation supports this answer: すみません、写真を撮ってください。",
       "illustration": "assets/model-tests/situation-photo.svg",
@@ -3439,7 +3798,7 @@
        "すみません、傘を落としましたよ。"
       ],
       "answer": 2,
-      "transcript": "アナウンス：落とした傘に気づかず歩く人と、傘を拾った人。前の人が傘を落としました。知らせたいです。何と言いますか。",
+      "transcript": "アナウンス：前の人はかさを落としました。その人に何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-14.mp3",
       "explanation": "The conversation supports this answer: すみません、傘を落としましたよ。",
       "illustration": "assets/model-tests/situation-lost.svg",
@@ -3467,7 +3826,7 @@
        "もっと大きい声で話してください。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：図書館で話している二人と、静かにしてほしい人。ここは図書館です。話している人に何と言いますか。",
+      "transcript": "アナウンス：ここはとしょかんです。二人が大きい声で話しています。二人に何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-15.mp3",
       "explanation": "The conversation supports this answer: もう少し静かにしてください。",
       "illustration": "assets/model-tests/situation-quiet.svg",
@@ -3494,7 +3853,7 @@
       ],
       "answer": 0,
       "explanation": "The speaker asks permission to sit; ええ、どうぞ grants permission.",
-      "transcript": "女：ここに座ってもいいですか。",
+      "transcript": "女：ここ、いいですか。",
       "audio": "assets/audio/model-tests/n5/n5t2-quick01.mp3",
       "furigana": {
        "返事": "へんじ",
@@ -3604,7 +3963,7 @@
        "ええ、貸してください。"
       ],
       "answer": 0,
-      "transcript": "女：このペン、借りてもいいですか。",
+      "transcript": "女：このペンを貸してください。",
       "audio": "assets/audio/model-tests/n5/n5f2-listen-11.mp3",
       "explanation": "The conversation supports this answer: ええ、使ってください。",
       "furigana": {
@@ -3620,7 +3979,7 @@
   ],
   "format": "full-length",
   "listeningAudio": {
-   "duration": 1667.476,
+   "duration": 1648.951,
    "segments": [
     {
      "audio": "assets/audio/model-tests/directions/general.mp3",
@@ -3640,252 +3999,252 @@
     {
      "audio": "assets/audio/model-tests/n5/t2-l09.mp3",
      "start": 99.125,
-     "end": 137.175
+     "end": 136.875
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 152.175,
-     "end": 153.7
+     "start": 151.875,
+     "end": 153.4
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-01.mp3",
-     "start": 169.7,
-     "end": 215.475
+     "start": 169.4,
+     "end": 217.775
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 230.475,
-     "end": 232.1
+     "start": 232.775,
+     "end": 234.4
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-02.mp3",
-     "start": 248.1,
-     "end": 298.0
+     "start": 250.4,
+     "end": 300.325
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 313.0,
-     "end": 314.575
+     "start": 315.325,
+     "end": 316.9
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-03.mp3",
-     "start": 330.575,
-     "end": 377.825
+     "start": 332.9,
+     "end": 379.825
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 392.825,
-     "end": 394.4
+     "start": 394.825,
+     "end": 396.4
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-04.mp3",
-     "start": 410.4,
-     "end": 461.775
+     "start": 412.4,
+     "end": 464.0
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 476.775,
-     "end": 478.45
+     "start": 479.0,
+     "end": 480.675
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-05.mp3",
-     "start": 494.45,
-     "end": 543.125
+     "start": 496.675,
+     "end": 546.35
     },
     {
      "audio": "assets/audio/model-tests/directions/number-7.mp3",
-     "start": 558.125,
-     "end": 559.85
+     "start": 561.35,
+     "end": 563.075
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-06.mp3",
-     "start": 575.85,
-     "end": 625.825
+     "start": 579.075,
+     "end": 630.15
     },
     {
      "audio": "assets/audio/model-tests/directions/point-understanding.mp3",
-     "start": 640.825,
-     "end": 677.7
+     "start": 645.15,
+     "end": 682.025
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 680.7,
-     "end": 682.325
+     "start": 685.025,
+     "end": 686.65
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l01.mp3",
-     "start": 703.325,
-     "end": 762.3
+     "start": 707.65,
+     "end": 758.6
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 777.3,
-     "end": 778.825
+     "start": 773.6,
+     "end": 775.125
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l02.mp3",
-     "start": 799.825,
-     "end": 852.525
+     "start": 796.125,
+     "end": 848.65
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 867.525,
-     "end": 869.15
+     "start": 863.65,
+     "end": 865.275
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l03.mp3",
-     "start": 890.15,
-     "end": 944.176
+     "start": 886.275,
+     "end": 940.25
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 959.176,
-     "end": 960.751
+     "start": 955.25,
+     "end": 956.825
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l04.mp3",
-     "start": 981.751,
-     "end": 1034.751
+     "start": 977.825,
+     "end": 1029.775
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1049.751,
-     "end": 1051.326
+     "start": 1044.775,
+     "end": 1046.35
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l05.mp3",
-     "start": 1072.326,
-     "end": 1128.126
+     "start": 1067.35,
+     "end": 1120.2
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1143.126,
-     "end": 1144.801
+     "start": 1135.2,
+     "end": 1136.875
     },
     {
      "audio": "assets/audio/model-tests/n5/t2-l06.mp3",
-     "start": 1165.801,
-     "end": 1220.151
+     "start": 1157.875,
+     "end": 1211.875
     },
     {
      "audio": "assets/audio/model-tests/directions/verbal-expression.mp3",
-     "start": 1235.151,
-     "end": 1272.701
+     "start": 1226.875,
+     "end": 1264.425
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1275.701,
-     "end": 1277.326
+     "start": 1267.425,
+     "end": 1269.05
     },
     {
      "audio": "assets/audio/model-tests/n5/n5t2-verbal01.mp3",
-     "start": 1285.326,
-     "end": 1304.826
+     "start": 1277.05,
+     "end": 1299.876
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1313.826,
-     "end": 1315.351
+     "start": 1308.876,
+     "end": 1310.401
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-12.mp3",
-     "start": 1323.351,
-     "end": 1347.726
+     "start": 1318.401,
+     "end": 1339.926
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1356.726,
-     "end": 1358.351
+     "start": 1348.926,
+     "end": 1350.551
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-13.mp3",
-     "start": 1366.351,
-     "end": 1392.376
+     "start": 1358.551,
+     "end": 1382.851
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1401.376,
-     "end": 1402.951
+     "start": 1391.851,
+     "end": 1393.426
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-14.mp3",
-     "start": 1410.951,
-     "end": 1437.776
+     "start": 1401.426,
+     "end": 1422.601
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1446.776,
-     "end": 1448.351
+     "start": 1431.601,
+     "end": 1433.176
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-15.mp3",
-     "start": 1456.351,
-     "end": 1482.476
+     "start": 1441.176,
+     "end": 1464.876
     },
     {
      "audio": "assets/audio/model-tests/directions/quick-response.mp3",
-     "start": 1491.476,
-     "end": 1531.026
+     "start": 1473.876,
+     "end": 1513.426
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1534.026,
-     "end": 1535.651
+     "start": 1516.426,
+     "end": 1518.051
     },
     {
      "audio": "assets/audio/model-tests/n5/n5t2-quick01.mp3",
-     "start": 1536.651,
-     "end": 1550.426
+     "start": 1519.051,
+     "end": 1532.101
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1556.426,
-     "end": 1557.951
+     "start": 1538.101,
+     "end": 1539.626
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-07.mp3",
-     "start": 1558.951,
-     "end": 1572.701
+     "start": 1540.626,
+     "end": 1554.376
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1578.701,
-     "end": 1580.326
+     "start": 1560.376,
+     "end": 1562.001
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-08.mp3",
-     "start": 1581.326,
-     "end": 1595.651
+     "start": 1563.001,
+     "end": 1577.326
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1601.651,
-     "end": 1603.226
+     "start": 1583.326,
+     "end": 1584.901
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-09.mp3",
-     "start": 1604.226,
-     "end": 1616.951
+     "start": 1585.901,
+     "end": 1598.626
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1622.951,
-     "end": 1624.526
+     "start": 1604.626,
+     "end": 1606.201
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-10.mp3",
-     "start": 1625.526,
-     "end": 1638.876
+     "start": 1607.201,
+     "end": 1620.551
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1644.876,
-     "end": 1646.551
+     "start": 1626.551,
+     "end": 1628.226
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f2-listen-11.mp3",
-     "start": 1647.551,
-     "end": 1661.476
+     "start": 1629.226,
+     "end": 1642.951
     }
    ],
    "cues": [
@@ -3893,179 +4252,179 @@
      "id": "n5t2-l09",
      "start": 81.5,
      "audioAt": 99.125,
-     "questionAt": 133.25,
-     "end": 152.175
+     "questionAt": 132.95,
+     "end": 151.875
     },
     {
      "id": "n5f2-listen-01",
-     "start": 152.175,
-     "audioAt": 169.7,
-     "questionAt": 211.325,
-     "end": 230.475
+     "start": 151.875,
+     "audioAt": 169.4,
+     "questionAt": 213.4,
+     "end": 232.775
     },
     {
      "id": "n5f2-listen-02",
-     "start": 230.475,
-     "audioAt": 248.1,
-     "questionAt": 293.85,
-     "end": 313.0
+     "start": 232.775,
+     "audioAt": 250.4,
+     "questionAt": 296.175,
+     "end": 315.325
     },
     {
      "id": "n5f2-listen-03",
-     "start": 313.0,
-     "audioAt": 330.575,
-     "questionAt": 373.9,
-     "end": 392.825
+     "start": 315.325,
+     "audioAt": 332.9,
+     "questionAt": 375.9,
+     "end": 394.825
     },
     {
      "id": "n5f2-listen-04",
-     "start": 392.825,
-     "audioAt": 410.4,
-     "questionAt": 457.4,
-     "end": 476.775
+     "start": 394.825,
+     "audioAt": 412.4,
+     "questionAt": 459.625,
+     "end": 479.0
     },
     {
      "id": "n5f2-listen-05",
-     "start": 476.775,
-     "audioAt": 494.45,
-     "questionAt": 538.925,
-     "end": 558.125
+     "start": 479.0,
+     "audioAt": 496.675,
+     "questionAt": 542.15,
+     "end": 561.35
     },
     {
      "id": "n5f2-listen-06",
-     "start": 558.125,
-     "audioAt": 575.85,
-     "questionAt": 621.525,
-     "end": 640.825
+     "start": 561.35,
+     "audioAt": 579.075,
+     "questionAt": 625.85,
+     "end": 645.15
     },
     {
      "id": "n5t2-l01",
-     "start": 680.7,
-     "audioAt": 703.325,
-     "questionAt": 759.275,
-     "end": 777.3
+     "start": 685.025,
+     "audioAt": 707.65,
+     "questionAt": 755.575,
+     "end": 773.6
     },
     {
      "id": "n5t2-l02",
-     "start": 777.3,
-     "audioAt": 799.825,
-     "questionAt": 848.7,
-     "end": 867.525
+     "start": 773.6,
+     "audioAt": 796.125,
+     "questionAt": 844.825,
+     "end": 863.65
     },
     {
      "id": "n5t2-l03",
-     "start": 867.525,
-     "audioAt": 890.15,
-     "questionAt": 939.55,
-     "end": 959.176
+     "start": 863.65,
+     "audioAt": 886.275,
+     "questionAt": 936.175,
+     "end": 955.25
     },
     {
      "id": "n5t2-l04",
-     "start": 959.176,
-     "audioAt": 981.751,
-     "questionAt": 1030.851,
-     "end": 1049.751
+     "start": 955.25,
+     "audioAt": 977.825,
+     "questionAt": 1025.875,
+     "end": 1044.775
     },
     {
      "id": "n5t2-l05",
-     "start": 1049.751,
-     "audioAt": 1072.326,
-     "questionAt": 1124.676,
-     "end": 1143.126
+     "start": 1044.775,
+     "audioAt": 1067.35,
+     "questionAt": 1116.75,
+     "end": 1135.2
     },
     {
      "id": "n5t2-l06",
-     "start": 1143.126,
-     "audioAt": 1165.801,
-     "questionAt": 1215.351,
-     "end": 1235.151
+     "start": 1135.2,
+     "audioAt": 1157.875,
+     "questionAt": 1207.075,
+     "end": 1226.875
     },
     {
      "id": "n5t2-verbal01",
-     "start": 1275.701,
-     "audioAt": 1285.326,
-     "questionAt": 1285.326,
-     "end": 1313.826
+     "start": 1267.425,
+     "audioAt": 1277.05,
+     "questionAt": 1288.475,
+     "end": 1308.876
     },
     {
      "id": "n5f2-listen-12",
-     "start": 1313.826,
-     "audioAt": 1323.351,
-     "questionAt": 1323.351,
-     "end": 1356.726
+     "start": 1308.876,
+     "audioAt": 1318.401,
+     "questionAt": 1327.826,
+     "end": 1348.926
     },
     {
      "id": "n5f2-listen-13",
-     "start": 1356.726,
-     "audioAt": 1366.351,
-     "questionAt": 1366.351,
-     "end": 1401.376
+     "start": 1348.926,
+     "audioAt": 1358.551,
+     "questionAt": 1368.476,
+     "end": 1391.851
     },
     {
      "id": "n5f2-listen-14",
-     "start": 1401.376,
-     "audioAt": 1410.951,
-     "questionAt": 1410.951,
-     "end": 1446.776
+     "start": 1391.851,
+     "audioAt": 1401.426,
+     "questionAt": 1408.576,
+     "end": 1431.601
     },
     {
      "id": "n5f2-listen-15",
-     "start": 1446.776,
-     "audioAt": 1456.351,
-     "questionAt": 1456.351,
-     "end": 1491.476
+     "start": 1431.601,
+     "audioAt": 1441.176,
+     "questionAt": 1450.526,
+     "end": 1473.876
     },
     {
      "id": "n5t2-quick01",
-     "start": 1534.026,
-     "audioAt": 1536.651,
-     "questionAt": 1536.651,
-     "end": 1556.426
+     "start": 1516.426,
+     "audioAt": 1519.051,
+     "questionAt": 1522.176,
+     "end": 1538.101
     },
     {
      "id": "n5f2-listen-07",
-     "start": 1556.426,
-     "audioAt": 1558.951,
-     "questionAt": 1558.951,
-     "end": 1578.701
+     "start": 1538.101,
+     "audioAt": 1540.626,
+     "questionAt": 1540.626,
+     "end": 1560.376
     },
     {
      "id": "n5f2-listen-08",
-     "start": 1578.701,
-     "audioAt": 1581.326,
-     "questionAt": 1581.326,
-     "end": 1601.651
+     "start": 1560.376,
+     "audioAt": 1563.001,
+     "questionAt": 1563.001,
+     "end": 1583.326
     },
     {
      "id": "n5f2-listen-09",
-     "start": 1601.651,
-     "audioAt": 1604.226,
-     "questionAt": 1604.226,
-     "end": 1622.951
+     "start": 1583.326,
+     "audioAt": 1585.901,
+     "questionAt": 1585.901,
+     "end": 1604.626
     },
     {
      "id": "n5f2-listen-10",
-     "start": 1622.951,
-     "audioAt": 1625.526,
-     "questionAt": 1625.526,
-     "end": 1644.876
+     "start": 1604.626,
+     "audioAt": 1607.201,
+     "questionAt": 1607.201,
+     "end": 1626.551
     },
     {
      "id": "n5f2-listen-11",
-     "start": 1644.876,
-     "audioAt": 1647.551,
-     "questionAt": 1647.551,
-     "end": 1667.476
+     "start": 1626.551,
+     "audioAt": 1629.226,
+     "questionAt": 1632.926,
+     "end": 1648.951
     }
    ],
-   "fingerprint": "335bf730f8c5b6e6675f5ccbaf67bc3e64100e7618f5fe9127440b53d15a83ab"
+   "fingerprint": "ca2b0153b51842cd0131dde601fbcb16aadeb51148622963db2bf1ccff306c86"
   }
  },
  {
   "id": "model-n5-3",
   "level": "N5",
   "title": "Pengo JLPT-style Mock Exam N5-3",
-  "version": 3,
+  "version": 4,
   "sections": [
    {
     "id": "vocabulary",
@@ -4075,82 +4434,49 @@
       "id": "n5t3-v01",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "病院 の よみかたは どれですか。",
+      "prompt": "会社へ行きます。「会社」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "びょうえん",
-       "びょういん",
-       "へいきん",
-       "びょいん"
+       "がいしゃ",
+       "かいしゃ",
+       "かいじゃ",
+       "かいしょ"
       ],
       "answer": 1,
-      "explanation": "病院 is read びょういん (byouin), meaning hospital."
+      "explanation": "会社 is read かいしゃ.",
+      "target": {
+       "word": "会社",
+       "reading": "かいしゃ",
+       "dictionarySeq": "1198550",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t3-v02",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "銀行 の よみかたは どれですか。",
+      "prompt": "いえの南に川があります。「南」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "ぎんごう",
-       "きんこう",
-       "ぎんきょう",
-       "ぎんこう"
+       "きた",
+       "にし",
+       "ひがし",
+       "みなみ"
       ],
       "answer": 3,
-      "explanation": "銀行 is read ぎんこう (ginkou), meaning bank."
+      "explanation": "南 is read みなみ.",
+      "target": {
+       "word": "南",
+       "reading": "みなみ",
+       "dictionarySeq": "1459870",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t3-v03",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "映画 の よみかたは どれですか。",
-      "passage": null,
-      "options": [
-       "えいか",
-       "えいがく",
-       "えが",
-       "えいが"
-      ],
-      "answer": 3,
-      "explanation": "映画 is read えいが (eiga), meaning movie."
-     },
-     {
-      "id": "n5t3-v04",
-      "section": "vocabulary",
-      "type": "kanji-reading",
-      "prompt": "会社 の よみかたは どれですか。",
-      "passage": null,
-      "options": [
-       "かいしょ",
-       "がいしゃ",
-       "かいさ",
-       "かいしゃ"
-      ],
-      "answer": 3,
-      "explanation": "会社 is read かいしゃ (kaisha), meaning company."
-     },
-     {
-      "id": "n5t3-v05",
-      "section": "vocabulary",
-      "type": "kanji-reading",
-      "prompt": "自転車 の よみかたは どれですか。",
-      "passage": null,
-      "options": [
-       "しでんしゃ",
-       "じてんしゃ",
-       "じでんしゃ",
-       "じてんちゃ"
-      ],
-      "answer": 1,
-      "explanation": "自転車 is read じてんしゃ (jitensha), meaning bicycle."
-     },
-     {
-      "id": "n5f3-v-016",
-      "section": "vocabulary",
-      "type": "kanji-reading",
-      "prompt": "「南」の読み方を選んでください。",
+      "prompt": "西にこうえんがあります。「西」の読みかたをえらんでください。",
       "passage": null,
       "options": [
        "ひがし",
@@ -4158,119 +4484,230 @@
        "みなみ",
        "にし"
       ],
+      "answer": 3,
+      "explanation": "西 is read にし.",
+      "target": {
+       "word": "西",
+       "reading": "にし",
+       "dictionarySeq": "1380840",
+       "inventoryLevel": "N5"
+      }
+     },
+     {
+      "id": "n5t3-v04",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "駅の北に店があります。「北」の読みかたをえらんでください。",
+      "passage": null,
+      "options": [
+       "にし",
+       "ひがし",
+       "みなみ",
+       "きた"
+      ],
+      "answer": 3,
+      "explanation": "北 is read きた.",
+      "target": {
+       "word": "北",
+       "reading": "きた",
+       "dictionarySeq": "1520670",
+       "inventoryLevel": "N5"
+      }
+     },
+     {
+      "id": "n5t3-v05",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "来年、日本へ行きたいです。「来年」の読みかたをえらんでください。",
+      "passage": null,
+      "options": [
+       "らいなん",
+       "らいねん",
+       "らんねん",
+       "らいにん"
+      ],
+      "answer": 1,
+      "explanation": "来年 is read らいねん.",
+      "target": {
+       "word": "来年",
+       "reading": "らいねん",
+       "dictionarySeq": "1548220",
+       "inventoryLevel": "N5"
+      }
+     },
+     {
+      "id": "n5f3-v-016",
+      "section": "vocabulary",
+      "type": "kanji-reading",
+      "prompt": "外国のえいがを見ます。「外国」の読みかたをえらんでください。",
+      "passage": null,
+      "options": [
+       "かいこく",
+       "がいごく",
+       "がいこく",
+       "がっこく"
+      ],
       "answer": 2,
-      "explanation": "南 is read みなみ."
+      "explanation": "外国 is read がいこく.",
+      "target": {
+       "word": "外国",
+       "reading": "がいこく",
+       "dictionarySeq": "1203620",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-017",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「西」の読み方を選んでください。",
+      "prompt": "今日は一人で来ました。「一人」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "きた",
-       "みなみ",
-       "にし",
-       "ひがし"
+       "ひたり",
+       "ひつり",
+       "ひとり",
+       "ひとる"
       ],
       "answer": 2,
-      "explanation": "西 is read にし."
+      "explanation": "一人 is read ひとり.",
+      "target": {
+       "word": "一人",
+       "reading": "ひとり",
+       "dictionarySeq": "1576150",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-018",
       "section": "vocabulary",
       "type": "kanji-reading",
-      "prompt": "「北」の読み方を選んでください。",
+      "prompt": "二人でごはんを食べます。「二人」の読みかたをえらんでください。",
       "passage": null,
       "options": [
-       "きた",
-       "みなみ",
-       "にし",
-       "ひがし"
+       "ふたり",
+       "ふとり",
+       "ふたる",
+       "ふだり"
       ],
       "answer": 0,
-      "explanation": "北 is read きた."
+      "explanation": "二人 is read ふたり.",
+      "target": {
+       "word": "二人",
+       "reading": "ふたり",
+       "dictionarySeq": "1582670",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t3-orth01",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「かいもの」を漢字で書くと、どれですか。",
+      "prompt": "パンをはんぶん食べました。「はんぶん」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "員い物",
-       "負い物",
-       "買い物",
-       "貝い物"
+       "来分",
+       "半今",
+       "半分",
+       "半八"
       ],
       "answer": 2,
-      "explanation": "かいもの is written 買い物."
+      "explanation": "半分 is read はんぶん.",
+      "target": {
+       "word": "半分",
+       "reading": "はんぶん",
+       "dictionarySeq": "1479890",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-019",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「はな」を漢字で書くとどれですか。",
+      "prompt": "あかいはなを買いました。「はな」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "花",
-       "茶",
-       "草",
-       "化"
+       "日",
+       "目",
+       "本"
       ],
       "answer": 0,
-      "explanation": "はな in this context is written 花."
+      "explanation": "花 is read はな.",
+      "target": {
+       "word": "花",
+       "reading": "はな",
+       "dictionarySeq": "1194500",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-020",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「き」を漢字で書くとどれですか。",
+      "prompt": "にわに大きなきがあります。「き」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "木",
-       "未",
        "本",
-       "休"
+       "休",
+       "日"
       ],
       "answer": 0,
-      "explanation": "き in this context is written 木."
+      "explanation": "木 is read き.",
+      "target": {
+       "word": "木",
+       "reading": "き",
+       "dictionarySeq": "1534520",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-021",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「いぬ」を漢字で書くとどれですか。",
+      "prompt": "このパンはひゃく円です。「ひゃく」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
-       "大",
-       "天",
-       "太",
-       "犬"
+       "白",
+       "日",
+       "目",
+       "百"
       ],
       "answer": 3,
-      "explanation": "いぬ in this context is written 犬."
+      "explanation": "百 is read ひゃく.",
+      "target": {
+       "word": "百",
+       "reading": "ひゃく",
+       "dictionarySeq": "1488000",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5f3-v-022",
       "section": "vocabulary",
       "type": "orthography",
-      "prompt": "「さかな」を漢字で書くとどれですか。",
+      "prompt": "さかなを食べます。「さかな」をかんじで書くと、どれですか。",
       "passage": null,
       "options": [
        "魚",
-       "黒",
-       "角",
-       "鳥"
+       "日",
+       "目",
+       "本"
       ],
       "answer": 0,
-      "explanation": "さかな in this context is written 魚."
+      "explanation": "魚 is read さかな.",
+      "target": {
+       "word": "魚",
+       "reading": "さかな",
+       "dictionarySeq": "1578010",
+       "inventoryLevel": "N5"
+      }
      },
      {
       "id": "n5t3-v06",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "友達から ＿＿＿を もらいました。部屋に かざると、いい 匂いが します。",
+      "prompt": "春です。公園に赤い＿＿がたくさんあります。",
       "passage": null,
       "options": [
        "切符",
@@ -4280,10 +4717,15 @@
       ],
       "answer": 1,
       "explanation": "Flowers (花) are displayed in a room and smell nice; a clock, ticket and umbrella have no scent.",
+      "target": {
+       "word": "花",
+       "dictionarySeq": "1194500",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "友達": "ともだち",
-       "部屋": "へや",
-       "匂い": "におい",
+       "春": "はる",
+       "公園": "こうえん",
+       "赤い": "あかい",
        "切符": "きっぷ",
        "傘": "かさ",
        "時計": "とけい"
@@ -4303,6 +4745,11 @@
       ],
       "answer": 0,
       "explanation": "You use a pencil (鉛筆, えんぴつ) to write characters.",
+      "target": {
+       "word": "鉛筆",
+       "dictionarySeq": "1178590",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "机": "つくえ",
        "字": "じ",
@@ -4317,7 +4764,7 @@
       "id": "n5t3-v08",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "コーヒーに ＿＿＿を 入れます。甘く なります。",
+      "prompt": "この＿＿は白くて甘いです。コーヒーに入れます。",
       "passage": null,
       "options": [
        "砂糖",
@@ -4327,8 +4774,13 @@
       ],
       "answer": 0,
       "explanation": "Sugar (砂糖) makes coffee sweet; salt would make it salty and water/tea would not sweeten it.",
+      "target": {
+       "word": "砂糖",
+       "dictionarySeq": "1291600",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "甘く": "あまく",
+       "甘い": "あまい",
        "砂糖": "さとう",
        "塩": "しお",
        "茶": "ちゃ"
@@ -4338,7 +4790,7 @@
       "id": "n5t3-v09",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "朝御飯の あと、＿＿＿を みがきます。",
+      "prompt": "毎朝、＿＿をみがきます。",
       "passage": null,
       "options": [
        "手",
@@ -4348,8 +4800,13 @@
       ],
       "answer": 1,
       "explanation": "After a meal you brush your teeth: 歯 (は) を みがきます. 顔/手 are washed (洗う) and 髪 is not 磨く.",
+      "target": {
+       "word": "歯",
+       "dictionarySeq": "1313000",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "朝御飯": "あさごはん",
+       "毎朝": "まいあさ",
        "歯": "は",
        "髪": "かみ",
        "顔": "かお"
@@ -4359,7 +4816,7 @@
       "id": "n5t3-v10",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "＿＿＿に 乗ります。運転手さんが 運転しますから、自分で 運転しません。町の中を 走ります。",
+      "prompt": "駅から家まで、＿＿に乗ります。小さい車です。お金を渡します。",
       "passage": null,
       "options": [
        "飛行機",
@@ -4369,12 +4826,15 @@
       ],
       "answer": 2,
       "explanation": "A taxi (タクシー) has a driver (運転手) who drives for you; you ride a bicycle yourself.",
+      "target": {
+       "word": "タクシー",
+       "dictionarySeq": "1076190",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
+       "家": "いえ",
        "乗り": "のり",
-       "運転": "うんてん",
-       "自分": "じぶん",
-       "町": "まち",
-       "走り": "はしり",
+       "渡し": "わたし",
        "飛行": "ひこう",
        "機": "き",
        "船": "ふね",
@@ -4395,6 +4855,11 @@
       ],
       "answer": 2,
       "explanation": "The appropriate completion is 水.",
+      "target": {
+       "word": "水",
+       "dictionarySeq": "1371260",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "洗っ": "あらっ",
        "石": "いし",
@@ -4406,7 +4871,7 @@
       "id": "n5f3-v-024",
       "section": "vocabulary",
       "type": "context",
-      "prompt": "日曜日は会社が＿＿なので、家で休みます。",
+      "prompt": "日曜日は会社が＿＿ですから、家で休みます。",
       "passage": null,
       "options": [
        "辞書",
@@ -4416,6 +4881,11 @@
       ],
       "answer": 1,
       "explanation": "The appropriate completion is 休み.",
+      "target": {
+       "word": "休み",
+       "dictionarySeq": "1227500",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "日曜": "にちよう",
        "家": "いえ",
@@ -4438,6 +4908,11 @@
       ],
       "answer": 3,
       "explanation": "広い (ひろい, wide/spacious) is closest to 狭くない, 'not narrow'.",
+      "target": {
+       "word": "広い",
+       "dictionarySeq": "1278410",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
        "公園": "こうえん",
        "広い": "ひろい",
@@ -4452,104 +4927,108 @@
       "id": "n5t3-v12",
       "section": "vocabulary",
       "type": "paraphrase",
-      "prompt": "今日は とても 暑いです。いちばん 近い 意味は どれですか。",
+      "prompt": "このかばんには本がたくさんあります。同じいみの文はどれですか。",
       "passage": null,
       "options": [
-       "寒いです",
-       "涼しいです",
-       "冷たいです",
-       "気温が とても 高いです"
+       "このかばんには本が少ないです。",
+       "このかばんには本がありません。",
+       "このかばんには本が一つだけあります。",
+       "このかばんには本が多いです。"
       ],
       "answer": 3,
-      "explanation": "とても暑い means the temperature is very high: 気温がとても高いです.",
+      "explanation": "The appropriate meaning or use in this context is: このかばんには本が多いです。",
+      "target": {
+       "word": "沢山",
+       "dictionarySeq": "1415870",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "暑い": "あつい",
-       "近い": "ちかい",
-       "意味": "いみ",
-       "寒い": "さむい",
-       "涼しい": "すずしい",
-       "冷たい": "つめたい",
-       "気温": "きおん"
+       "同じ": "おなじ",
+       "文": "ぶん"
       }
      },
      {
       "id": "n5t3-v13",
       "section": "vocabulary",
       "type": "paraphrase",
-      "prompt": "今日は 涼しいです。いちばん 近い 意味は どれですか。",
+      "prompt": "あの人は有名です。同じいみに近いものはどれですか。",
       "passage": null,
       "options": [
-       "暑くなくて 気持ちいいです",
-       "暑いです",
-       "冷たいです",
-       "寒いです"
+       "あの人の名前は、みんなが知っています。",
+       "あの人の名前を、みんなが忘れました。",
+       "あの人の名前は、わたしだけが知っています。",
+       "あの人は、この町にいません。"
       ],
       "answer": 0,
-      "explanation": "涼しい is pleasantly cool: not hot and comfortable (暑くなくて気持ちいい).",
+      "explanation": "有名 means well known: many people know the person’s name.",
+      "target": {
+       "word": "有名",
+       "dictionarySeq": "1541620",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "涼しい": "すずしい",
+       "有名": "ゆうめい",
+       "同じ": "おなじ",
        "近い": "ちかい",
-       "意味": "いみ",
-       "暑く": "あつく",
-       "気持ち": "きもち",
-       "暑い": "あつい",
-       "冷たい": "つめたい",
-       "寒い": "さむい"
+       "知っ": "しっ",
+       "忘れ": "わすれ",
+       "町": "まち"
       }
      },
      {
       "id": "n5t3-v14",
       "section": "vocabulary",
       "type": "paraphrase",
-      "prompt": "祖父は とても 元気です。いちばん 近い 意味は どれですか。",
+      "prompt": "おじいさんは元気です。同じいみに近い文はどれですか。",
       "passage": null,
       "options": [
-       "疲れています",
-       "体の 調子が とても いいです",
-       "病気です",
-       "眠いです"
+       "おじいさんは病気です。",
+       "おじいさんは病気ではありません。",
+       "おじいさんは忙しくてねていません。",
+       "おじいさんはあした病院へ行きます。"
       ],
       "answer": 1,
-      "explanation": "元気 here means in very good physical condition: 体の調子がとてもいいです.",
+      "explanation": "The appropriate meaning or use in this context is: おじいさんは病気ではありません。",
+      "target": {
+       "word": "元気",
+       "dictionarySeq": "1260720",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "祖父": "そふ",
        "元気": "げんき",
+       "同じ": "おなじ",
        "近い": "ちかい",
-       "意味": "いみ",
-       "疲れ": "つかれ",
-       "体": "からだ",
-       "調子": "ちょうし",
+       "文": "ぶん",
        "病気": "びょうき",
-       "眠い": "ねむい"
+       "忙しく": "いそがしく",
+       "病院": "びょういん"
       }
      },
      {
       "id": "n5f3-v-025",
       "section": "vocabulary",
       "type": "paraphrase",
-      "prompt": "この箱は軽いです。 同じ意味に最も近い文を選んでください。",
+      "prompt": "このはこは軽いです。同じいみの文はどれですか。",
       "passage": null,
       "options": [
-       "とても重いです。",
-       "高い所にあります。",
-       "持つのが大変ではありません。",
-       "中に人がいます。"
+       "このはこはとても重いです。",
+       "このはこは大きくありません。",
+       "このはこは重くないです。",
+       "このはこは新しくありません。"
       ],
       "answer": 2,
-      "explanation": "The appropriate completion is 持つのが大変ではありません。.",
+      "explanation": "The appropriate meaning or use in this context is: このはこは重くないです。",
+      "target": {
+       "word": "軽い",
+       "dictionarySeq": "1252560",
+       "inventoryLevel": "N5"
+      },
       "furigana": {
-       "箱": "はこ",
        "軽い": "かるい",
        "同じ": "おなじ",
-       "意味": "いみ",
-       "最も": "もっとも",
-       "近い": "ちかい",
        "文": "ぶん",
-       "選ん": "えらん",
        "重い": "おもい",
-       "所": "ところ",
-       "持つ": "もつ",
-       "大変": "たいへん"
+       "重く": "おもく"
       }
      }
     ]
@@ -4572,6 +5051,9 @@
       ],
       "answer": 3,
       "explanation": "へ marks direction of movement with 行きます. に is not offered, and を/が/は cannot mark the destination here.",
+      "grammarRefs": [
+       "N5-030"
+      ],
       "furigana": {
        "明日": "あす",
        "東京": "とうきょう"
@@ -4591,6 +5073,9 @@
       ],
       "answer": 2,
       "explanation": "で marks the place where an action (読む) happens: 図書館で読みます.",
+      "grammarRefs": [
+       "N5-032"
+      ],
       "furigana": {
        "図書": "としょ",
        "館": "かん"
@@ -4610,6 +5095,9 @@
       ],
       "answer": 0,
       "explanation": "と lists items completely; だけ and 'there is nothing else' rule out や, which implies unlisted items also exist.",
+      "grammarRefs": [
+       "N5-036"
+      ],
       "furigana": {
        "他": "た"
       }
@@ -4628,6 +5116,9 @@
       ],
       "answer": 1,
       "explanation": "を marks the route traversed with movement verbs: 道を歩きます.",
+      "grammarRefs": [
+       "N5-033"
+      ],
       "furigana": {
        "毎朝": "まいあさ",
        "歩き": "あるき"
@@ -4637,39 +5128,43 @@
       "id": "n5t3-g05",
       "section": "grammar",
       "type": "sentence-grammar",
-      "prompt": "日曜日は 掃除を したり、洗濯を ＿＿＿ します。",
+      "prompt": "きのうは天気がよかったです。公園を＿＿。",
       "passage": null,
       "options": [
-       "する",
-       "して",
-       "したり",
-       "した"
+       "歩きます",
+       "歩きません",
+       "歩きました",
+       "歩きましょう"
       ],
       "answer": 2,
-      "explanation": "たり…たり lists sample activities in parallel: 掃除をしたり、洗濯をしたりします.",
+      "explanation": "きのう marks a completed past action: 歩きました.",
+      "grammarRefs": [
+       "N5-005"
+      ],
       "furigana": {
-       "日曜": "にちよう",
-       "掃除": "そうじ",
-       "洗濯": "せんたく"
+       "公園": "こうえん",
+       "歩き": "あるき"
       }
      },
      {
       "id": "n5t3-g06",
       "section": "grammar",
       "type": "sentence-grammar",
-      "prompt": "ここで 写真を 撮って ＿＿＿ですか。",
+      "prompt": "お昼です。これからいっしょにごはんを食べ＿＿。",
       "passage": null,
       "options": [
-       "たい",
-       "もいい",
-       "はいけません",
-       "ください"
+       "ました",
+       "ましょう",
+       "ませんでした",
+       "ていました"
       ],
       "answer": 1,
-      "explanation": "て-form + もいいですか asks permission: 撮ってもいいですか.",
+      "explanation": "これから and いっしょに introduce an invitation: 食べましょう.",
+      "grammarRefs": [
+       "N5-049"
+      ],
       "furigana": {
-       "写真": "しゃしん",
-       "撮っ": "とっ"
+       "昼": "ひる"
       }
      },
      {
@@ -4686,6 +5181,9 @@
       ],
       "answer": 3,
       "explanation": "昨日 forces the past form of the い-adjective: 易しかったです.",
+      "grammarRefs": [
+       "N5-jld-i-adjective-past"
+      ],
       "furigana": {
        "昨日": "きのう",
        "易し": "やさし",
@@ -4708,6 +5206,9 @@
       ],
       "answer": 0,
       "explanation": "昨日 forces a past form, and the negative past is 行きませんでした.",
+      "grammarRefs": [
+       "N5-006"
+      ],
       "furigana": {
        "昨日": "きのう"
       }
@@ -4716,139 +5217,152 @@
       "id": "n5t3-g09",
       "section": "grammar",
       "type": "sentence-grammar",
-      "prompt": "わたしは ＿＿＿ 映画を 見ます。週に 3回 見ます。",
+      "prompt": "月曜日も火曜日も勉強します。＿＿日、日本語を勉強します。",
       "passage": null,
       "options": [
-       "よく",
-       "あまり",
-       "少し",
-       "全然"
+       "毎",
+       "前",
+       "先",
+       "来"
       ],
       "answer": 0,
-      "explanation": "よく means 'often' and fits 3 times a week; あまり/全然 require a negative verb, and 少し does not describe frequency here.",
+      "explanation": "毎日 means every day.",
+      "grammarRefs": [
+       "N5-jld-mai-every-prefix"
+      ],
       "furigana": {
-       "映画": "えいが",
-       "回": "かい",
-       "全然": "ぜんぜん"
+       "月曜": "げつよう",
+       "火曜": "かよう",
+       "勉強": "べんきょう"
       }
      },
      {
       "id": "n5t3-g13",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "昨日は ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "ねこは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "行きました",
-       "買い物に",
-       "スーパーへ",
-       "母と"
+       "あの",
+       "つくえの",
+       "大きい",
+       "下にいます"
       ],
       "answer": 1,
-      "explanation": "Correct assembly: 昨日は 母とスーパーへ買い物に行きました。 The third fragment (★) is 買い物に。",
+      "explanation": "Correct assembly: ねこはあの大きいつくえの下にいます。",
       "composition": {
-       "prefix": "昨日は ",
-       "suffix": "。",
+       "prefix": "ねこは",
        "order": [
-        "母と",
-        "スーパーへ",
-        "買い物に",
-        "行きました"
-       ]
+        "あの",
+        "大きい",
+        "つくえの",
+        "下にいます"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-location-nouns-ue-shita",
+       "N5-042"
+      ],
       "furigana": {
-       "昨日": "きのう",
-       "選ん": "えらん",
-       "買い物": "かいもの"
+       "選ん": "えらん"
       }
      },
      {
       "id": "n5t3-g14",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "この部屋には ＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
+      "prompt": "わたしは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "上に",
-       "あります",
-       "机の",
-       "本が"
+       "毎日",
+       "日本語を",
+       "います",
+       "勉強して"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: この部屋には 机の上に本があります。 The third fragment (★) is 本が。",
+      "explanation": "Correct assembly: わたしは毎日日本語を勉強しています。",
       "composition": {
-       "prefix": "この部屋には ",
-       "suffix": "。",
+       "prefix": "わたしは",
        "order": [
-        "机の",
-        "上に",
-        "本が",
-        "あります"
-       ]
+        "毎日",
+        "日本語を",
+        "勉強して",
+        "います"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-043"
+      ],
       "furigana": {
-       "部屋": "へや",
        "選ん": "えらん",
-       "机": "つくえ"
+       "勉強": "べんきょう"
       }
      },
      {
       "id": "model-n5-3-g-extra-16",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "【問題3-1】あの人は ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "このかばんは＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "立っている",
-       "駅の",
-       "先生",
-       "前に"
+       "ありません",
+       "田中さんの",
+       "では",
+       "か"
       ],
       "answer": 0,
-      "explanation": "Correct assembly: あの人は 駅の前に立っている先生です。",
+      "explanation": "Correct assembly: このかばんは田中さんのではありませんか。",
       "composition": {
-       "prefix": "あの人は ",
-       "suffix": "です。",
+       "prefix": "このかばんは",
        "order": [
-        "駅の",
-        "前に",
-        "立っている",
-        "先生"
-       ]
+        "田中さんの",
+        "では",
+        "ありません",
+        "か"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-dewa-arimasen-negative-polite-copula",
+       "N5-027"
+      ],
       "furigana": {
-       "問題": "もんだい",
-       "選ん": "えらん"
+       "選ん": "えらん",
+       "田中": "たなか"
       }
      },
      {
       "id": "model-n5-3-g-extra-17",
       "section": "grammar",
       "type": "sentence-composition",
-      "prompt": "【問題3-2】これは ＿＿ ＿＿ ★ ＿＿です。\n★に入るものを選んでください。",
+      "prompt": "今日は＿＿ ＿＿ ★ ＿＿。\n★に入るものを選んでください。",
       "passage": null,
       "options": [
-       "本",
-       "父が",
-       "昨日",
-       "買った"
+       "きのう",
+       "より",
+       "です",
+       "暑い"
       ],
       "answer": 3,
-      "explanation": "Correct assembly: これは 父が昨日買った本です。",
+      "explanation": "Correct assembly: 今日はきのうより暑いです。",
       "composition": {
-       "prefix": "これは ",
-       "suffix": "です。",
+       "prefix": "今日は",
        "order": [
-        "父が",
-        "昨日",
-        "買った",
-        "本"
-       ]
+        "きのう",
+        "より",
+        "暑い",
+        "です"
+       ],
+       "suffix": "。"
       },
+      "grammarRefs": [
+       "N5-jld-hou-ga-comparative"
+      ],
       "furigana": {
-       "問題": "もんだい",
        "選ん": "えらん",
-       "昨日": "きのう"
+       "暑い": "あつい"
       }
      },
      {
@@ -4856,31 +5370,37 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【1】に入るものとして最もよいものを選んでください。",
-      "passage": "先週、友だちの 山田さんの 家へ 行きました。山田さんの 家は 駅から 近いです。わたしは 駅で 電車を【1】、五分 歩きました。\n山田さんは 料理が 上手です。昼ごはんに カレーを 作って【2】。とても おいしかったです。ごはんの 後で、二人で 写真を 見ました。\n山田さんは 来月 引っ越します。新しい 家は 今の 家より 大きいですが、駅からは【3】なります。",
+      "passage": "先週の土曜日、友だちの山田さんの家へ行きました。山田さんの家は駅から近いです。わたしは駅で電車を【1】、五分歩きました。\n山田さんは料理が上手です。昼ごはんにカレーを【2】。わたしはカレーをたくさん食べました。とてもおいしかったです。三時まで山田さんと話しました。写真もたくさん見ました。\n山田さんは来月、新しい家に住みます。新しい家は大きいです。駅からは遠いです。山田さんは車がありません。新しい家から駅へは、バス【3】行きます。バスで二十分です。駅から会社までは電車で三十分です。",
       "options": [
-       "待ってから",
-       "降りてから",
-       "乗る前に",
-       "乗ってから"
+       "降ります",
+       "降りて",
+       "降りました",
+       "降りません"
       ],
       "answer": 1,
-      "explanation": "The surrounding text requires 「降りてから」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「降りて」.",
+      "grammarRefs": [
+       "N5-009"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
+       "土曜": "どよう",
        "山田": "やまだ",
        "家": "いえ",
        "近い": "ちかい",
        "歩き": "あるき",
        "料理": "りょうり",
        "昼ごはん": "ひるごはん",
-       "作っ": "つくっ",
        "写真": "しゃしん",
-       "引っ越し": "ひっこし",
-       "待っ": "まっ",
-       "降り": "おり",
-       "乗る": "のる",
-       "乗っ": "のっ"
+       "住み": "すみ",
+       "遠い": "とおい",
+       "降り": "おり"
       }
      },
      {
@@ -4888,27 +5408,38 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【2】に入るものとして最もよいものを選んでください。",
-      "passage": "先週、友だちの 山田さんの 家へ 行きました。山田さんの 家は 駅から 近いです。わたしは 駅で 電車を【1】、五分 歩きました。\n山田さんは 料理が 上手です。昼ごはんに カレーを 作って【2】。とても おいしかったです。ごはんの 後で、二人で 写真を 見ました。\n山田さんは 来月 引っ越します。新しい 家は 今の 家より 大きいですが、駅からは【3】なります。",
+      "passage": "先週の土曜日、友だちの山田さんの家へ行きました。山田さんの家は駅から近いです。わたしは駅で電車を【1】、五分歩きました。\n山田さんは料理が上手です。昼ごはんにカレーを【2】。わたしはカレーをたくさん食べました。とてもおいしかったです。三時まで山田さんと話しました。写真もたくさん見ました。\n山田さんは来月、新しい家に住みます。新しい家は大きいです。駅からは遠いです。山田さんは車がありません。新しい家から駅へは、バス【3】行きます。バスで二十分です。駅から会社までは電車で三十分です。",
       "options": [
-       "もらいました",
-       "あげました",
-       "くれました",
-       "ありました"
+       "作ります",
+       "作りません",
+       "作りました",
+       "作ってください"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「くれました」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「作りました」.",
+      "grammarRefs": [
+       "N5-005"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
+       "土曜": "どよう",
        "山田": "やまだ",
        "家": "いえ",
        "近い": "ちかい",
        "歩き": "あるき",
        "料理": "りょうり",
        "昼ごはん": "ひるごはん",
-       "作っ": "つくっ",
        "写真": "しゃしん",
-       "引っ越し": "ひっこし"
+       "住み": "すみ",
+       "遠い": "とおい",
+       "作り": "つくり",
+       "作っ": "つくっ"
       }
      },
      {
@@ -4916,30 +5447,36 @@
       "section": "grammar",
       "type": "text-grammar",
       "prompt": "【3】に入るものとして最もよいものを選んでください。",
-      "passage": "先週、友だちの 山田さんの 家へ 行きました。山田さんの 家は 駅から 近いです。わたしは 駅で 電車を【1】、五分 歩きました。\n山田さんは 料理が 上手です。昼ごはんに カレーを 作って【2】。とても おいしかったです。ごはんの 後で、二人で 写真を 見ました。\n山田さんは 来月 引っ越します。新しい 家は 今の 家より 大きいですが、駅からは【3】なります。",
+      "passage": "先週の土曜日、友だちの山田さんの家へ行きました。山田さんの家は駅から近いです。わたしは駅で電車を【1】、五分歩きました。\n山田さんは料理が上手です。昼ごはんにカレーを【2】。わたしはカレーをたくさん食べました。とてもおいしかったです。三時まで山田さんと話しました。写真もたくさん見ました。\n山田さんは来月、新しい家に住みます。新しい家は大きいです。駅からは遠いです。山田さんは車がありません。新しい家から駅へは、バス【3】行きます。バスで二十分です。駅から会社までは電車で三十分です。",
       "options": [
-       "遠い",
-       "遠くて",
-       "遠く",
-       "遠かった"
+       "を",
+       "に",
+       "で",
+       "が"
       ],
       "answer": 2,
-      "explanation": "The surrounding text requires 「遠く」. The form agrees with the subject, tense and connective in this paragraph.",
+      "explanation": "The tense, particle or connection required here is 「で」.",
+      "grammarRefs": [
+       "N5-032"
+      ],
+      "languageFocus": {
+       "kind": "discourse",
+       "level": "N5",
+       "description": "Select tense, connection or reference using the whole passage, including the neighboring sentences."
+      },
       "furigana": {
        "最も": "もっとも",
        "選ん": "えらん",
+       "土曜": "どよう",
        "山田": "やまだ",
        "家": "いえ",
        "近い": "ちかい",
        "歩き": "あるき",
        "料理": "りょうり",
        "昼ごはん": "ひるごはん",
-       "作っ": "つくっ",
        "写真": "しゃしん",
-       "引っ越し": "ひっこし",
-       "遠い": "とおい",
-       "遠く": "とおく",
-       "遠かっ": "とおかっ"
+       "住み": "すみ",
+       "遠い": "とおい"
       }
      }
     ]
@@ -4953,12 +5490,12 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "日曜日、わたしは 掃除の あと、何を しましたか。",
-      "passage": "わたしの 週末です。土曜日、わたしは 電車で 祖母の 家へ 行きました。祖母と 一緒に カレーを 作りました。とても 美味しかったです。日曜日は 家で 部屋を 掃除しました。それから、妹と テレビで サッカーを 見ました。楽しい 週末でした。",
+      "passage": "土曜日、わたしは電車でおばあさんの家へ行きました。いっしょにカレーを作りました。日曜日は自分の家でへやのそうじをしました。そのあと、妹とテレビでサッカーを見ました。楽しい休みでした。",
       "options": [
        "妹と テレビで サッカーを 見ました",
        "部屋で 寝ました",
        "カレーを 食べました",
-       "祖母の 家へ 行きました"
+       "おばあさんの 家へ 行きました"
       ],
       "answer": 0,
       "explanation": "After cleaning on Sunday, she watched soccer on TV with her younger sister.",
@@ -4966,16 +5503,13 @@
       "furigana": {
        "日曜": "にちよう",
        "掃除": "そうじ",
-       "週末": "しゅうまつ",
        "土曜": "どよう",
-       "祖母": "そぼ",
        "家": "いえ",
-       "一緒": "いっしょ",
        "作り": "つくり",
-       "美味しかっ": "おいしかっ",
-       "部屋": "へや",
+       "自分": "じぶん",
        "妹": "いもうと",
        "楽しい": "たのしい",
+       "部屋": "へや",
        "寝": "ね"
       }
      },
@@ -4983,8 +5517,8 @@
       "id": "n5f3-short-1",
       "section": "reading",
       "type": "short-reading",
-      "prompt": "やまださんは何を変えたいですか。",
-      "passage": "きむらさん、日曜日の約束ですが、朝は仕事になりました。午後三時なら大丈夫です。場所は同じ喫茶店でいいですか。返事をください。やまだ",
+      "prompt": "やまださんは、何が違いますか。",
+      "passage": "きむらさんへ。日曜日に会いましょう。でも、朝は仕事があります。三時に会いましょう。同じきっさてんで会いましょう。昼ごはんのあとで来てください。電話もください。やまだ",
       "options": [
        "会う時間",
        "会う場所",
@@ -4995,16 +5529,13 @@
       "explanation": "The passage supports this interpretation: 会う時間。",
       "passageId": "model-n5-3-short-reading-4",
       "furigana": {
-       "変え": "かえ",
+       "違い": "ちがい",
        "日曜": "にちよう",
-       "約束": "やくそく",
        "朝": "あさ",
        "仕事": "しごと",
-       "大丈夫": "だいじょうぶ",
-       "場所": "ばしょ",
        "同じ": "おなじ",
-       "喫茶": "きっさ",
-       "返事": "へんじ",
+       "昼ごはん": "ひるごはん",
+       "場所": "ばしょ",
        "曜日": "ようび"
       }
      },
@@ -5013,7 +5544,7 @@
       "section": "reading",
       "type": "short-reading",
       "prompt": "明日は何曜日ですか。",
-      "passage": "この店は火曜日が休みです。水曜日から月曜日までは午前十時に開きます。今日は月曜日です。明日、お店に来ても買い物はできません。",
+      "passage": "この店は火曜日が休みです。水曜日から月曜日まで、午前十時から午後六時まで開いています。今日は月曜日です。明日は休みですから、お店へ来ないでください。あさって、また来てください。",
       "options": [
        "月曜日",
        "日曜日",
@@ -5029,8 +5560,7 @@
        "火曜": "かよう",
        "水曜": "すいよう",
        "月曜": "げつよう",
-       "開き": "ひらき",
-       "買い物": "かいもの",
+       "開い": "ひらい",
        "日曜": "にちよう"
       }
      },
@@ -5039,7 +5569,7 @@
       "section": "reading",
       "type": "mid-reading",
       "prompt": "新しい 家は 駅から 歩いて 何分ですか。",
-      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤\n祖母は 一人で 住んで います。前は 電話で 話すだけでしたが、今は 月に 一回 会いに 行きます。祖母の 話を 聞くと、子供の ときのことを 思い出します。今度は 妹も 一緒に 行きたいと 言って います。\n日曜日は 午後 一時に 駅で 会いましょう。ケーキを 用意しますから、昼御飯を 食べてから 来て ください。帰りも 駅まで 一緒に 歩きましょう。",
+      "passage": "鈴木さん、こんにちは。新しい家に来ませんか。家は駅から歩いて五分です。へやは広くて、窓が大きいです。一か月六万円です。今度の日曜日、午後一時に駅で会いましょう。おかしもありますから、家でお茶を飲みましょう。昼ごはんは家で食べて来てください。\nわたしのおばあさんは今、一人で住んでいます。わたしは月に一回、おばあさんの家へ行きます。おばあさんと料理を作って、おいしいごはんを食べます。おばあさんは昔の写真をたくさん持っています。わたしはその写真を見るのが好きです。次は妹もいっしょです。\n日曜日は駅で待っています。家でたくさん話しましょう。—佐藤",
       "options": [
        "6分",
        "5分",
@@ -5053,35 +5583,32 @@
        "家": "いえ",
        "歩い": "あるい",
        "鈴木": "すずき",
-       "引っ越し": "ひっこし",
-       "部屋": "へや",
        "広く": "ひろく",
        "窓": "まど",
-       "家賃": "やちん",
        "今度": "こんど",
        "日曜": "にちよう",
-       "遊び": "あそび",
-       "待っ": "まっ",
-       "佐藤": "さとう",
-       "祖母": "そぼ",
+       "茶": "ちゃ",
+       "昼ごはん": "ひるごはん",
        "住ん": "すん",
        "回": "かい",
-       "子供": "こども",
-       "思い出し": "おもいだし",
+       "料理": "りょうり",
+       "作っ": "つくっ",
+       "昔": "むかし",
+       "写真": "しゃしん",
+       "持っ": "もっ",
+       "好き": "すき",
+       "次": "つぎ",
        "妹": "いもうと",
-       "一緒": "いっしょ",
-       "用意": "ようい",
-       "昼御飯": "ひるごはん",
-       "帰り": "かえり",
-       "歩き": "あるき"
+       "待っ": "まっ",
+       "佐藤": "さとう"
       }
      },
      {
       "id": "n5t3-reading-extra",
       "section": "reading",
       "type": "mid-reading",
-      "prompt": "わたしは 今、祖母に どのくらい 会いますか。",
-      "passage": "鈴木さん、こんにちは。わたしは 先週、新しい 家に 引っ越しました。家は 駅から 歩いて 5分です。部屋は 広くて、窓が 大きいです。家賃は 1か月 6万円です。今度の 日曜日、遊びに 来ませんか。駅で 待っています。— 佐藤\n祖母は 一人で 住んで います。前は 電話で 話すだけでしたが、今は 月に 一回 会いに 行きます。祖母の 話を 聞くと、子供の ときのことを 思い出します。今度は 妹も 一緒に 行きたいと 言って います。\n日曜日は 午後 一時に 駅で 会いましょう。ケーキを 用意しますから、昼御飯を 食べてから 来て ください。帰りも 駅まで 一緒に 歩きましょう。",
+      "prompt": "わたしは 今、おばあさんに どのくらい 会いますか。",
+      "passage": "鈴木さん、こんにちは。新しい家に来ませんか。家は駅から歩いて五分です。へやは広くて、窓が大きいです。一か月六万円です。今度の日曜日、午後一時に駅で会いましょう。おかしもありますから、家でお茶を飲みましょう。昼ごはんは家で食べて来てください。\nわたしのおばあさんは今、一人で住んでいます。わたしは月に一回、おばあさんの家へ行きます。おばあさんと料理を作って、おいしいごはんを食べます。おばあさんは昔の写真をたくさん持っています。わたしはその写真を見るのが好きです。次は妹もいっしょです。\n日曜日は駅で待っています。家でたくさん話しましょう。—佐藤",
       "options": [
        "毎日",
        "月に 一回",
@@ -5092,30 +5619,27 @@
       "explanation": "The added paragraph supports this conclusion: 月に 一回。",
       "passageId": "model-n5-3-mid-reading-1",
       "furigana": {
-       "祖母": "そぼ",
        "鈴木": "すずき",
        "家": "いえ",
-       "引っ越し": "ひっこし",
        "歩い": "あるい",
-       "部屋": "へや",
        "広く": "ひろく",
        "窓": "まど",
-       "家賃": "やちん",
        "今度": "こんど",
        "日曜": "にちよう",
-       "遊び": "あそび",
-       "待っ": "まっ",
-       "佐藤": "さとう",
+       "茶": "ちゃ",
+       "昼ごはん": "ひるごはん",
        "住ん": "すん",
        "回": "かい",
-       "子供": "こども",
-       "思い出し": "おもいだし",
+       "料理": "りょうり",
+       "作っ": "つくっ",
+       "昔": "むかし",
+       "写真": "しゃしん",
+       "持っ": "もっ",
+       "好き": "すき",
+       "次": "つぎ",
        "妹": "いもうと",
-       "一緒": "いっしょ",
-       "用意": "ようい",
-       "昼御飯": "ひるごはん",
-       "帰り": "かえり",
-       "歩き": "あるき"
+       "待っ": "まっ",
+       "佐藤": "さとう"
       }
      },
      {
@@ -5123,7 +5647,7 @@
       "section": "reading",
       "type": "information-search",
       "prompt": "授業は 週に 何回ですか。",
-      "passage": "日本語教室の おしらせです。新しい クラスは 10月7日の 火曜日に 始まります。授業は 毎週 火曜日と 金曜日の 午後7時から 8時半までです。場所は 駅前の 学校の 2階です。お金は いりません。0円です。\n入りたい 人は、学校の 事務所で 名前を 書いて ください。電話では 申し込めません。最初の 授業には、鉛筆と ノートを 持って 来て ください。本は 学校で 貸しますから、買わなくても いいです。十月十日の 金曜日だけは、教室を 使えませんから、授業は ありません。次は 十月十四日です。\n授業は 一時間半ですが、終わった あとで 質問も できます。先生は 九時まで 学校に います。",
+      "passage": "日本語クラスのおしらせ\n新しいクラスは十月七日の火曜日に始まります。毎週火曜日と金曜日、午後七時から八時半までです。駅前の学校の二階で日本語を勉強します。お金はいりません。\n学校の一階で名前を書いてください。先生は午後六時から九時まで一階にいます。電話では名前を言わないでください。学校に来てください。\nえんぴつとノートを持って来てください。本は学校にありますから、買わないでください。\n十月十日の金曜日は、先生がいませんから、クラスもありません。次のクラスは十月十四日です。八時半のあとも、先生は学校にいます。質問してください。",
       "options": [
        "1回",
        "7回",
@@ -5136,22 +5660,13 @@
       "furigana": {
        "授業": "じゅぎょう",
        "回": "かい",
-       "教室": "きょうしつ",
        "火曜": "かよう",
        "始まり": "はじまり",
        "金曜": "きんよう",
-       "場所": "ばしょ",
        "階": "かい",
-       "事務": "じむ",
-       "所": "しょ",
-       "申し込め": "もうしこめ",
-       "最初": "さいしょ",
-       "鉛筆": "えんぴつ",
+       "勉強": "べんきょう",
        "持っ": "もっ",
-       "貸し": "かし",
-       "使え": "つかえ",
        "次": "つぎ",
-       "終わっ": "おわっ",
        "質問": "しつもん"
       }
      }
@@ -5175,7 +5690,7 @@
       ],
       "answer": 2,
       "explanation": "The teacher first tells the students to open the textbook to page 12.",
-      "transcript": "先生：みなさん、教科書の 12ページを 開けて ください。\n先生：それから、問題を 読んで ください。\n先生：まだ答えは書かないでください。まず、静かに読みます。それから、隣の人と話してください。分からない言葉があったら、手を上げてください。\n学生：はい、分かりました。\n学生：教科書は十二ページですね。\n先生：はい。十一ページは昨日、読みましたね。今日はその次です。\n学生：問題が三つあります。\n先生：ええ。一つ目から、順番に読んでください。書くのはその後です。",
+      "transcript": "先生：みなさん、教科書の 12ページを 開けて ください。\n先生：それから、問題を 読んで ください。\n先生：まだ答えは書かないでください。まず、静かに読みます。それから、隣の人と話してください。質問は手を上げて言ってください。\n学生：はい、分かりました。\n学生：教科書は十二ページですね。\n先生：はい。十一ページは昨日、読みましたね。今日はその次です。\n学生：問題が三つあります。\n先生：ええ。一つ目から、順番に読んでください。書くのはその後です。",
       "audio": "assets/audio/model-tests/n5/t3-l04.mp3",
       "furigana": {
        "辞書": "じしょ",
@@ -5199,7 +5714,7 @@
       ],
       "answer": 1,
       "explanation": "The man has a stomachache, so he will go home and rest.",
-      "transcript": "女：顔色が 悪いですね。大丈夫ですか。\n男：おなかが 痛いです。今日は 家へ 帰って 休みます。\n女：お大事に。\n女：一人で帰れますか。\n男：はい。家は近いので大丈夫です。タクシーに乗ります。\n女：明日の学校はどうしますか。\n男：朝も痛かったら休みます。今日は早く帰って寝ます。\n女：そうしてください。",
+      "transcript": "女：大丈夫ですか。大丈夫ですか。\n男：おなかが 痛いです。今日は 家へ 帰って 休みます。\n女：お大事に。\n女：一人で帰りますか。\n男：はい。家は近いですから大丈夫です。タクシーに乗ります。\n女：明日の学校はどうしますか。\n男：明日も休みます。今日は早く帰って寝ます。\n女：そうしてください。",
       "audio": "assets/audio/model-tests/n5/t3-l09.mp3",
       "furigana": {
        "病院": "びょういん",
@@ -5223,7 +5738,7 @@
        "部屋の電気"
       ],
       "answer": 3,
-      "transcript": "男：部屋を出る前に、電気を消してください。\n女：この部屋の電気ですね。\n男：はい。あ、廊下の電気は消さないでください。後で人が来ます。\n女：分かりました。窓も閉めますか。\n男：窓は開けておいてください。暑いですから。\n男：後で来る人は、十時ごろ着きます。\n女：では、廊下は明るいほうがいいですね。\n男：はい。この部屋には入りませんから、ここは暗くても大丈夫です。\n女：分かりました。部屋の電気だけ消して、ドアを閉めますね。\n男：お願いします。",
+      "transcript": "男：今から出かけます。電気を消してください。\n女：この部屋の電気ですね。\n男：はい。あ、廊下の電気は消さないでください。後で人が来ます。\n女：分かりました。窓も閉めますか。\n男：窓は開けてください。暑いですから。\n男：後で来る人は、十時ごろ着きます。\n女：では、廊下は明るいほうがいいですね。\n男：はい。この部屋には入りませんから、ここの電気はいりません。\n女：分かりました。部屋の電気だけ消して、ドアを閉めますね。\n男：お願いします。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-01.mp3",
       "explanation": "The conversation supports this answer: 部屋の電気",
       "furigana": {
@@ -5246,7 +5761,7 @@
        "温かいお茶"
       ],
       "answer": 3,
-      "transcript": "女：何を飲みますか。コーヒーはいかがですか。\n男：ありがとう。でも、今日はコーヒーはいいです。\n女：お茶もありますよ。冷たいのと温かいの、どちらがいいですか。\n男：今日は寒いから、温かいお茶をお願いします。\n女：はい、すぐに持ってきます。\n女：お砂糖は入れますか。\n男：いいえ、お茶には何も入れません。\n女：コーヒーには入れますか。\n男：ええ。でも、今日はお茶だけでいいです。\n女：分かりました。温かいのを用意しますから、少し待ってください。",
+      "transcript": "女：何を飲みますか。コーヒーはいかがですか。\n男：ありがとう。でも、今日はコーヒーはいいです。\n女：お茶もありますよ。冷たいのと温かいの、どちらがいいですか。\n男：今日は寒いですから、温かいお茶をお願いします。\n女：はい、すぐに持ってきます。\n女：お砂糖は入れますか。\n男：いいえ、お茶には何も入れません。\n女：コーヒーには入れますか。\n男：ええ。でも、今日はお茶だけでいいです。\n女：分かりました。温かいのを持って来ますから、少し待ってください。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-02.mp3",
       "explanation": "The conversation supports this answer: 温かいお茶",
       "furigana": {
@@ -5268,7 +5783,7 @@
        "紙の一番上"
       ],
       "answer": 3,
-      "transcript": "男：この紙に名前を書いてください。\n女：上ですか、下ですか。\n男：一番上にお願いします。下には住所を書きます。\n女：電話番号も書きますか。\n男：今日は名前と住所だけでいいです。電話番号はいりません。\n女：分かりました。まず名前ですね。\n女：住所は、名前を書いてから、その下に書けばいいですね。\n男：はい。漢字が分からなかったら、ひらがなでも大丈夫です。\n女：分かりました。今日は電話番号は書かないんですね。\n男：ええ。その二つだけお願いします。",
+      "transcript": "男：この紙に名前を書いてください。\n女：上ですか、下ですか。\n男：一番上にお願いします。下には住所を書きます。\n女：電話番号も書きますか。\n男：今日は名前と住所だけでいいです。電話番号はいりません。\n女：分かりました。まず名前ですね。\n女：住所は、名前の下ですね。\n男：はい。ひらがなで書いてください。\n女：分かりました。今日は電話番号は書かないんですね。\n男：ええ。その二つだけお願いします。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-03.mp3",
       "explanation": "The conversation supports this answer: 紙の一番上",
       "furigana": {
@@ -5293,7 +5808,7 @@
        "白いかばん"
       ],
       "answer": 1,
-      "transcript": "男：明日、このかばんを借りてもいいですか。\n女：黒いのはちょっと重いですよ。\n男：そうですね。白いのはどうですか。\n女：それは姉のです。私の青いのなら、使ってもいいですよ。\n男：じゃあ、その青いのをお願いします。\n女：はい、どうぞ。\n女：青いのは軽いですが、あまり大きくありません。\n男：本を二冊と服を少し入れるだけですから、大丈夫です。\n女：では、使ってください。来週の月曜日に返してくれますか。\n男：はい。その日に持ってきます。",
+      "transcript": "男：明日、このかばんを貸してください。\n女：黒いのはちょっと重いですよ。\n男：そうですね。白いのはどうですか。\n女：それは姉のです。私の青いかばんを使ってください。\n男：じゃあ、その青いのをお願いします。\n女：はい、どうぞ。\n女：青いのは軽いです。でも、あまり大きくありません。\n男：本を二冊と服を少し入れますから、大丈夫です。\n女：では、使ってください。来週の月曜日に返してください。\n男：はい。その日に持ってきます。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-04.mp3",
       "explanation": "The conversation supports this answer: 青いかばん",
       "furigana": {
@@ -5316,7 +5831,7 @@
        "タクシーで家まで行く"
       ],
       "answer": 0,
-      "transcript": "女：雨が降ってきましたね。歩いて帰るのは大変です。\n男：バスで帰りますか。\n女：バスはもうありませんね。タクシーは高いですし。\n男：僕の車に乗りませんか。駅まで送りますよ。\n女：ありがとうございます。じゃあ、お願いします。\n男：駅からは、電車に乗りますか。\n女：はい。駅まで行けば大丈夫です。電車は十一時までありますから。\n男：では、今から出ましょう。車は店の後ろにあります。\n女：ありがとうございます。とても助かります。",
+      "transcript": "女：雨ですね。家は遠いですね。\n男：バスで帰りますか。\n女：バスはもうありませんね。タクシーは高いですね。\n男：僕の車に乗りませんか。駅まで送りますよ。\n女：ありがとうございます。じゃあ、お願いします。\n男：駅からは、電車に乗りますか。\n女：はい。駅からは大丈夫です。電車は十一時までありますから。\n男：では、今から出ましょう。車は店の後ろにあります。\n女：ありがとうございます。ありがとうございます。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-05.mp3",
       "explanation": "The conversation supports this answer: 男の人の車で駅まで行く",
       "furigana": {
@@ -5339,7 +5854,7 @@
       ],
       "answer": 0,
       "explanation": "The man chooses the black bag because the red one is expensive.",
-      "transcript": "店員：いらっしゃいませ。\n男：その 赤い かばんは いくらですか。\n店員：8,000円です。\n男：高いですね。黒い かばんを ください。\n店員：黒いほうは五千円です。\n男：そうですか。こちらは軽いですね。\n店員：ええ。たくさん入りますよ。\n男：じゃあ、これにします。赤いほうは買いません。\n店員：赤いほうも人気がありますが、少し大きいです。\n男：私は毎日使いたいので、軽い黒がいいです。\n店員：では、こちらを袋に入れます。\n男：お願いします。お金はカードでもいいですか。\n店員：はい、大丈夫です。",
+      "transcript": "店員：いらっしゃいませ。\n男：その 赤い かばんは いくらですか。\n店員：8,000円です。\n男：高いですね。黒い かばんを ください。\n店員：黒いほうは五千円です。\n男：そうですか。こちらは軽いですね。\n店員：ええ。たくさん入りますよ。\n男：じゃあ、これを買います。赤いほうは買いません。\n店員：赤いほうもきれいです。でも、少し大きいです。\n男：私は毎日使いたいですから、軽い黒がいいです。\n店員：では、こちらを袋に入れます。\n男：お願いします。お金はカードは大丈夫ですか。\n店員：はい、大丈夫です。",
       "audio": "assets/audio/model-tests/n5/t3-l01.mp3",
       "furigana": {
        "黒い": "くろい",
@@ -5351,7 +5866,7 @@
       "id": "n5t3-l02",
       "section": "listening",
       "type": "point-understanding",
-      "prompt": "女の人の 歯医者の 予約は いつですか。",
+      "prompt": "女の人は、いつ病院へ行きますか。",
       "passage": null,
       "options": [
        "金曜日の 午前10時",
@@ -5361,12 +5876,10 @@
       ],
       "answer": 0,
       "explanation": "The woman books the dentist for Friday at 10 a.m.",
-      "transcript": "女：もしもし、予約を お願いします。金曜日の 午前は 空いて いますか。\n受付：はい、10時が 空いて います。\n女：じゃ、金曜日の 10時に お願いします。\n受付：初めての方ですか。\n女：はい。\n受付：では、少し早く来てください。お名前を教えてください。\n女：田中です。九時五十分に行きますね。\n受付：お待ちしています。\n女：午後は空いていませんか。\n受付：金曜日の午後は、先生がいません。\n女：では、さっきの午前の時間でお願いします。\n受付：はい。金曜の十時ですね。\n女：分かりました。少し早く行きます。",
+      "transcript": "女：もしもし、金曜日に病院へ行きたいです。金曜日の 午前は 空いて いますか。\n受付：はい、10時が 空いて います。\n女：じゃ、金曜日の 10時に お願いします。\n受付：初めてですか。\n女：はい。\n受付：では、少し早く来てください。お名前を教えてください。\n女：田中です。九時五十分に行きますね。\n受付：お待ちしています。\n女：午後は空いていませんか。\n受付：金曜日の午後は、先生がいません。\n女：では、さっきの午前の時間でお願いします。\n受付：はい。金曜の十時ですね。\n女：分かりました。少し早く行きます。",
       "audio": "assets/audio/model-tests/n5/t3-l02.mp3",
       "furigana": {
-       "歯": "は",
-       "医者": "いしゃ",
-       "予約": "よやく",
+       "病院": "びょういん",
        "金曜": "きんよう",
        "木曜": "もくよう"
       }
@@ -5385,7 +5898,7 @@
       ],
       "answer": 3,
       "explanation": "The bank is next to the convenience store.",
-      "transcript": "男：すみません、銀行は どこですか。\n女：あの コンビニの 隣です。\n男：ありがとうございます。\n男：ここから歩いて何分ぐらいですか。\n女：三分ぐらいです。あのコンビニの左を見てください。\n男：ああ、分かりました。大きい建物ですね。\n女：はい。今日も開いていますよ。\n男：銀行の前に自転車を止めてもいいですか。\n女：ええ。建物の横にも、自転車を置く所があります。\n男：ありがとうございます。\n女：コンビニまで行けば、すぐ隣に見えますよ。\n男：はい。行ってみます。",
+      "transcript": "男：すみません、銀行は どこですか。\n女：あの コンビニの 隣です。\n男：ありがとうございます。\n男：ここから歩いて何分ぐらいですか。\n女：三分ぐらいです。あのコンビニの左を見てください。\n男：ああ、分かりました。大きい建物ですね。\n女：はい。今日も開いていますよ。\n男：銀行の前に自転車はどこに置きますか。\n女：ええ。建物の横にも、自転車を置く所があります。\n男：ありがとうございます。\n女：コンビニのすぐとなりです。\n男：はい。行きます。",
       "audio": "assets/audio/model-tests/n5/t3-l03.mp3",
       "furigana": {
        "銀行": "ぎんこう",
@@ -5409,7 +5922,7 @@
       ],
       "answer": 1,
       "explanation": "The father will cook dinner tonight because the mother will be late.",
-      "transcript": "母：今日は 仕事で 遅くなります。\n父：じゃ、今夜は わたしが 晩御飯を 作ります。\n母：ありがとう。\n父：何時ごろ帰りますか。\n母：八時ぐらいです。先に食べていてください。\n父：分かりました。冷蔵庫の野菜を使いますね。\n母：お願いします。ご飯はたくさんあります。\n父：野菜を切ってから、肉と一緒に料理します。\n母：子どもたちも手伝えると思います。\n父：そうですね。じゃあ、ご飯をテーブルに運んでもらいます。\n母：ありがとう。仕事が終わったら、すぐに帰りますね。",
+      "transcript": "母：今日は 仕事で 遅くなります。\n父：じゃ、今夜は わたしが 晩御飯を 作ります。\n母：ありがとう。\n父：何時ごろ帰りますか。\n母：八時ぐらいです。先に食べていてください。\n父：分かりました。冷蔵庫の野菜を使いますね。\n母：お願いします。ご飯はたくさんあります。\n父：野菜を切って、肉と一緒に料理します。\n母：子どもたちも家にいます。\n父：そうですね。じゃあ、子どもたちはごはんをテーブルに持って行きます。\n母：ありがとう。八時に、すぐに帰りますね。",
       "audio": "assets/audio/model-tests/n5/t3-l05.mp3",
       "furigana": {
        "今夜": "こんや",
@@ -5434,7 +5947,7 @@
       ],
       "answer": 2,
       "explanation": "The hat costs 1,500 yen.",
-      "transcript": "女：すみません、この 帽子は いくらですか。\n店員：1,500円です。\n女：じゃ、これを ください。\n店員：こちらの白いのは二千円ですが。\n女：いいえ、安いほうにします。色も好きですから。\n店員：分かりました。千五百円ですね。\n女：はい。袋はありませんか。\n店員：ありますよ。\n女：この帽子、大きさもちょうどいいです。\n店員：鏡はあちらにあります。かぶってみますか。\n女：はい。色も気に入りました。やはりこちらを買います。\n店員：ありがとうございます。お会計は、千五百円です。",
+      "transcript": "女：すみません、この 帽子は いくらですか。\n店員：1,500円です。\n女：じゃ、これを ください。\n店員：こちらの白いのは二千円ですが。\n女：いいえ、安いほうを買います。色も好きですから。\n店員：分かりました。千五百円ですね。\n女：はい。袋はありませんか。\n店員：ありますよ。\n女：この帽子、大きさもちょうどいいです。\n店員：鏡はあちらにあります。どうぞ、かぶってください。\n女：はい。色もきれいです。こちらを買います。\n店員：ありがとうございます。全部で、千五百円です。",
       "audio": "assets/audio/model-tests/n5/t3-l06.mp3",
       "furigana": {
        "帽子": "ぼうし"
@@ -5454,7 +5967,7 @@
       ],
       "answer": 1,
       "explanation": "The announcement says the bus takes 15 minutes to the station.",
-      "transcript": "アナウンス：この バスは 駅へ 行きます。\nアナウンス：駅まで 15分 かかります。\nアナウンス：次は公園前です。駅へ行く方は、そのままお乗りください。道が混んでいる場合は、少し遅れることがありますが、今日は予定どおり、駅まで十五分で参ります。お降りの際は、お忘れ物にご注意ください。",
+      "transcript": "アナウンス：このバスは駅へ行きます。駅まで十五分かかります。次は公園前です。その次は学校前です。駅は三つ目です。駅の前には大きな時計があります。駅で電車に乗りますか。電車の切符は、駅の一階で買ってください。駅の二階には店があります。パンや飲み物があります。バスは駅の南に止まります。北にもバスがあります。でも、このバスは南です。",
       "audio": "assets/audio/model-tests/n5/t3-l07.mp3"
      },
      {
@@ -5463,7 +5976,7 @@
       "type": "verbal-expression",
       "prompt": "絵を見て、Ｂが言う言葉を選んでください。",
       "passage": null,
-      "transcript": "女：男の人から借りた本を返します。返すのが遅くなりました。何と言いますか。",
+      "transcript": "アナウンス：男の人に本を返します。今日は金曜日です。でも、月曜日の話でした。何と言いますか。",
       "options": [
        "遅いですから、本を貸してください。",
        "遅くなってすみません。ありがとうございました。",
@@ -5496,7 +6009,7 @@
        "どういたしまして。もらってください。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：贈り物を渡した人と、受け取って喜んでいる人。友達から贈り物をもらいました。何と言いますか。",
+      "transcript": "アナウンス：友だちからプレゼントをもらいました。何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-11.mp3",
       "explanation": "The conversation supports this answer: どうもありがとう。うれしいです。",
       "illustration": "assets/model-tests/situation-gift.svg",
@@ -5520,7 +6033,7 @@
        "ただいま。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：友達の家の入口で、客が家に入るところ。友達の家に入ります。何と言いますか。",
+      "transcript": "アナウンス：友だちの家に来ました。今、家に入ります。何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-12.mp3",
       "explanation": "The conversation supports this answer: おじゃまします。",
       "illustration": "assets/model-tests/situation-visit.svg",
@@ -5544,7 +6057,7 @@
        "おじゃましました。"
       ],
       "answer": 2,
-      "transcript": "アナウンス：客が訪問先の玄関で、帰るあいさつをする。友達の家から帰ります。何と言いますか。",
+      "transcript": "アナウンス：友だちの家にいます。今から帰ります。友だちに何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-13.mp3",
       "explanation": "The conversation supports this answer: おじゃましました。",
       "illustration": "assets/model-tests/situation-leave.svg",
@@ -5568,7 +6081,7 @@
        "お大事に。"
       ],
       "answer": 0,
-      "transcript": "アナウンス：食事を作った人と、食べ終わって食器を置く客。ご飯を食べ終わりました。何と言いますか。",
+      "transcript": "アナウンス：友だちの家でごはんを食べました。とてもおいしかったです。何と言いますか。",
       "audio": "assets/audio/model-tests/n5/n5f3-listen-14.mp3",
       "explanation": "The conversation supports this answer: ごちそうさまでした。",
       "illustration": "assets/model-tests/situation-thanks.svg",
@@ -5720,7 +6233,7 @@
   ],
   "format": "full-length",
   "listeningAudio": {
-   "duration": 1638.975,
+   "duration": 1625.876,
    "segments": [
     {
      "audio": "assets/audio/model-tests/directions/general.mp3",
@@ -5740,252 +6253,252 @@
     {
      "audio": "assets/audio/model-tests/n5/t3-l04.mp3",
      "start": 99.125,
-     "end": 147.8
+     "end": 146.975
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 162.8,
-     "end": 164.325
+     "start": 161.975,
+     "end": 163.5
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l09.mp3",
-     "start": 180.325,
-     "end": 219.025
+     "start": 179.5,
+     "end": 217.326
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 234.025,
-     "end": 235.65
+     "start": 232.326,
+     "end": 233.951
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-01.mp3",
-     "start": 251.65,
-     "end": 300.95
+     "start": 249.951,
+     "end": 298.876
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 315.95,
-     "end": 317.525
+     "start": 313.876,
+     "end": 315.451
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-02.mp3",
-     "start": 333.525,
-     "end": 380.325
+     "start": 331.451,
+     "end": 378.601
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 395.325,
-     "end": 396.9
+     "start": 393.601,
+     "end": 395.176
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-03.mp3",
-     "start": 412.9,
-     "end": 465.05
+     "start": 411.176,
+     "end": 459.176
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 480.05,
-     "end": 481.725
+     "start": 474.176,
+     "end": 475.851
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-04.mp3",
-     "start": 497.725,
-     "end": 546.575
+     "start": 491.851,
+     "end": 539.701
     },
     {
      "audio": "assets/audio/model-tests/directions/number-7.mp3",
-     "start": 561.575,
-     "end": 563.3
+     "start": 554.701,
+     "end": 556.426
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-05.mp3",
-     "start": 579.3,
-     "end": 627.35
+     "start": 572.426,
+     "end": 619.026
     },
     {
      "audio": "assets/audio/model-tests/directions/point-understanding.mp3",
-     "start": 642.35,
-     "end": 679.225
+     "start": 634.026,
+     "end": 670.901
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 682.225,
-     "end": 683.85
+     "start": 673.901,
+     "end": 675.526
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l01.mp3",
-     "start": 704.85,
-     "end": 761.425
+     "start": 696.526,
+     "end": 753.626
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 776.425,
-     "end": 777.95
+     "start": 768.626,
+     "end": 770.151
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l02.mp3",
-     "start": 798.95,
-     "end": 856.95
+     "start": 791.151,
+     "end": 849.351
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 871.95,
-     "end": 873.575
+     "start": 864.351,
+     "end": 865.976
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l03.mp3",
-     "start": 894.575,
-     "end": 943.975
+     "start": 886.976,
+     "end": 935.076
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 958.975,
-     "end": 960.55
+     "start": 950.076,
+     "end": 951.651
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l05.mp3",
-     "start": 981.55,
-     "end": 1033.15
+     "start": 972.651,
+     "end": 1023.801
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1048.15,
-     "end": 1049.725
+     "start": 1038.801,
+     "end": 1040.376
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l06.mp3",
-     "start": 1070.725,
-     "end": 1126.475
+     "start": 1061.376,
+     "end": 1117.301
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1141.475,
-     "end": 1143.15
+     "start": 1132.301,
+     "end": 1133.976
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l07.mp3",
-     "start": 1164.15,
-     "end": 1201.325
+     "start": 1154.976,
+     "end": 1198.901
     },
     {
      "audio": "assets/audio/model-tests/directions/verbal-expression.mp3",
-     "start": 1216.325,
-     "end": 1253.875
+     "start": 1213.901,
+     "end": 1251.451
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1256.875,
-     "end": 1258.5
+     "start": 1254.451,
+     "end": 1256.076
     },
     {
      "audio": "assets/audio/model-tests/n5/n5t3-verbal01.mp3",
-     "start": 1266.5,
-     "end": 1289.05
+     "start": 1264.076,
+     "end": 1289.851
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1298.05,
-     "end": 1299.575
+     "start": 1298.851,
+     "end": 1300.376
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-11.mp3",
-     "start": 1307.575,
-     "end": 1332.0
+     "start": 1308.376,
+     "end": 1327.326
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1341.0,
-     "end": 1342.625
+     "start": 1336.326,
+     "end": 1337.951
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-12.mp3",
-     "start": 1350.625,
-     "end": 1369.95
+     "start": 1345.951,
+     "end": 1362.126
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1378.95,
-     "end": 1380.525
+     "start": 1371.126,
+     "end": 1372.701
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-13.mp3",
-     "start": 1388.525,
-     "end": 1408.825
+     "start": 1380.701,
+     "end": 1398.151
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1417.825,
-     "end": 1419.4
+     "start": 1407.151,
+     "end": 1408.726
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-14.mp3",
-     "start": 1427.4,
-     "end": 1448.15
+     "start": 1416.726,
+     "end": 1435.051
     },
     {
      "audio": "assets/audio/model-tests/directions/quick-response.mp3",
-     "start": 1457.15,
-     "end": 1496.7
+     "start": 1444.051,
+     "end": 1483.601
     },
     {
      "audio": "assets/audio/model-tests/directions/number-1.mp3",
-     "start": 1499.7,
-     "end": 1501.325
+     "start": 1486.601,
+     "end": 1488.226
     },
     {
      "audio": "assets/audio/model-tests/n5/t3-l10.mp3",
-     "start": 1502.325,
-     "end": 1519.1
+     "start": 1489.226,
+     "end": 1506.001
     },
     {
      "audio": "assets/audio/model-tests/directions/number-2.mp3",
-     "start": 1525.1,
-     "end": 1526.625
+     "start": 1512.001,
+     "end": 1513.526
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-06.mp3",
-     "start": 1527.625,
-     "end": 1542.0
+     "start": 1514.526,
+     "end": 1528.901
     },
     {
      "audio": "assets/audio/model-tests/directions/number-3.mp3",
-     "start": 1548.0,
-     "end": 1549.625
+     "start": 1534.901,
+     "end": 1536.526
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-07.mp3",
-     "start": 1550.625,
-     "end": 1564.375
+     "start": 1537.526,
+     "end": 1551.276
     },
     {
      "audio": "assets/audio/model-tests/directions/number-4.mp3",
-     "start": 1570.375,
-     "end": 1571.95
+     "start": 1557.276,
+     "end": 1558.851
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-08.mp3",
-     "start": 1572.95,
-     "end": 1587.825
+     "start": 1559.851,
+     "end": 1574.726
     },
     {
      "audio": "assets/audio/model-tests/directions/number-5.mp3",
-     "start": 1593.825,
-     "end": 1595.4
+     "start": 1580.726,
+     "end": 1582.301
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-09.mp3",
-     "start": 1596.4,
-     "end": 1611.4
+     "start": 1583.301,
+     "end": 1598.301
     },
     {
      "audio": "assets/audio/model-tests/directions/number-6.mp3",
-     "start": 1617.4,
-     "end": 1619.075
+     "start": 1604.301,
+     "end": 1605.976
     },
     {
      "audio": "assets/audio/model-tests/n5/n5f3-listen-10.mp3",
-     "start": 1620.075,
-     "end": 1632.975
+     "start": 1606.976,
+     "end": 1619.876
     }
    ],
    "cues": [
@@ -5993,172 +6506,172 @@
      "id": "n5t3-l04",
      "start": 81.5,
      "audioAt": 99.125,
-     "questionAt": 144.45,
-     "end": 162.8
+     "questionAt": 143.625,
+     "end": 161.975
     },
     {
      "id": "n5t3-l09",
-     "start": 162.8,
-     "audioAt": 180.325,
-     "questionAt": 214.775,
-     "end": 234.025
+     "start": 161.975,
+     "audioAt": 179.5,
+     "questionAt": 213.075,
+     "end": 232.326
     },
     {
      "id": "n5f3-listen-01",
-     "start": 234.025,
-     "audioAt": 251.65,
-     "questionAt": 297.1,
-     "end": 315.95
+     "start": 232.326,
+     "audioAt": 249.951,
+     "questionAt": 295.026,
+     "end": 313.876
     },
     {
      "id": "n5f3-listen-02",
-     "start": 315.95,
-     "audioAt": 333.525,
-     "questionAt": 376.475,
-     "end": 395.325
+     "start": 313.876,
+     "audioAt": 331.451,
+     "questionAt": 374.751,
+     "end": 393.601
     },
     {
      "id": "n5f3-listen-03",
-     "start": 395.325,
-     "audioAt": 412.9,
-     "questionAt": 460.5,
-     "end": 480.05
+     "start": 393.601,
+     "audioAt": 411.176,
+     "questionAt": 454.626,
+     "end": 474.176
     },
     {
      "id": "n5f3-listen-04",
-     "start": 480.05,
-     "audioAt": 497.725,
-     "questionAt": 542.1,
-     "end": 561.575
+     "start": 474.176,
+     "audioAt": 491.851,
+     "questionAt": 535.226,
+     "end": 554.701
     },
     {
      "id": "n5f3-listen-05",
-     "start": 561.575,
-     "audioAt": 579.3,
-     "questionAt": 623.125,
-     "end": 642.35
+     "start": 554.701,
+     "audioAt": 572.426,
+     "questionAt": 614.801,
+     "end": 634.026
     },
     {
      "id": "n5t3-l01",
-     "start": 682.225,
-     "audioAt": 704.85,
-     "questionAt": 757.1,
-     "end": 776.425
+     "start": 673.901,
+     "audioAt": 696.526,
+     "questionAt": 749.301,
+     "end": 768.626
     },
     {
      "id": "n5t3-l02",
-     "start": 776.425,
-     "audioAt": 798.95,
-     "questionAt": 852.525,
-     "end": 871.95
+     "start": 768.626,
+     "audioAt": 791.151,
+     "questionAt": 844.976,
+     "end": 864.351
     },
     {
      "id": "n5t3-l03",
-     "start": 871.95,
-     "audioAt": 894.575,
-     "questionAt": 941.225,
-     "end": 958.975
+     "start": 864.351,
+     "audioAt": 886.976,
+     "questionAt": 932.326,
+     "end": 950.076
     },
     {
      "id": "n5t3-l05",
-     "start": 958.975,
-     "audioAt": 981.55,
-     "questionAt": 1028.95,
-     "end": 1048.15
+     "start": 950.076,
+     "audioAt": 972.651,
+     "questionAt": 1019.601,
+     "end": 1038.801
     },
     {
      "id": "n5t3-l06",
-     "start": 1048.15,
-     "audioAt": 1070.725,
-     "questionAt": 1121.875,
-     "end": 1141.475
+     "start": 1038.801,
+     "audioAt": 1061.376,
+     "questionAt": 1112.701,
+     "end": 1132.301
     },
     {
      "id": "n5t3-l07",
-     "start": 1141.475,
-     "audioAt": 1164.15,
-     "questionAt": 1196.975,
-     "end": 1216.325
+     "start": 1132.301,
+     "audioAt": 1154.976,
+     "questionAt": 1194.551,
+     "end": 1213.901
     },
     {
      "id": "n5t3-verbal01",
-     "start": 1256.875,
-     "audioAt": 1266.5,
-     "questionAt": 1266.5,
-     "end": 1298.05
+     "start": 1254.451,
+     "audioAt": 1264.076,
+     "questionAt": 1275.176,
+     "end": 1298.851
     },
     {
      "id": "n5f3-listen-11",
-     "start": 1298.05,
-     "audioAt": 1307.575,
-     "questionAt": 1307.575,
-     "end": 1341.0
+     "start": 1298.851,
+     "audioAt": 1308.376,
+     "questionAt": 1314.751,
+     "end": 1336.326
     },
     {
      "id": "n5f3-listen-12",
-     "start": 1341.0,
-     "audioAt": 1350.625,
-     "questionAt": 1350.625,
-     "end": 1378.95
+     "start": 1336.326,
+     "audioAt": 1345.951,
+     "questionAt": 1353.401,
+     "end": 1371.126
     },
     {
      "id": "n5f3-listen-13",
-     "start": 1378.95,
-     "audioAt": 1388.525,
-     "questionAt": 1388.525,
-     "end": 1417.825
+     "start": 1371.126,
+     "audioAt": 1380.701,
+     "questionAt": 1388.776,
+     "end": 1407.151
     },
     {
      "id": "n5f3-listen-14",
-     "start": 1417.825,
-     "audioAt": 1427.4,
-     "questionAt": 1427.4,
-     "end": 1457.15
+     "start": 1407.151,
+     "audioAt": 1416.726,
+     "questionAt": 1425.401,
+     "end": 1444.051
     },
     {
      "id": "n5t3-l10",
-     "start": 1499.7,
-     "audioAt": 1502.325,
-     "questionAt": 1502.325,
-     "end": 1525.1
+     "start": 1486.601,
+     "audioAt": 1489.226,
+     "questionAt": 1489.226,
+     "end": 1512.001
     },
     {
      "id": "n5f3-listen-06",
-     "start": 1525.1,
-     "audioAt": 1527.625,
-     "questionAt": 1527.625,
-     "end": 1548.0
+     "start": 1512.001,
+     "audioAt": 1514.526,
+     "questionAt": 1514.526,
+     "end": 1534.901
     },
     {
      "id": "n5f3-listen-07",
-     "start": 1548.0,
-     "audioAt": 1550.625,
-     "questionAt": 1550.625,
-     "end": 1570.375
+     "start": 1534.901,
+     "audioAt": 1537.526,
+     "questionAt": 1537.526,
+     "end": 1557.276
     },
     {
      "id": "n5f3-listen-08",
-     "start": 1570.375,
-     "audioAt": 1572.95,
-     "questionAt": 1572.95,
-     "end": 1593.825
+     "start": 1557.276,
+     "audioAt": 1559.851,
+     "questionAt": 1559.851,
+     "end": 1580.726
     },
     {
      "id": "n5f3-listen-09",
-     "start": 1593.825,
-     "audioAt": 1596.4,
-     "questionAt": 1596.4,
-     "end": 1617.4
+     "start": 1580.726,
+     "audioAt": 1583.301,
+     "questionAt": 1583.301,
+     "end": 1604.301
     },
     {
      "id": "n5f3-listen-10",
-     "start": 1617.4,
-     "audioAt": 1620.075,
-     "questionAt": 1620.075,
-     "end": 1638.975
+     "start": 1604.301,
+     "audioAt": 1606.976,
+     "questionAt": 1606.976,
+     "end": 1625.876
     }
    ],
-   "fingerprint": "50abcd16c8f7c3951705f8d1b6a382ab0f7614159c8c251e0b65655d920f8ae9"
+   "fingerprint": "29b71cfbe773f7f5f56d77c53f81b2e2f80bfd2196b613a932bbb35176d9d815"
   }
  }
 ]

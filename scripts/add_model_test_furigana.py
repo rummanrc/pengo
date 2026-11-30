@@ -24,7 +24,19 @@ def main():
             for section in test['sections']:
                 for q in section['questions']:
                     q.pop('furigana',None)
-                    if q['type'] in {'kanji-reading','orthography'}: continue
+                    if q['type'] in {'kanji-reading','orthography'}:
+                        # Kana for harder background words, while keeping the tested
+                        # characters and all answer choices untouched. No ruby hint
+                        # may reveal a reading or spelling answer.
+                        pieces=[]
+                        for token in tagger(q['prompt']):
+                            kana=token.feature.kana
+                            if any(re.match('[一-龯]',c) and c not in known for c in token.surface) and kana and kana!='*':
+                                pieces.append(''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in kana))
+                            else:
+                                pieces.append(token.surface)
+                        q['prompt']=''.join(pieces)
+                        continue
                     readings={}
                     for text in [q['prompt'],q.get('passage') or ''] + q['options']:
                         for token in tagger(text):
